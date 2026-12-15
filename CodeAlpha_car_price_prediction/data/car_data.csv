@@ -1,0 +1,1517 @@
+brand,model,brand_goodwill,year,horsepower,engine_cc,mileage_kmpl,kilometers_driven,fuel_type,transmission,body_type,owner_count,seller_type,safety_rating,price_usd
+Audi,Q5,8.99,2016,258.3,2489.0,17.1,118407,Diesel,Automatic,SUV,1,Individual,2.0,13514.73
+Maruti Suzuki,Swift,6.03,2013,100.5,1270.0,26.6,125824,Diesel,Manual,Hatchback,2,Individual,5.0,2200.0
+BMW,5 Series,8.72,2023,332.7,2530.0,17.6,34639,Hybrid,Automatic,Luxury Sedan,1,Individual,3.0,52208.37
+Tata,Harrier,6.99,2018,126.0,1521.0,20.5,134667,Petrol,DCT,SUV,2,Certified Pre-Owned,3.0,4531.13
+Kia,Sonet,7.51,2021,206.1,1524.0,19.6,75322,Petrol,DCT,SUV,1,Dealer,3.0,13741.99
+Maruti Suzuki,Swift,6.49,2018,93.5,1203.0,23.5,104532,Petrol,Manual,Hatchback,3,Dealer,3.0,2467.31
+Volkswagen,Polo,7.38,2015,178.2,1483.0,20.2,180695,Diesel,Automatic,Hatchback,1,Dealer,5.0,4694.44
+Maruti Suzuki,Dzire,5.92,2022,93.1,1198.0,23.9,42392,Petrol,CVT,Sedan,1,Dealer,3.0,6363.67
+Ford,Bronco,6.96,2017,298.4,3259.0,14.7,73397,Petrol,DCT,SUV,1,Dealer,4.0,9430.83
+Hyundai,Verna,7.19,2013,123.9,1586.0,,175318,Diesel,Manual,Sedan,1,Certified Pre-Owned,2.0,2202.51
+Kia,Sportage,7.41,2019,243.2,1706.0,23.8,84830,Diesel,Automatic,SUV,2,Certified Pre-Owned,3.0,12228.03
+BMW,5 Series,8.87,2018,295.9,2336.0,16.6,136863,Petrol,DCT,Luxury Sedan,1,Individual,3.0,15529.89
+Honda,CR-V,8.08,2012,129.0,1573.0,25.2,151896,Hybrid,CVT,SUV,2,Individual,4.0,2367.17
+Porsche,Panamera,9.86,2012,303.5,2318.0,15.1,219455,Diesel,Automatic,Luxury Sedan,3,Individual,5.0,8484.82
+Mercedes-Benz,GLE,8.82,2020,395.5,0.0,23.0,85834,Electric,Automatic,SUV,1,Individual,4.0,39606.91
+Lexus,NX 350h,9.09,2012,279.2,2352.0,21.1,192262,Hybrid,Automatic,SUV,1,Individual,4.0,8531.07
+Mercedes-Benz,GLC,9.2,2015,287.2,2067.0,17.0,189082,Diesel,Automatic,SUV,2,Certified Pre-Owned,2.0,9670.83
+Kia,EV6,7.48,2017,198.7,0.0,30.5,124451,Electric,Automatic,SUV,1,Dealer,4.0,7478.9
+Skoda,Octavia,7.95,2020,152.6,1367.0,21.2,104340,Diesel,Automatic,Sedan,1,Certified Pre-Owned,4.0,11073.78
+Volkswagen,Tiguan,7.74,2018,185.3,1787.0,17.8,105919,Petrol,Manual,SUV,1,Individual,4.0,8393.78
+Mahindra,Thar,7.09,2019,139.1,1799.0,19.3,55738,Diesel,Manual,SUV,3,Dealer,,6103.86
+Honda,Civic,7.62,2021,182.1,1703.0,22.0,77976,Diesel,Automatic,Sedan,2,Dealer,4.0,15932.55
+Lexus,RX 350,9.56,2025,250.7,2688.0,20.3,10578,Petrol,Automatic,SUV,1,Dealer,4.0,58856.78
+Porsche,Macan,9.44,2019,384.2,2435.0,14.6,88869,Diesel,DCT,SUV,2,Individual,3.0,38139.38
+Honda,Civic,8.49,2014,164.0,1759.0,18.8,185195,Petrol,Automatic,Sedan,2,Dealer,4.0,3948.43
+Lexus,IS 300,8.94,2014,230.9,2383.0,24.0,216814,Hybrid,Automatic,Luxury Sedan,3,Individual,3.0,6690.76
+Hyundai,i20,,2020,143.8,1630.0,24.1,78193,CNG,Manual,Hatchback,2,Dealer,4.0,9312.25
+Honda,Accord,8.08,2013,146.7,1695.0,22.3,142914,Petrol,Automatic,Sedan,4,Individual,3.0,2810.15
+Toyota,Corolla,8.17,2025,154.3,2029.0,30.8,22777,Hybrid,Manual,Sedan,1,Individual,3.0,27353.01
+Honda,Accord,7.99,2012,181.3,1904.0,18.8,156764,Petrol,Automatic,Sedan,3,Dealer,3.0,3504.94
+Skoda,Octavia,8.03,2025,143.1,1332.0,18.6,2307,Petrol,Automatic,Sedan,1,Dealer,3.0,23716.42
+Ford,Escape,7.08,2013,411.1,4463.0,13.6,164409,Petrol,Automatic,SUV,3,Dealer,3.0,4701.49
+Mahindra,XUV700,7.29,2023,158.8,1795.0,16.2,55876,Petrol,Manual,SUV,3,Dealer,3.0,12921.7
+Maruti Suzuki,Swift,6.25,2021,101.6,1410.0,25.0,69002,Diesel,Manual,Hatchback,1,Individual,3.0,5175.74
+Kia,Sportage,7.35,2013,203.3,1499.0,21.6,197398,Petrol,Manual,SUV,2,Dealer,3.0,2799.26
+Toyota,RAV4,8.6,2014,165.0,2229.0,22.0,95040,Petrol,CVT,SUV,1,Dealer,3.0,6123.36
+Tata,Nexon,6.97,2020,115.0,1403.0,22.1,66291,Petrol,Manual,SUV,2,Dealer,4.0,5980.72
+Hyundai,Verna,7.47,2023,166.0,1770.0,21.4,30252,Diesel,Automatic,Sedan,1,Dealer,4.0,20072.3
+Tata,Nexon,6.78,2015,140.6,1719.0,,156253,Petrol,DCT,SUV,2,Certified Pre-Owned,3.0,3304.37
+Maruti Suzuki,Dzire,6.2,2013,92.8,1187.0,26.7,102719,Diesel,Manual,Sedan,1,Individual,3.0,2200.0
+Tata,Nexon,6.92,2019,129.5,1646.0,21.1,117520,Petrol,CVT,SUV,1,Individual,,5146.7
+Tata,Altroz,6.28,2017,115.0,1443.0,25.6,144173,CNG,DCT,Hatchback,3,Dealer,4.0,2825.96
+BMW,5 Series,9.41,2015,337.1,2597.0,15.1,142061,Petrol,Automatic,Luxury Sedan,1,Dealer,4.0,13385.08
+Honda,Civic,8.16,2013,158.3,1722.0,23.5,208834,Diesel,Automatic,Sedan,1,Dealer,4.0,3387.0
+Mercedes-Benz,C-Class,8.85,2022,333.4,2766.0,15.4,44708,Diesel,Automatic,Luxury Sedan,1,Individual,5.0,47357.84
+Maruti Suzuki,Swift,6.46,2022,95.0,1233.0,24.1,40450,Petrol,DCT,Hatchback,1,Dealer,3.0,6997.61
+BMW,5 Series,8.98,2023,315.1,2479.0,16.0,54152,Petrol,Automatic,Luxury Sedan,2,Individual,5.0,39783.23
+Skoda,Superb,7.89,2021,162.3,1341.0,21.3,39482,Diesel,Automatic,Sedan,2,Dealer,4.0,16780.2
+Mahindra,Scorpio-N,7.17,2017,143.2,1790.0,20.9,120836,Diesel,Manual,SUV,3,Dealer,3.0,4216.99
+Skoda,Kushaq,8.18,2020,146.1,1211.0,18.2,97841,Petrol,Manual,SUV,2,Dealer,3.0,8865.46
+Skoda,Slavia,7.38,2019,177.8,1641.0,19.0,104458,Diesel,Automatic,Sedan,2,Dealer,4.0,11366.78
+Volkswagen,Virtus,8.16,2021,,1349.0,18.7,35654,Petrol,Manual,Sedan,1,Dealer,4.0,14654.24
+BMW,3 Series,8.89,2013,,2968.0,14.5,174785,Diesel,Automatic,Luxury Sedan,4,Certified Pre-Owned,3.0,10637.49
+Tata,Punch,6.9,2021,113.4,1471.0,21.3,48343,Petrol,Manual,SUV,1,Dealer,4.0,7334.02
+Ford,Escape,6.97,2025,361.6,3791.0,15.0,17213,Diesel,Manual,SUV,2,Certified Pre-Owned,4.0,37426.0
+Hyundai,i20,7.34,2025,142.6,1687.0,20.5,12118,Petrol,CVT,Hatchback,1,Dealer,3.0,20130.08
+Toyota,Camry,8.64,2016,177.1,2291.0,26.9,87875,Hybrid,Automatic,Sedan,2,Individual,3.0,9017.19
+Tata,Nexon,6.5,2013,,1677.0,22.6,146932,Petrol,Automatic,SUV,1,Individual,3.0,2200.0
+Honda,Civic,8.08,2021,184.8,1788.0,18.6,70440,Petrol,CVT,Sedan,1,Certified Pre-Owned,5.0,16065.16
+Hyundai,i20,6.83,2022,146.0,1619.0,19.4,57457,Petrol,Manual,Hatchback,2,Dealer,4.0,12609.96
+Tata,Punch,6.75,2015,167.4,2003.0,18.4,185208,Petrol,Automatic,SUV,2,Individual,3.0,2975.14
+Mahindra,Scorpio-N,6.56,2016,158.5,1937.0,16.3,130983,Petrol,Manual,SUV,3,Individual,4.0,3592.59
+Toyota,Corolla,8.85,2024,187.5,2318.0,26.8,23489,Hybrid,CVT,Sedan,1,Dealer,4.0,41779.18
+Maruti Suzuki,Baleno,6.22,2014,105.3,1512.0,27.5,193235,CNG,Manual,Hatchback,2,Individual,3.0,2200.0
+Skoda,Kushaq,7.57,2011,172.8,1595.0,19.2,174863,Diesel,Automatic,SUV,3,Dealer,4.0,2671.87
+BMW,5 Series,8.9,2024,322.8,2590.0,14.1,27786,Petrol,Automatic,Luxury Sedan,1,Individual,3.0,49993.98
+BMW,3 Series,8.99,2020,293.2,2459.0,17.5,80062,Hybrid,DCT,Luxury Sedan,2,Individual,3.0,24630.96
+Toyota,Fortuner,8.8,2014,182.2,2336.0,25.8,154583,Hybrid,Manual,SUV,3,Dealer,3.0,5889.13
+Lexus,IS 300,9.25,2016,249.4,2302.0,17.6,160106,Petrol,DCT,Luxury Sedan,2,Dealer,4.0,10546.19
+Audi,Q7,8.72,2019,277.0,2431.0,15.3,67158,Diesel,DCT,SUV,3,Individual,4.0,22150.07
+Hyundai,i20,7.74,2022,131.6,0.0,24.1,38594,Electric,Automatic,Hatchback,1,Individual,4.0,12675.7
+Maruti Suzuki,Baleno,6.21,2018,91.3,1313.0,23.1,140987,Petrol,DCT,Hatchback,3,Dealer,3.0,2478.95
+Tata,Altroz,7.08,2024,110.8,1410.0,21.5,36435,Petrol,Automatic,Hatchback,1,Dealer,2.0,11163.15
+Honda,CR-V,7.71,2011,136.2,1659.0,21.9,245770,Petrol,Automatic,SUV,2,Certified Pre-Owned,4.0,2200.0
+Honda,Civic,7.79,2013,150.5,1640.0,23.3,121759,Diesel,Automatic,Sedan,1,Individual,3.0,3665.46
+Lexus,NX 350h,8.89,2015,280.3,2580.0,21.3,154739,Hybrid,Automatic,SUV,2,Dealer,4.0,13105.67
+Mahindra,Thar,7.2,2021,128.1,1710.0,18.4,71766,Petrol,Automatic,SUV,1,Dealer,5.0,7832.68
+Mercedes-Benz,GLE,9.19,2013,316.5,2430.0,14.3,205168,Petrol,DCT,SUV,2,Dealer,4.0,7627.48
+Lexus,ES 300h,9.68,2017,240.9,2402.0,18.8,94059,Petrol,Automatic,Luxury Sedan,2,Individual,4.0,13717.88
+Maruti Suzuki,Baleno,6.07,2014,92.3,1249.0,23.3,149346,Petrol,Manual,Hatchback,1,Dealer,2.0,2200.0
+Mahindra,Scorpio-N,6.98,2025,122.0,1535.0,17.8,12497,Petrol,Automatic,SUV,1,Certified Pre-Owned,3.0,16347.7
+Toyota,RAV4,8.87,2017,168.5,2253.0,24.5,90445,Diesel,Automatic,SUV,2,Individual,4.0,9480.55
+Maruti Suzuki,Brezza,6.57,2017,116.9,0.0,29.5,119380,Electric,Automatic,SUV,4,Certified Pre-Owned,2.0,3306.83
+Ford,Focus,7.53,2021,308.5,3408.0,14.8,74165,Petrol,CVT,Hatchback,3,Dealer,4.0,15164.32
+Volkswagen,Golf,,2023,135.4,1161.0,22.2,48014,Diesel,CVT,Hatchback,1,Dealer,4.0,16794.35
+Volkswagen,Polo,8.02,2011,184.1,1632.0,19.4,253383,Diesel,Manual,Hatchback,3,Dealer,4.0,2302.61
+Kia,EV6,7.26,2016,343.4,0.0,28.4,118491,Electric,Automatic,SUV,3,Dealer,4.0,11649.99
+Volkswagen,Tiguan,7.74,2022,180.6,1767.0,22.3,34598,Diesel,Manual,SUV,1,Dealer,2.0,20443.82
+Tata,Altroz,6.72,2012,124.8,1582.0,27.1,119233,CNG,DCT,Hatchback,2,Certified Pre-Owned,2.0,2200.0
+Hyundai,Verna,7.42,2012,137.8,1499.0,19.2,172355,Petrol,Manual,Sedan,2,Individual,4.0,2200.0
+Toyota,Camry,8.41,2011,225.9,2703.0,16.2,217260,Petrol,Automatic,Sedan,2,Dealer,4.0,4032.85
+Ford,Focus,7.21,2023,215.9,2160.0,17.5,31617,Diesel,Manual,Hatchback,2,Dealer,3.0,17928.01
+Audi,Q5,8.89,2012,256.9,2472.0,20.5,123159,Hybrid,DCT,SUV,4,Certified Pre-Owned,3.0,8146.08
+BMW,X5,9.15,2015,304.9,2489.0,15.0,103925,Petrol,DCT,SUV,4,Individual,4.0,11828.65
+Audi,A6,9.17,2024,267.4,2332.0,13.0,28816,Petrol,DCT,Luxury Sedan,1,Certified Pre-Owned,3.0,49409.42
+Mahindra,XUV300,7.46,2018,167.9,1880.0,19.2,135561,Diesel,DCT,SUV,2,Dealer,3.0,6970.79
+Mercedes-Benz,E-Class,8.95,2021,349.9,2673.0,14.7,2500000,Petrol,Automatic,Luxury Sedan,2,Dealer,4.0,38693.44
+Tata,Harrier,7.2,2022,130.2,1670.0,19.1,51449,Petrol,Manual,SUV,2,Individual,3.0,8554.66
+Tata,Nexon,7.26,2019,91.8,1374.0,,83184,Diesel, MANUAL,SUV,1,Individual,4.0,3919.61
+Tata,Altroz,6.82,2022,98.2,1269.0,26.8,60912,CNG,Automatic,Hatchback,3,Certified Pre-Owned,3.0,6903.66
+Mercedes-Benz,GLC,9.38,2022,300.5,2350.0,13.9,53166,Petrol,Automatic,SUV,1,Individual,4.0,36052.18
+Toyota,Camry,9.08,2012,201.3,2567.0,21.7,218775,Diesel,Manual,Sedan,3,Individual,4.0,3920.24
+Honda,Civic,8.45,2011,160.0,1867.0,23.5,137067,Hybrid,Automatic,Sedan,3,Dealer,4.0,3194.34
+Skoda,Slavia,7.81,2018,143.1,1450.0,21.8,87788,Diesel,Manual,Sedan,2,Individual,3.0,6912.4
+Mahindra,XUV300,7.18,2025,148.4,1764.0,16.2,18190,Petrol,Automatic,SUV,1,Certified Pre-Owned,4.0,21608.22
+BMW,5 Series,8.82,2017,367.1,3028.0,12.5,158927,Petrol,DCT,Luxury Sedan,2,Individual,5.0,16566.15
+Maruti Suzuki,Brezza,6.21,2012,86.0,1196.0,23.7,162311,Petrol,DCT,SUV,1,Individual,4.0,2200.0
+Toyota,RAV4,8.96,2016,189.5,2447.0,20.4,114943,Petrol,Manual,SUV,3,Individual,4.0,7389.45
+Maruti Suzuki,Swift,6.48,2025,105.2,1420.0,,20444,Petrol,Manual,Hatchback,1,Dealer,4.0,12742.52
+Audi,Q5,9.22,2021,311.3,2728.0,14.1,44744,Diesel,Automatic,SUV,2,Individual,3.0,39279.59
+Hyundai,Tucson,6.76,2024,127.0,1455.0,22.0,24298,Petrol,Automatic,SUV,1,Dealer,3.0,17013.39
+Toyota,Fortuner,8.92,2019,176.4,2069.0,22.2,119813,Petrol,Manual,SUV,1,Dealer,4.0,11926.48
+Mercedes-Benz,E-Class,9.09,2020,301.1,2359.0,15.9,50615,Diesel,Automatic,Luxury Sedan,1,Dealer,3.0,31466.73
+Skoda,Slavia,7.42,2022,168.6,1679.0,17.4,59667,Petrol,CVT,Sedan,1,Dealer,3.0,17105.72
+Maruti Suzuki,Baleno,6.47,2018,107.4,1440.0,,135575,Petrol,CVT,Hatchback,1,Dealer,3.0,3515.93
+Mahindra,XUV700,6.97,2012,132.3,1770.0,21.2,116676,Hybrid,Manual,SUV,1,Individual,4.0,2200.0
+Kia,Sonet,7.4,2019,283.1,1864.0,16.4,59648,Petrol,Automatic,SUV,3,Dealer,3.0,13753.16
+Ford,Escape,7.38,2024,396.5,4277.0,13.0,22419,Petrol,Manual,SUV,1,Dealer,3.0,34255.9
+Volkswagen,Virtus,7.85,2019,135.8,1218.0,22.6,64500,Diesel,DCT,Sedan,2,Individual,3.0,8067.09
+Kia,EV6,7.46,2012,216.7,0.0,28.1,245103,Electric,Automatic,SUV,1,Dealer,4.0,2702.31
+Mahindra,XUV700,6.81,2024,159.1,1892.0,17.3,9208,Petrol,Automatic,SUV,1,Dealer,,19438.66
+Toyota,RAV4,8.42,2025,215.3,2559.0,,16744,Petrol,Automatic,SUV,1,Individual,3.0,44318.46
+Mahindra,XUV700,6.62,2016,127.1,1806.0,21.1,152646,Diesel,Automatic,SUV,1,Dealer,3.0,3274.95
+Toyota,Corolla,8.65,2015,221.7,2615.0,17.7,143583,Petrol,CVT,Sedan,3,Individual,4.0,8006.42
+Volkswagen,Virtus,8.13,2011,126.9,1162.0,21.3,260000,diesel ,Manual,Sedan,2,Certified Pre-Owned,4.0,2200.0
+Ford,Escape,7.8,2011,278.1,2930.0,20.8,146181,Hybrid,Automatic,SUV,2,Dealer,4.0,3572.24
+Tata,Punch,6.69,2021,168.9,0.0,27.9,59961,Electric,Automatic,SUV,1,Dealer,3.0,12813.73
+Toyota,RAV4,8.77,2021,216.4,2549.0,23.0,88249,Hybrid,Manual,SUV,1,Individual,3.0,23284.04
+Toyota,Corolla,8.94,2024,171.3,2144.0,21.2,24606,Petrol,Manual,Sedan,1,Dealer,3.0,26783.04
+Hyundai,Creta,7.2,2014,147.8,0.0,30.5,118697,Electric,Automatic,SUV,4,Dealer,3.0,3308.26
+Ford,Bronco,6.96,2024,311.8,3303.0,18.6,35450,Diesel,Automatic,SUV,1,Individual,3.0,28751.33
+BMW,3 Series,8.99,2018,278.9,2094.0,13.9,119318,Petrol,Automatic,Luxury Sedan,1,Dealer,4.0,15640.46
+Kia,Sportage,7.47,2017,162.7,1248.0,20.6,149498,Petrol,Manual,SUV,2,Certified Pre-Owned,3.0,4359.59
+Mahindra,Thar,7.22,2018,149.2,1796.0,19.1,90748,Diesel,Manual,SUV,3,Individual,3.0,5420.77
+Audi,A4,9.09,2023,310.3,2637.0,13.2,40924,Petrol,DCT,Luxury Sedan,1,Dealer,3.0,50493.37
+Honda,Civic,8.31,2018,174.5,1933.0,24.0,109183,Diesel,Manual,Sedan,3,Certified Pre-Owned,3.0,8798.3
+Ford,Bronco,6.68,2024,,3541.0,16.0,20823,Diesel,Automatic,SUV,1,Dealer,4.0,36826.83
+Maruti Suzuki,Dzire,6.63,2016,85.8,1265.0,23.6,180254,Petrol,Manual,Sedan,2,Individual,3.0,2200.0
+Maruti Suzuki,Baleno,6.46,2012,103.0,0.0,,150678,Electric,Automatic,Hatchback,2,Individual,4.0,2200.0
+Skoda,Slavia,7.64,2021,177.0,1671.0,16.0,81535,Petrol,Manual,Sedan,1,Certified Pre-Owned,4.0,15198.0
+Maruti Suzuki,Swift,6.33,2018,95.7,1318.0,27.0,63154,CNG,CVT,Hatchback,3,Individual,4.0,3254.65
+Ford,Mustang,7.63,2013,,3778.0,13.8,106350,Petrol,Manual,Coupe,1,Individual,4.0,5371.21
+Mercedes-Benz,GLC,,2020,279.5,2197.0,14.8,76777,Petrol,Automatic,SUV,1,Dealer,4.0,25515.61
+Tata,Harrier,6.45,2020,153.4,1793.0,22.8,54222,Diesel,CVT,SUV,1,Dealer,3.0,9424.94
+Honda,Civic,8.01,2016,187.0,1902.0,21.3,182506,Diesel,Manual,Sedan,1,Individual,3.0,6270.94
+Mercedes-Benz,C-Class,9.55,2015,333.6,2651.0,13.1,117057,Petrol,Automatic,Luxury Sedan,1,Dealer,5.0,16027.12
+Skoda,Octavia,7.43,2012,160.4,1558.0,19.8,139176,Diesel,CVT,Sedan,3,Dealer,3.0,3170.31
+Toyota,Fortuner,8.68,2024,174.7,2099.0,21.2,25325,Petrol,DCT,SUV,1,Individual,4.0,28454.74
+BMW,3 Series,9.15,2018,322.1,0.0,30.4,109279,Electric,Automatic,Luxury Sedan,2,Individual,3.0,19375.44
+Audi,Q7,8.83,2019,284.1,2517.0,13.8,74018,Petrol,DCT,SUV,4,Dealer,3.0,21512.68
+Honda,Accord,7.86,2011,172.2,1850.0,21.7,163996,Diesel, DCT,Sedan,1,Dealer,5.0,3416.65
+Mahindra,Thar,6.92,2012,186.0,2181.0,,120244,Petrol,DCT,SUV,2,Dealer,,3326.54
+Volkswagen,Golf,7.64,2024,179.7,1528.0,23.4,36466,Hybrid,Automatic,Hatchback,1,Individual,4.0,26659.31
+Mahindra,XUV300,6.85,2024,175.0,2096.0,19.6,30593,Diesel,Automatic,SUV,1,Dealer,3.0,21265.29
+BMW,X5,8.92,2018,310.0,2391.0,15.3,142957,Hybrid,Automatic,SUV,2,Dealer,4.0,18951.74
+Mahindra,Thar,,2022,137.4,1625.0,16.3,65529,Petrol,CVT,SUV,1,Dealer,3.0,9588.69
+Honda,City,8.05,2022,172.6,1789.0,19.2,68403,Petrol,Manual,Sedan,3,Dealer,4.0,15844.69
+Skoda,Kushaq,8.07,2017,194.2,2009.0,17.1,128027,Petrol,Manual,SUV,1,Dealer,3.0,8757.98
+Maruti Suzuki,Brezza,6.65,2016,81.8,1189.0,24.7,144037,Petrol,CVT,SUV,2,Dealer,5.0,2200.0
+Toyota,Camry,8.57,2015,203.0,2347.0,17.5,109763,Petrol,Automatic,Sedan,2,Dealer,4.0,8198.71
+Lexus,NX 350h,8.72,2024,277.0,2362.0,20.9,22276,Hybrid,Automatic,SUV,1,Dealer,4.0,65245.1
+Kia,EV6,7.66,2011,227.6,0.0,31.7,147096,Electric,Automatic,SUV,2,Dealer,3.0,3245.42
+Toyota,Corolla,8.04,2013,221.5,2742.0,21.0,128723,Diesel,Automatic,Sedan,1,Dealer,2.0,7283.67
+Volkswagen,Tiguan,7.87,2016,148.9,1456.0,22.5,159706,Diesel,Automatic,SUV,2,Certified Pre-Owned,3.0,5471.55
+Kia,Sonet,7.14,2018,313.3,1934.0,16.2,132390,Petrol,CVT,SUV,2,Dealer,2.0,10825.43
+Mercedes-Benz,GLC,9.61,2024,330.5,2718.0,13.5,35502,Petrol,Automatic,SUV,1,Certified Pre-Owned,3.0,60711.07
+Honda,City,8.18,2011,185.5,1857.0,22.4,159969,Hybrid,Manual,Sedan,1,Individual,3.0,3623.77
+BMW,X5,9.04,2012,322.7,2850.0,14.7,178992,Petrol,Automatic,SUV,1,Dealer,4.0,7689.17
+Kia,EV6,7.8,2024,302.1,0.0,29.9,40438,Electric,Automatic,SUV,1,Dealer,4.0,39404.95
+Hyundai,i20,7.48,2018,165.3,1837.0,19.2,126334,Petrol,CVT,Hatchback,3,Dealer,3.0,6920.52
+Ford,Escape,7.71,2022,277.0,2966.0,16.8,29102,Petrol,Manual,SUV,2,Individual,4.0,19246.37
+Skoda,Octavia,7.25,2014,145.9,1181.0,21.8,214550,Diesel,DCT,Sedan,2,Individual,3.0,3023.2
+Volkswagen,Golf,7.6,2022,154.7,1315.0,20.8,39632,Diesel,CVT,Hatchback,2,Dealer,3.0,15256.54
+Hyundai,i20,7.3,2012,101.7,1292.0,20.7,203272,Petrol,CVT,Hatchback,2,Dealer,3.0,2200.0
+Ford,Focus,7.38,2014,235.7,2440.0,19.9,139848,Diesel,Manual,Hatchback,2,Dealer,4.0,4153.82
+Tata,Punch,6.68,2013,146.1,1852.0,24.0,171483,CNG,DCT,SUV,1,Dealer,3.0,2296.99
+Tata,Nexon,7.01,2012,143.3,1821.0,20.8,189768,Petrol,Manual,SUV,1,Dealer,3.0,2200.0
+Audi,Q7,8.98,2024,235.7,2261.0,18.7,28936,Diesel,Automatic,SUV,1,Individual,3.0,40671.1
+Mercedes-Benz,C-Class,9.51,2016,339.6,2660.0,14.3,137558,Petrol,DCT,Luxury Sedan,2,Individual,4.0,14825.25
+Mahindra,Thar,7.14,2015,125.7,1698.0,,101277,Petrol,CVT,SUV,3,Individual,3.0,2602.36
+Maruti Suzuki,Brezza,6.39,2024,93.6,1284.0,23.7,33778,Petrol,DCT,SUV,1,Individual,3.0,8428.15
+Hyundai,i20,6.85,2013,152.8,1740.0,22.1,173927,Diesel,Manual,Hatchback,3,Individual,3.0,2386.06
+Ford,Focus,7.11,2023,390.9,4319.0,13.9,44601,Petrol,Manual,Hatchback,1,Dealer,3.0,28882.7
+Ford,Focus,7.5,2011,282.2,3104.0,19.7,239489,Hybrid,Automatic,Hatchback,3,Individual,3.0,2313.24
+Mercedes-Benz,C-Class,9.21,2025,309.5,2553.0,16.7,9486,Petrol,Automatic,Luxury Sedan,1,Dealer,4.0,63706.6
+Toyota,RAV4,8.52,2016,177.7,2249.0,19.6,126195,Petrol,Manual,SUV,1,Certified Pre-Owned,4.0,8141.11
+Volkswagen,Virtus,7.67,2011,127.5,1166.0,18.4,196201,Petrol,Manual,Sedan,2,Individual,,2200.0
+Mahindra,XUV300,7.2,2014,188.1,2072.0,16.0,186391,Diesel,Manual,SUV,3,Dealer,5.0,3487.07
+Honda,CR-V,,2023,148.0,1602.0,25.7,46460,Hybrid,Automatic,SUV,1,Certified Pre-Owned,4.0,20440.17
+BMW,X3,9.27,2024,260.0,2200.0,16.7,17900,Petrol,Automatic,SUV,1,Individual,4.0,41413.26
+Kia,Seltos,7.27,2012,255.4,1713.0,21.8,145491,Diesel,Manual,SUV,1,Dealer,3.0,3877.68
+Tata,Harrier,6.69,2013,121.0,1457.0,19.3,219123,Petrol,Manual,SUV,2,Individual,3.0,2200.0
+Hyundai,Creta,7.78,2025,119.6,1408.0,22.1,18760,Diesel,CVT,SUV,1,Certified Pre-Owned,2.0,19177.85
+Ford,Mustang,7.36,2012,213.6,2124.0,17.3,153895,Petrol,CVT,Coupe,1,Certified Pre-Owned,4.0,2861.53
+Ford,Focus,7.03,2018,,3581.0,17.4,125550,Diesel,Manual,Hatchback,3,Dealer,2.0,8667.37
+Tata,Nexon,6.81,2016,136.0,0.0,28.5,145453,Electric,Automatic,SUV,2,Certified Pre-Owned,2.0,3805.08
+Honda,CR-V,,2023,148.0,1602.0,25.7,46460,Hybrid,Automatic,SUV,1,Certified Pre-Owned,4.0,20440.17
+Honda,Civic,7.68,2016,146.6,1689.0,21.9,179808,Petrol,Automatic,Sedan,3,Dealer,4.0,3851.14
+Mahindra,Scorpio-N,7.2,2012,138.6,1745.0,18.6,113659,Petrol,Manual,SUV,2,Individual,3.0,2200.0
+Porsche,Cayenne,9.95,2024,399.2,2493.0,10.5,30917,Petrol,DCT,SUV,1,Dealer,4.0,94950.75
+BMW,3 Series,8.96,2023,323.0,2498.0,14.5,33873,Petrol,Automatic,Luxury Sedan,1,Dealer,4.0,45723.77
+Skoda,Kushaq,8.21,2022,151.5,1234.0,18.9,61893,Petrol,Manual,SUV,3,Individual,3.0,12723.9
+Ford,Escape,6.83,2014,340.8,3845.0,17.0,220941,Hybrid,CVT,SUV,2,Dealer,3.0,4712.62
+Porsche,Panamera,9.48,2023,282.2,2017.0,14.8,19322,Diesel,Automatic,Luxury Sedan,1,Individual,4.0,55076.15
+Ford,Bronco,7.23,2020,334.6,3665.0,16.4,94815,Diesel,Automatic,SUV,2,Dealer,4.0,14606.43
+Volkswagen,Virtus,8.08,2017,192.6,1595.0,16.9,158483,Petrol,CVT,Sedan,1,Individual,4.0,7205.39
+Kia,Sportage,7.55,2024,195.2,1514.0,19.7,32039,Petrol,Automatic,SUV,1,Certified Pre-Owned,4.0,25355.49
+Maruti Suzuki,Swift,6.39,2018,107.1,1266.0,22.8,57132,Petrol,CVT,Hatchback,2,Certified Pre-Owned,3.0,4222.9
+Honda,Accord,7.88,2020,177.2,1806.0,19.0,94612,Petrol,CVT,Sedan,1,Dealer,4.0,11852.03
+Mahindra,Scorpio-N,6.88,2016,162.4,1780.0,15.6,78947,Petrol,CVT,SUV,1,Dealer,3.0,5182.33
+Volkswagen,Virtus,7.84,2013,194.0,1639.0,17.1,121262,Petrol,CVT,Sedan,2,Certified Pre-Owned,3.0,4941.89
+Ford,Focus,7.48,2022,349.2,3754.0,19.5,51583,Hybrid,Manual,Hatchback,3,Individual,3.0,20608.39
+Lexus,ES 300h,8.77,2018,275.9,2521.0,20.3,69119,Diesel,DCT,Luxury Sedan,1,Dealer,4.0,23231.89
+Mahindra,Scorpio-N,7.56,2018,171.4,1865.0,19.7,138257,Diesel,CVT,SUV,3,Dealer,4.0,6840.89
+Ford,Escape,7.45,2018,194.8,1940.0,20.9,142755,Hybrid,CVT,SUV,1,Dealer,3.0,7236.01
+Toyota,RAV4,8.53,2016,204.6,2343.0,18.7,126624,Petrol,DCT,SUV,3,Dealer,4.0,9155.06
+Mercedes-Benz,GLE,9.04,2015,361.1,2796.0,15.6,159935,Diesel,Automatic,SUV,1,Certified Pre-Owned,4.0,16746.95
+Mercedes-Benz,C-Class,9.54,2021,295.5,2363.0,17.7,69784,Hybrid,Automatic,Luxury Sedan,3,Dealer,5.0,34013.97
+Audi,A6,9.01,2023,306.5,2792.0,15.9,32786,Diesel,DCT,Luxury Sedan,1,Dealer,3.0,55440.82
+Tata,Punch,6.79,2017,98.9,1274.0,28.0,100967,Diesel,Automatic,SUV,2,Individual,2.0,2974.34
+Mercedes-Benz,GLE,9.15,2015,304.2,2216.0,15.8,172907,Petrol,DCT,SUV,1,Dealer,3.0,11479.63
+Toyota,RAV4,8.52,2018,145.3,1869.0,29.2,91884,Hybrid,Manual,SUV,2,Dealer,3.0,8341.7
+Mahindra,XUV300,6.78,2025,135.9,1733.0,16.8,6774,Petrol,CVT,SUV,2,Dealer,4.0,18094.77
+Mercedes-Benz,C-Class,8.92,2012,,2615.0,11.9,139329,Petrol,Automatic,Luxury Sedan,3,Dealer,3.0,8457.79
+Volkswagen,Tiguan,,2020,185.1,1587.0,20.4,64694,Diesel,Manual,SUV,1,Certified Pre-Owned,3.0,15119.02
+Toyota,Corolla,8.64,2013,190.5,2478.0,18.3,243559,Petrol,Automatic,Sedan,3,Individual,4.0,3568.22
+Toyota,Camry,9.33,2013,217.9,2514.0,22.2,173741,Hybrid,Manual,Sedan,1,Dealer,3.0,7633.44
+Porsche,Cayenne,9.43,2025,342.7,2292.0,9.6,11642,Petrol,DCT,SUV,1,Dealer,3.0,89423.97
+Skoda,Superb,7.79,2024,151.3,1422.0,18.6,31830,Petrol,Automatic,Sedan,1,Individual,2.0,19778.6
+Mercedes-Benz,GLC,9.32,2011,312.8,2455.0,13.2,197358,Petrol,Automatic,SUV,1,Certified Pre-Owned,4.0,7137.46
+Lexus,ES 300h,9.08,2018,243.9,2554.0,20.9,140924,Petrol,Automatic,Luxury Sedan,1,Dealer,3.0,15660.75
+Toyota,RAV4,8.58,2011,212.8,2440.0,21.8,251918,Hybrid,Automatic,SUV,2,Dealer,5.0,4124.24
+Maruti Suzuki,Brezza,,2018,90.2,1113.0,23.5,138116,Petrol,CVT,SUV,2,Individual,3.0,2343.08
+Toyota,Corolla,8.57,2012,186.9,2164.0,20.3,169611,Petrol,CVT,Sedan,2,Dealer,4.0,4367.94
+Volkswagen,Tiguan,,2021,168.1,1512.0,21.4,37536,Diesel,Automatic,SUV,2,Certified Pre-Owned,5.0,16679.52
+Skoda,Superb,7.1,2011,198.3,1819.0,21.8,237659,Diesel,Manual,Sedan,3,Individual,3.0,2359.88
+Honda,Civic,8.0,2012,174.1,1812.0,25.4,124165,Hybrid,Automatic,Sedan,2,Individual,4.0,4088.69
+Honda,CR-V,7.92,2015,152.2,1584.0,28.1,142661,Hybrid,Manual,SUV,4,Individual,2.0,3856.86
+Tata,Altroz,6.74,2021,144.1,1868.0,25.7,73827,CNG,Manual,Hatchback,2,Individual,3.0,8450.08
+Honda,CR-V,7.91,2011,170.2,1733.0,21.4,256309,Diesel,Manual,SUV,1,Dealer,4.0,2200.0
+BMW,3 Series,8.91,2022,307.0,2546.0,16.1,41124,Petrol,Automatic,Luxury Sedan,1,Individual,3.0,34332.67
+Audi,Q5,8.99,2015,257.6,0.0,26.3,167903,Electric,Automatic,SUV,2,Dealer,4.0,11234.49
+Tata,Harrier,6.45,2014,155.6,1840.0,23.5,113653,CNG,DCT,SUV,3,Dealer,4.0,2970.49
+Tata,Harrier,6.89,2020,101.5,1477.0,27.1,72666,Diesel,Automatic,SUV,2,Certified Pre-Owned,3.0,5368.74
+BMW,3 Series,8.96,2015,305.2,2544.0,15.7,93564,Petrol,Automatic,Luxury Sedan,1,Dealer,4.0,13415.87
+Porsche,Cayenne,9.86,2020,495.2,0.0,30.2,56205,Electric,Automatic,SUV,1,Certified Pre-Owned,4.0,81444.74
+BMW,3 Series,8.94,2018,308.0,2557.0,18.5,133143,Diesel,Automatic,Luxury Sedan,2,Dealer,3.0,16661.7
+Kia,Sonet,6.99,2018,257.6,1641.0,21.0,89751,Diesel,CVT,SUV,2,Dealer,3.0,10368.41
+Maruti Suzuki,Swift,6.43,2017,96.6,1255.0,23.0,130002,Petrol,CVT,Hatchback,2,Certified Pre-Owned,4.0,2545.04
+Tata,Harrier,6.81,2024,93.5,1256.0,24.8,37600,Diesel,CVT,SUV,1,Certified Pre-Owned,4.0,10686.59
+Hyundai,Creta,7.54,2012,131.5,1690.0,25.2,131611,CNG,CVT,SUV,4,Dealer,4.0,2269.46
+Volkswagen,Golf,7.93,2022,182.4,1587.0,20.1,37824,Diesel,Manual,Hatchback,1,Dealer,4.0,18171.76
+Lexus,ES 300h,9.13,2021,239.1,2439.0,24.6,50328,Hybrid,Automatic,Luxury Sedan,1,Certified Pre-Owned,4.0,33818.3
+Maruti Suzuki,Baleno,6.83,2017,97.3,1315.0,21.6,97169,Petrol,Manual,Hatchback,2,Certified Pre-Owned,2.0,2796.7
+Ford,Mustang,7.71,2025,391.1,4267.0,13.5,20026,Petrol,Manual,Coupe,1,Dealer,4.0,40040.98
+Tata,Harrier,6.77,2017,149.7,1934.0,19.2,96626,Petrol,Automatic,SUV,2,Dealer,3.0,5769.9
+Mercedes-Benz,E-Class,9.72,2021,365.2,2896.0,12.2,50903,Petrol,Automatic,Luxury Sedan,1,Certified Pre-Owned,3.0,48198.83
+Skoda,Octavia,,2014,181.5,1722.0,20.0,155522,Diesel,Automatic,Sedan,1,Dealer,4.0,5892.72
+Audi,A4,8.86,2011,323.7,0.0,25.4,200746,Electric,Automatic,Luxury Sedan,1,Individual,3.0,7372.12
+Maruti Suzuki,Dzire,6.3,2022,107.2,1440.0,23.7,50045,Diesel,Manual,Sedan,2,Individual,2.0,7218.65
+Lexus,IS 300,8.49,2017,226.8,2352.0,24.9,125543,Hybrid, AUTOMATIC,Luxury Sedan,3,Dealer,4.0,12454.74
+Mercedes-Benz,E-Class,9.33,2020,329.3,0.0,31.4,99161,Electric,Automatic,Luxury Sedan,1,Dealer,4.0,29379.5
+Maruti Suzuki,Dzire,6.67,2014,111.3,0.0,24.7,216977,Electric,Automatic,Sedan,1,Individual,4.0,2200.0
+Maruti Suzuki,Swift,6.38,2016,91.4,1260.0,28.7,81238,Diesel,Manual,Hatchback,2,Dealer,4.0,2491.26
+Toyota,RAV4,8.87,2021,186.5,2186.0,27.8,67056,Hybrid,Automatic,SUV,1,Certified Pre-Owned,4.0,23080.86
+Kia,Sonet,7.43,2022,187.6,1592.0,22.5,45972,Diesel,DCT,SUV,2,Individual,2.0,14554.71
+Audi,A4,8.69,2012,305.2,2772.0,15.3,254130,Diesel,DCT,Luxury Sedan,2,Individual,3.0,6019.84
+Mercedes-Benz,C-Class,9.09,2015,304.8,2289.0,14.6,123342,Petrol,DCT,Luxury Sedan,3,Dealer,4.0,11851.11
+Mahindra,XUV300,7.09,2022,184.5,2040.0,15.5,45221,Petrol,Manual,SUV,1,Dealer,4.0,16073.8
+Volkswagen,Tiguan,8.27,2022,177.6,1552.0,,47016,Diesel,Manual,SUV,1,Individual,3.0,17206.62
+Tata,Altroz,6.95,2023,113.8,1520.0,24.8,25511,Diesel,Automatic,Hatchback,2,Dealer,4.0,11925.87
+Hyundai,i20,7.12,2012,154.6,1722.0,21.8,126472,Petrol,Manual,Hatchback,2,Certified Pre-Owned,,2886.26
+Hyundai,Verna,7.25,2019,122.5,1585.0,21.0,105488,Petrol,Manual,Sedan,1,Certified Pre-Owned,2.0,6533.2
+Kia,Seltos,7.34,2022,165.5,1475.0,21.6,66071,Petrol,Automatic,SUV,1,Individual,4.0,10905.59
+Audi,Q7,8.84,2021,300.0,2749.0,,90658,Diesel,DCT,SUV,1,Dealer,3.0,29579.8
+Kia,Sonet,7.44,2023,155.2,1437.0,20.5,28415,Petrol,CVT,SUV,2,Dealer,3.0,13417.8
+Honda,Civic,7.9,2022,151.2,1643.0,22.7,51818,Diesel,DCT,Sedan,1,Certified Pre-Owned,4.0,17026.7
+Honda,Civic,7.99,2020,148.6,1662.0,26.3,101843,Hybrid,Manual,Sedan,2,Individual,3.0,8575.15
+Ford,Escape,7.23,2016,283.1,2936.0,14.6,91989,Petrol,DCT,SUV,2,Certified Pre-Owned,3.0,6708.08
+Mahindra,Scorpio-N,7.24,2020,125.8,1747.0,18.9,59369,Petrol,Manual,SUV,2,Individual,3.0,5853.72
+Mahindra,Scorpio-N,7.04,2023,153.3,1831.0,20.2,44751,Diesel,Manual,SUV,1,Individual,3.0,13617.94
+Kia,EV6,7.32,2019,289.1,0.0,30.7,118696,Electric,Automatic,SUV,2,Certified Pre-Owned,2.0,12803.44
+Mahindra,XUV700,6.81,2020,187.4,2179.0,,82381,Diesel,Automatic,SUV,2,Dealer,3.0,11002.19
+Volkswagen,Tiguan,8.07,2011,169.4,1420.0,17.5,182598,Petrol,Automatic,SUV,4,Dealer,3.0,2307.65
+Porsche,Cayenne,9.14,2024,341.5,2362.0,11.7,23895,Petrol,Automatic,SUV,1,Individual,4.0,68022.03
+Mercedes-Benz,E-Class,9.05,2018,289.2,2296.0,20.0,85499,Hybrid,Automatic,Luxury Sedan,4,Dealer,4.0,19335.0
+Lexus,NX 350h,9.42,2021,265.3,2473.0,23.4,42960,Hybrid,Automatic,SUV,3,Individual,4.0,32382.34
+Toyota,RAV4,8.55,2014,186.6,2226.0,19.7,160023,Petrol,Manual,SUV,3,Individual,3.0,4519.91
+BMW,X5,8.73,2020,307.1,2429.0,14.4,99747,Petrol,Automatic,SUV,1,Individual,3.0,21280.9
+Maruti Suzuki,Brezza,,2024,102.2,1476.0,27.0,31712,Diesel,DCT,SUV,1,Dealer,3.0,11555.93
+Audi,Q7,8.91,2021,321.8,3017.0,11.6,63800,Petrol,DCT,SUV,1,Dealer,3.0,34769.57
+Hyundai,Creta,6.97,2019,126.0,1545.0,19.9,98679,Petrol,Manual,SUV,2,Individual,4.0,5442.15
+Ford,Bronco,7.16,2017,267.8,2908.0,14.6,137932,Petrol,Manual,SUV,2,Dealer,4.0,6655.48
+Kia,Seltos,7.65,2016,209.8,1528.0,23.0,81475,Diesel,Manual,SUV,1,Individual,3.0,6673.43
+Toyota,RAV4,9.1,2019,223.8,2712.0,20.1,68888,Diesel,DCT,SUV,3,Individual,4.0,19023.49
+Maruti Suzuki,Baleno,6.08,2025,108.3,1378.0,21.9,16060,Petrol,Manual,Hatchback,2,Dealer,3.0,12672.88
+Tata,Punch,6.65,2015,151.7,1811.0,20.6,161362,Petrol,CVT,SUV,1,Individual,2.0,3035.92
+Maruti Suzuki,Swift,6.27,2024,104.6,1438.0,27.7,29398,CNG,CVT,Hatchback,1,Certified Pre-Owned,3.0,10927.8
+Mercedes-Benz,C-Class,9.1,2014,294.3,2390.0,18.4,189290,Hybrid,Automatic,Luxury Sedan,3,Individual,3.0,8153.03
+Mercedes-Benz,C-Class,8.85,2013,334.7,2647.0,,177019,Petrol,Automatic,Luxury Sedan,1,Individual,3.0,8519.78
+Mahindra,Thar,7.59,2020,137.4,1788.0,18.3,51825,Petrol,CVT,SUV,2,Dealer,3.0,7609.1
+BMW,X5,9.03,2020,321.9,2674.0,13.9,56220,Petrol,Automatic,SUV,2,Dealer,3.0,27173.17
+Mercedes-Benz,C-Class,9.6,2022,,2778.0,14.2,43670,Diesel,DCT,Luxury Sedan,1,Individual,4.0,44315.03
+Audi,Q5,8.64,2018,241.8,2360.0,19.8,138549,Hybrid,Automatic,SUV,2,Certified Pre-Owned,4.0,16002.68
+Toyota,Fortuner,8.89,2020,224.1,2550.0,17.8,61681,Petrol,Automatic,SUV,3,Dealer,3.0,21601.62
+Toyota,Corolla,8.96,2024,,2378.0,21.6,17164,Petrol,CVT,Sedan,1,Individual,4.0,30208.52
+Porsche,Macan,9.98,2021,276.9,2014.0,10.4,49213,Petrol,Automatic,SUV,1,Dealer,3.0,39402.08
+Maruti Suzuki,Swift,6.89,2025,111.3,1520.0,22.2,26064,Petrol,CVT,Hatchback,1,Dealer,4.0,13469.12
+Mercedes-Benz,GLE,9.42,2020,403.8,0.0,30.4,82888,Electric,Automatic,SUV,2,Individual,4.0,43068.47
+Skoda,Octavia,7.84,2016,170.0,1638.0,18.0,174739,Petrol,Manual,Sedan,2,Dealer,4.0,5130.43
+Hyundai,i20,6.99,2015,114.3,1316.0,23.8,189096,Diesel,Manual,Hatchback,3,Individual,3.0,2200.0
+Tata,Nexon,,2019,100.2,1238.0,25.4,97254,Diesel,Manual,SUV,3,Certified Pre-Owned,4.0,4123.29
+Honda,Accord,7.72,2016,147.2,1597.0,21.0,127631,Petrol,CVT,Sedan,4,Individual,3.0,3960.15
+Kia,Sonet,6.99,2018,257.6,1641.0,21.0,89751,Diesel,CVT,SUV,2,Dealer,3.0,10368.41
+Kia,Sportage,7.42,2014,144.3,1258.0,22.3,201436,Petrol,DCT,SUV,2,Dealer,3.0,2200.0
+Toyota,Fortuner,8.96,2018,207.1,2566.0,18.4,131472,Petrol,CVT,SUV,2,Dealer,4.0,11944.69
+Mercedes-Benz,E-Class,9.27,2019,349.8,0.0,22.2,98914,Electric,Automatic,Luxury Sedan,3,Individual,4.0,24738.99
+Toyota,Camry,8.81,2023,212.0,2504.0,17.9,29244,Petrol,DCT,Sedan,1,Certified Pre-Owned,3.0,36410.43
+Hyundai,Tucson,7.31,2015,116.9,1447.0,21.9,209776,Petrol,CVT,SUV,4,Certified Pre-Owned,3.0,2524.45
+Maruti Suzuki,Baleno,6.18,2014,95.1,1355.0,26.7,137216,Diesel,Automatic,Hatchback,1,Dealer,3.0,2200.0
+Volkswagen,Golf,7.95,2016,164.5,1496.0,18.6,89481,Petrol,CVT,Hatchback,1,Dealer,2.0,6397.74
+Volkswagen,Virtus,7.73,2020,124.5,1096.0,18.4,77177,Petrol,Automatic,Sedan,3,Certified Pre-Owned,3.0,8236.2
+Toyota,Corolla,8.31,2023,188.7,2416.0,25.2,37709,Hybrid,Automatic,Sedan,1,Dealer,3.0,30470.78
+Ford,Mustang,7.02,2015,335.3,3442.0,14.8,118149,Petrol,DCT,Coupe,1,Dealer,3.0,7121.25
+BMW,3 Series,8.71,2011,293.6,2339.0,17.1,117203,Petrol,DCT,Luxury Sedan,2,Individual,4.0,6555.46
+Volkswagen,Tiguan,7.68,2025,151.5,1330.0,17.6,15574,Petrol,Automatic,SUV,1,Dealer,3.0,25986.87
+Hyundai,i20,7.09,2017,133.9,1438.0,21.2,121788,Petrol,DCT,Hatchback,3,Individual,3.0,4704.48
+Tata,Harrier,6.64,2015,104.5,1384.0,21.8,192918,Petrol,CVT,SUV,3,Certified Pre-Owned,3.0,2200.0
+Honda,City,,2016,151.3,1730.0,20.6,114222,Petrol, AUTOMATIC,Sedan,2,Individual,3.0,5405.08
+Skoda,Octavia,7.77,2022,157.8,1476.0,19.3,39221,Petrol,Manual,Sedan,1,Individual,3.0,16760.27
+Porsche,Cayenne,9.87,2021,373.4,2452.0,11.6,62507,Petrol,Automatic,SUV,1,Individual,4.0,48715.63
+Tata,Altroz,,2020,148.5,1861.0,22.8,103775,Diesel,Manual,Hatchback,2,Certified Pre-Owned,4.0,7963.24
+Tata,Punch,6.58,2023,127.8,1619.0,24.4,38042,Diesel,Automatic,SUV,1,Dealer,3.0,13451.6
+Volkswagen,Virtus,7.9,2021,165.3,1381.0,19.3,52553,Diesel,Manual,Sedan,1,Individual,5.0,13908.18
+Toyota,Corolla,8.69,2018,196.3,2503.0,24.3,73776,hybrid ,Automatic,Sedan,2,Certified Pre-Owned,3.0,15460.13
+Honda,CR-V,7.95,2013,146.6,1647.0,25.8,149052,Hybrid,Manual,SUV,1,Dealer,3.0,3733.73
+Skoda,Kushaq,7.33,2015,192.7,1697.0,19.8,177528,Diesel,Manual,SUV,1,Dealer,3.0,5655.6
+Toyota,Corolla,8.47,2016,174.2,2159.0,24.4,82480,Diesel,Automatic,Sedan,3,Individual,4.0,7509.86
+BMW,3 Series,9.19,2020,346.5,0.0,27.2,57790,Electric,Automatic,Luxury Sedan,1,Certified Pre-Owned,4.0,33962.21
+Mercedes-Benz,GLC,9.45,2019,376.9,0.0,23.0,97759,Electric,Automatic,SUV,2,Certified Pre-Owned,3.0,30456.41
+BMW,X3,8.83,2011,269.9,2341.0,22.0,248277,Hybrid,Automatic,SUV,2,Certified Pre-Owned,2.0,4808.12
+Toyota,Camry,9.11,2015,167.0,2161.0,25.9,83114,Hybrid,Manual,Sedan,1,Certified Pre-Owned,4.0,8996.37
+BMW,3 Series,9.38,2021,355.0,2760.0,13.0,41680,Petrol,DCT,Luxury Sedan,1,Individual,4.0,39277.33
+Tata,Nexon,6.87,2012,102.4,1389.0,24.2,157149,Diesel, MANUAL,SUV,2,Individual,4.0,2200.0
+Toyota,Corolla,8.73,2020,197.4,2461.0,24.9,56514,Hybrid,Manual,Sedan,2,Certified Pre-Owned,4.0,21561.9
+Toyota,RAV4,8.26,2020,162.6,1997.0,23.4,105831,Petrol,Manual,SUV,3,Certified Pre-Owned,4.0,10830.83
+Ford,Bronco,7.08,2023,199.0,1932.0,20.7,29672,Diesel,Automatic,SUV,2,Certified Pre-Owned,3.0,18429.93
+Tata,Altroz,6.63,2018,158.4,1812.0,21.2,98881,Petrol,Manual,Hatchback,2,Certified Pre-Owned,4.0,6458.1
+Kia,Sportage,7.79,2012,239.8,1634.0,18.1,155872,Petrol,Manual,SUV,2,Individual,3.0,3173.11
+Ford,Bronco,7.09,2011,279.3,2930.0,18.8,210656,Diesel,Manual,SUV,2,Individual,4.0,2302.14
+BMW,5 Series,8.92,2017,317.8,2518.0,17.8,77141,Hybrid,Automatic,Luxury Sedan,3,Dealer,3.0,19862.98
+Hyundai,Creta,6.95,2015,140.7,1567.0,21.3,165869,Petrol,Manual,SUV,3,Certified Pre-Owned,3.0,3382.46
+Kia,Seltos,6.96,2013,164.1,1305.0,20.1,235517,Petrol,Manual,SUV,2,Dealer,4.0,2200.0
+BMW,X3,8.91,2023,308.1,2613.0,18.7,41491,Hybrid,Automatic,SUV,1,Certified Pre-Owned,4.0,53013.21
+Porsche,Cayenne,9.51,2014,,2832.0,9.8,152444,Petrol,Automatic,SUV,1,Certified Pre-Owned,3.0,19390.11
+Mercedes-Benz,GLE,9.14,2013,313.7,2519.0,16.8,205997,Petrol,Automatic,SUV,3,Dealer,4.0,7577.09
+Ford,Bronco,7.66,2011,260.8,2660.0,15.2,201022,Petrol,DCT,SUV,2,Individual,3.0,2233.43
+Toyota,Fortuner,8.91,2020,159.8,1931.0,22.6,90915,Petrol,DCT,SUV,1,Individual,4.0,12684.56
+Maruti Suzuki,Brezza,6.49,2014,108.1,1517.0,22.0,147398,Petrol,Manual,SUV,1,Individual,,2200.0
+Honda,Accord,8.0,2025,162.3,1695.0,24.4,19038,Hybrid,Automatic,Sedan,1,Individual,4.0,30870.57
+Maruti Suzuki,Brezza,6.0,2013,109.5,1545.0,21.8,151174,Petrol,Manual,SUV,2,Certified Pre-Owned,4.0,2200.0
+BMW,3 Series,9.03,2023,343.2,2688.0,13.4,55983,Petrol,Automatic,Luxury Sedan,1,Certified Pre-Owned,4.0,47411.12
+Volkswagen,Virtus,7.75,2022,171.5,1494.0,22.3,49466,Hybrid,Manual,Sedan,1,Individual,3.0,17229.91
+Kia,Seltos,7.68,2018,220.2,1577.0,19.6,62677,Petrol,Automatic,SUV,1,Certified Pre-Owned,2.0,10843.27
+Kia,Sportage,,2024,165.7,1368.0,19.9,41509,Petrol,Automatic,SUV,1,Dealer,4.0,17480.11
+Porsche,Cayenne,9.64,2013,322.3,2324.0,10.1,111043,Petrol,DCT,SUV,2,Dealer,4.0,13838.99
+Tata,Punch,6.53,2014,136.4,1681.0,18.6,204842,Petrol,Automatic,SUV,2,Certified Pre-Owned,3.0,2200.0
+Skoda,Superb,7.43,2022,150.4,1228.0,18.2,45032,Petrol,Automatic,Sedan,2,Dealer,4.0,15126.38
+Tata,Punch,6.57,2023,95.2,1174.0,21.7,29060,Petrol,Automatic,SUV,1,Dealer,3.0,8398.05
+Tata,Nexon,6.45,2016,135.8,1570.0,21.2,147106,Petrol,CVT,SUV,2,Individual,,3156.42
+Mahindra,XUV300,6.86,2014,153.8,1838.0,19.7,147959,Diesel,Manual,SUV,2,Dealer,3.0,3062.31
+Tata,Harrier,6.35,2019,150.7,1721.0,22.3,93629,Diesel,Manual,SUV,3,Individual,4.0,6025.58
+Mercedes-Benz,C-Class,9.16,2019,315.4,2553.0,16.5,68138,Diesel,DCT,Luxury Sedan,2,Dealer,4.0,28917.18
+Tata,Punch,6.91,2019,130.5,1732.0,23.2,89699,Diesel,CVT,SUV,2,Dealer,3.0,6234.55
+Porsche,911 Carrera,9.69,2012,361.9,2354.0,8.8,247437,Petrol,DCT,Coupe,2,Certified Pre-Owned,4.0,10216.92
+Mahindra,Scorpio-N,7.12,2016,171.6,1933.0,16.4,105089,Petrol,Manual,SUV,1,Individual,4.0,4663.64
+Hyundai,i20,6.96,2022,127.9,1386.0,20.5,68982,Petrol,Manual,Hatchback,1,Dealer,4.0,10910.78
+Mercedes-Benz,C-Class,,2011,341.5,2750.0,14.6,205515,Petrol,DCT,Luxury Sedan,4,Dealer,4.0,6578.8
+Kia,EV6,7.8,2025,200.4,0.0,31.2,11550,Electric,Automatic,SUV,2,Certified Pre-Owned,4.0,28664.9
+Toyota,RAV4,8.66,2012,204.9,2460.0,24.6,186850,Hybrid,Manual,SUV,2,Individual,3.0,4306.85
+Toyota,RAV4,9.07,2011,195.5,2240.0,25.3,164545,Hybrid,Manual,SUV,3,Individual,4.0,4370.86
+Toyota,Camry,8.79,2016,189.2,2145.0,23.0,181214,Diesel,Manual,Sedan,2,Certified Pre-Owned,4.0,6779.92
+Kia,Sonet,7.29,2020,214.0,1539.0,21.7,110142,Diesel,DCT,SUV,2,Individual,4.0,10310.15
+BMW,X3,8.73,2020,300.2,2342.0,14.0,55309,Petrol,DCT,SUV,1,Dealer,3.0,29097.91
+Skoda,Octavia,7.42,2023,142.3,1336.0,18.0,50807,Petrol,DCT,Sedan,1,Individual,3.0,14392.62
+Toyota,Corolla,8.96,2011,200.4,2587.0,22.5,197433,Diesel,Automatic,Sedan,2,Dealer,4.0,4266.46
+BMW,X5,8.8,2017,312.7,2381.0,16.7,127781,Diesel,DCT,SUV,1,Individual,4.0,16212.06
+Volkswagen,Tiguan,8.02,2019,124.4,1103.0,20.4,115792,Petrol,Automatic,SUV,2,Individual,3.0,6089.71
+Skoda,Slavia,7.52,2017,190.8,1628.0,22.3,96921,Hybrid,CVT,Sedan,1,Individual,3.0,9869.2
+Mercedes-Benz,GLE,9.25,2013,330.5,0.0,26.6,191609,Electric,Automatic,SUV,2,Individual,3.0,8512.61
+Audi,Q7,8.94,2016,299.6,2799.0,14.9,82098,Hybrid,Automatic,SUV,2,Dealer,3.0,18024.78
+Audi,Q5,9.38,2013,324.4,0.0,28.0,178745,Electric,Automatic,SUV,2,Individual,5.0,10500.66
+Skoda,Slavia,6.98,2018,170.5,1501.0,19.9,78502,Diesel,DCT,Sedan,1,Dealer,3.0,10228.0
+Kia,Seltos,7.66,2025,210.9,1638.0,17.6,14696,Petrol,DCT,SUV,1,Dealer,3.0,29392.86
+Toyota,Fortuner,8.52,2023,172.4,2160.0,20.0,21652,Petrol,Manual,SUV,1,Dealer,4.0,23201.74
+Ford,Escape,7.24,2021,226.9,2398.0,18.1,83998,Diesel,Automatic,SUV,2,Certified Pre-Owned,4.0,13565.24
+Hyundai,Creta,6.69,2012,103.3,1275.0,27.5,224961,CNG,Manual,SUV,2,Certified Pre-Owned,3.0,2200.0
+Hyundai,Tucson,7.87,2015,171.0,1946.0,20.8,177403,Diesel,Manual,SUV,2,Dealer,3.0,4940.29
+Audi,A4,8.5,2011,312.9,2840.0,14.2,165604,Diesel,Automatic,Luxury Sedan,2,Dealer,3.0,7489.05
+Porsche,Panamera,9.27,2018,381.9,0.0,31.6,78744,electric ,Automatic,Luxury Sedan,2,Individual,3.0,35070.31
+Mahindra,Scorpio-N,,2012,155.7,1860.0,16.1,243956,Petrol,Manual,SUV,2,Dealer,3.0,2200.0
+Mahindra,Scorpio-N,7.07,2024,180.6,1970.0,13.7,30891,Petrol,Automatic,SUV,1,Certified Pre-Owned,4.0,22408.31
+Mahindra,XUV300,7.29,2011,178.2,2009.0,18.4,172337,Diesel,DCT,SUV,3,Certified Pre-Owned,3.0,2245.68
+Toyota,Corolla,8.73,2011,175.5,2262.0,23.1,230052,Diesel,CVT,Sedan,2,Individual,3.0,2866.28
+BMW,X3,,2021,333.7,2691.0,16.8,58223,Hybrid,Automatic,SUV,1,Individual,4.0,37537.77
+Ford,Escape,7.22,2025,400.2,4438.0,17.9,5911,Diesel,CVT,SUV,1,Dealer,2.0,46495.23
+Kia,EV6,6.92,2017,251.1,0.0,24.4,79911,Electric,Automatic,SUV,3,Certified Pre-Owned,3.0,9369.14
+BMW,X3,8.88,2011,338.3,2658.0,16.9,227772,Hybrid,Automatic,SUV,2,Individual,4.0,6408.32
+Kia,EV6,7.43,2015,262.9,0.0,31.8,157309,Electric,Automatic,SUV,3,Dealer,3.0,6132.41
+Honda,City,7.89,2025,155.8,1823.0,27.2,9151,Hybrid,DCT,Sedan,1,Individual,3.0,26699.66
+Ford,Escape,7.1,2018,275.5,2952.0,19.0,86892,Diesel,Automatic,SUV,2,Dealer,4.0,10087.04
+Maruti Suzuki,Brezza,6.31,2019,91.8,1326.0,27.0,88163,CNG,Automatic,SUV,1,Dealer,3.0,3630.24
+Ford,Bronco,7.03,2020,193.6,2083.0,15.8,106121,Petrol,CVT,SUV,1,Dealer,3.0,8342.33
+Kia,EV6,7.39,2025,171.7,0.0,25.1,9795,Electric,Automatic,SUV,1,Certified Pre-Owned,4.0,24566.31
+Tata,Punch,6.87,2013,114.9,1485.0,25.8,109667,CNG,Automatic,SUV,2,Individual,4.0,2200.0
+Hyundai,Tucson,7.23,2025,137.7,1512.0,17.9,8662,Petrol,Manual,SUV,1,Dealer,3.0,22141.15
+BMW,5 Series,9.14,2017,270.5,2187.0,18.0,73753,Diesel,Automatic,Luxury Sedan,2,Individual,4.0,15007.74
+Tata,Nexon,6.63,2023,100.7,1466.0,24.8,25579,Diesel,Manual,SUV,1,Dealer,3.0,8823.39
+Honda,City,8.02,2015,137.3,1703.0,24.8,94164,Hybrid,Manual,Sedan,2,Dealer,4.0,4174.45
+Ford,Mustang,7.18,2019,348.0,3720.0,14.0,67090,Petrol,Automatic,Coupe,2,Individual,4.0,13461.59
+Skoda,Slavia,7.85,2020,163.2,1372.0,22.0,66502,Hybrid,CVT,Sedan,2,Dealer,4.0,13193.77
+Lexus,RX 350,9.33,2018,275.1,2446.0,18.7,101712,Petrol,DCT,SUV,3,Individual,4.0,18346.83
+Tata,Harrier,6.69,2025,112.3,1361.0,26.1,17457,CNG,Automatic,SUV,1,Individual,3.0,13726.88
+Toyota,RAV4,8.97,2023,160.1,1926.0,22.8,41357,Petrol,DCT,SUV,2,Dealer,5.0,20244.47
+Kia,Seltos,7.82,2021,240.0,1761.0,22.7,76388,Diesel,Automatic,SUV,2,Dealer,2.0,16211.98
+BMW,5 Series,9.15,2015,361.7,2847.0,14.2,142257,Petrol,Automatic,Luxury Sedan,3,Certified Pre-Owned,5.0,13902.26
+BMW,3 Series,9.25,2016,331.5,2754.0,15.4,111157,Diesel,DCT,Luxury Sedan,1,Dealer,4.0,17280.14
+Maruti Suzuki,Swift,6.33,2015,105.1,1354.0,21.8,131601,Petrol,DCT,Hatchback,2,Individual,3.0,2200.0
+Mahindra,Thar,7.14,2020,138.1,1677.0,20.6,99555,Hybrid,CVT,SUV,2,Individual,3.0,7060.01
+Audi,Q7,,2015,275.1,2597.0,13.9,105391,Petrol,DCT,SUV,2,Individual,3.0,11496.99
+Volkswagen,Tiguan,8.07,2022,186.5,1572.0,20.6,73282,Diesel,Automatic,SUV,1,Dealer,4.0,19603.29
+Skoda,Superb,7.21,2012,181.4,1676.0,16.9,186834,Petrol,Manual,Sedan,4,Individual,4.0,2416.31
+Tata,Nexon,6.95,2016,143.8,1733.0,19.5,176779,Petrol,Automatic,SUV,2,Individual,2.0,3256.95
+Mahindra,Thar,7.13,2017,127.8,1744.0,16.6,143767,Petrol,Manual,SUV,2,Certified Pre-Owned,3.0,3809.9
+Toyota,Corolla,8.7,2014,176.1,2178.0,24.1,119150,Hybrid,Manual,Sedan,3,Dealer,3.0,5895.98
+Tata,Harrier,6.77,2024,116.2,1495.0,23.1,35241,Petrol,Manual,SUV,1,Dealer,3.0,11069.72
+Maruti Suzuki,Swift,6.24,2011,102.2,1354.0,22.4,121053,Petrol,CVT,Hatchback,2,Dealer,3.0,2200.0
+Honda,City,7.64,2020,141.6,1625.0,23.9,106228,Diesel,Manual,Sedan,3,Certified Pre-Owned,3.0,7974.98
+Mercedes-Benz,GLC,9.34,2012,307.7,2466.0,15.2,245037,Petrol,Automatic,SUV,2,Dealer,4.0,6214.9
+Toyota,Camry,8.68,2016,159.2,2077.0,25.8,85026,Diesel,Manual,Sedan,1,Certified Pre-Owned,3.0,7906.41
+Skoda,Superb,7.43,2022,150.4,1228.0,18.2,45032,Petrol,Automatic,Sedan,2,Dealer,4.0,15126.38
+Honda,Civic,8.12,2014,152.3,1695.0,19.8,123861,Petrol,CVT,Sedan,1,Dealer,3.0,4273.71
+Maruti Suzuki,Baleno,6.18,2019,94.0,1416.0,28.3,124478,Diesel,Manual,Hatchback,1,Individual,3.0,3172.57
+Honda,City,8.14,2014,148.8,1772.0,21.2,203041,Petrol,CVT,Sedan,3,Individual,4.0,3032.78
+Hyundai,Verna,6.77,2023,116.2,1409.0,,46881,Petrol,Automatic,Sedan,1,Individual,3.0,12016.15
+Toyota,Fortuner,8.82,2013,178.6,2177.0,25.9,175991,Hybrid,Manual,SUV,1,Dealer,4.0,4634.63
+Mahindra,XUV700,6.98,2023,154.5,1861.0,18.7,29451,Petrol,Manual,SUV,1,Certified Pre-Owned,3.0,14683.15
+Tata,Nexon,6.23,2020,111.3,0.0,27.5,52259,Electric,Automatic,SUV,2,Individual,2.0,6011.0
+Volkswagen,Polo,7.76,2017,146.5,1314.0,18.8,67564,Petrol,CVT,Hatchback,3,Individual,5.0,5895.14
+Toyota,Camry,9.45,2016,172.7,1985.0,21.2,161516,Petrol,Automatic,Sedan,3,Certified Pre-Owned,4.0,7206.1
+Mahindra,Scorpio-N,7.38,2015,167.3,1865.0,18.0,151666,Petrol,Manual,SUV,1,Certified Pre-Owned,3.0,4009.58
+Toyota,RAV4,8.56,2014,213.8,2563.0,,179979,Hybrid,DCT,SUV,2,Individual,3.0,6723.29
+Honda,City,7.95,2018,169.3,1877.0,20.1,100357,Petrol,CVT,Sedan,1,Individual,4.0,8101.86
+Honda,CR-V,7.69,2014,168.4,1807.0,21.9,213119,Diesel,CVT,SUV,1,Certified Pre-Owned,3.0,3825.76
+Ford,Focus,6.79,2015,345.3,3700.0,15.2,188093,Petrol,Manual,Hatchback,2,Certified Pre-Owned,3.0,5363.03
+Hyundai,Verna,7.49,2012,161.1,1795.0,22.0,162072,Diesel,CVT,Sedan,3,Certified Pre-Owned,3.0,3026.76
+BMW,3 Series,,2018,284.9,0.0,31.3,136104,Electric,Automatic,Luxury Sedan,1,Dealer,4.0,17524.68
+BMW,5 Series,9.26,2015,293.8,2337.0,16.2,183238,Petrol,DCT,Luxury Sedan,3,Individual,4.0,8191.31
+Mahindra,XUV700,7.29,2011,116.4,1478.0,18.7,115955,Petrol,Manual,SUV,4,Individual,4.0,2200.0
+Tata,Punch,6.98,2019,127.9,1521.0,19.9,91676,Petrol,Automatic,SUV,2,Individual,4.0,5468.76
+Ford,Escape,7.06,2015,348.8,3694.0,15.1,90775,Diesel,Automatic,SUV,3,Dealer,3.0,7099.11
+Volkswagen,Golf,7.46,2022,163.7,1434.0,24.4,52499,Hybrid,Manual,Hatchback,2,Individual,4.0,16292.16
+Kia,Seltos,7.13,2020,285.5,1864.0,20.0,51863,Diesel,Manual,SUV,3,Dealer,3.0,16290.19
+Tata,Altroz,6.74,2018,94.9,1349.0,20.9,119018,Petrol,Manual,Hatchback,1,Individual,3.0,2757.26
+Mercedes-Benz,E-Class,8.57,2012,276.2,2256.0,15.8,214995,Petrol,DCT,Luxury Sedan,2,Dealer,4.0,4991.12
+Maruti Suzuki,Brezza,6.4,2020,96.2,1327.0,23.3,75558,Petrol,Automatic,SUV,1,Dealer,4.0,5127.86
+Skoda,Kushaq,7.67,2012,129.2,1102.0,19.8,254594,Petrol,Manual,SUV,3,Dealer,4.0,2200.0
+Mercedes-Benz,GLC,8.9,2024,270.7,2035.0,21.1,20549,Hybrid,Automatic,SUV,1,Individual,4.0,51634.04
+Tata,Nexon,6.74,2020,,1992.0,18.5,112361,Petrol,Manual,SUV,1,Dealer,3.0,7340.78
+Hyundai,Tucson,7.41,2025,94.7,1275.0,21.8,11852,Petrol,Automatic,SUV,1,Dealer,4.0,15564.45
+Toyota,Fortuner,8.69,2014,193.5,2405.0,21.8,165203,Diesel,Manual,SUV,2,Individual,3.0,6071.65
+Kia,Sonet,7.5,2020,206.6,1608.0,20.4,87789,Petrol,Manual,SUV,1,Dealer,3.0,10611.72
+Tata,Punch,6.79,2013,156.0,1805.0,19.2,217353,Petrol,Manual,SUV,3,Certified Pre-Owned,3.0,2200.0
+Ford,Bronco,7.06,2022,313.3,3306.0,,46205,Petrol,DCT,SUV,1,Dealer,2.0,18839.6
+Toyota,Fortuner,8.75,2025,216.8,2642.0,21.0,12624,Diesel,Manual,SUV,1,Dealer,3.0,48478.18
+Volkswagen,Golf,7.5,2016,176.6,1511.0,18.3,92216,Petrol,Manual,Hatchback,2,Individual,4.0,6394.7
+Kia,Seltos,,2021,279.2,1790.0,17.6,83244,Petrol,DCT,SUV,1,Individual,3.0,19068.88
+Toyota,RAV4,9.07,2020,188.7,2449.0,20.4,84000,Petrol,CVT,SUV,2,Dealer,3.0,16243.3
+Kia,EV6,7.73,2015,199.1,0.0,25.5,179252,Electric,Automatic,SUV,1,Dealer,4.0,4476.79
+Toyota,Corolla,9.47,2018,148.5,1838.0,23.2,115924,Petrol,DCT,Sedan,1,Individual,3.0,7135.8
+Maruti Suzuki,Dzire,6.0,2012,104.4,0.0,31.7,151978,Electric,Automatic,Sedan,2,Individual,,2200.0
+Toyota,Fortuner,9.11,2024,187.9,2277.0,,34971,Petrol,DCT,SUV,1,Dealer,4.0,32092.58
+Toyota,RAV4,8.71,2014,175.9,2132.0,26.9,107712,Diesel, CVT,SUV,2,Dealer,5.0,6516.23
+Toyota,RAV4,8.95,2024,194.2,2285.0,23.5,17576,Diesel,CVT,SUV,1,Individual,4.0,36042.99
+Mahindra,Thar,6.83,2011,159.7,1752.0,17.0,186505,Petrol,Automatic,SUV,1,Dealer,3.0,2200.0
+Audi,A6,8.89,2023,306.5,2747.0,15.5,27141,Diesel,Automatic,Luxury Sedan,2,Dealer,5.0,54329.51
+Toyota,RAV4,8.3,2015,209.9,2681.0,21.0,135205,Petrol,Manual,SUV,2,Individual,4.0,7018.31
+Kia,Sonet,6.92,2016,295.4,1813.0,20.7,180578,Diesel,Automatic,SUV,2,Individual,3.0,7090.01
+Kia,Sonet,7.35,2013,210.4,1580.0,16.1,134925,Petrol,DCT,SUV,2,Individual,4.0,3468.85
+Mercedes-Benz,C-Class,,2015,366.9,0.0,24.3,95028,Electric,Automatic,Luxury Sedan,2,Individual,3.0,16562.26
+Maruti Suzuki,Swift,6.69,2025,93.3,1100.0,28.0,7707,CNG,Manual,Hatchback,1,Dealer,3.0,11127.31
+Hyundai,Tucson,7.46,2012,138.6,1669.0,20.1,225570,Petrol,CVT,SUV,4,Individual,4.0,2200.0
+Lexus,NX 350h,8.71,2011,260.4,2378.0,18.3,195098,Petrol,DCT,SUV,2,Individual,3.0,5017.76
+Honda,CR-V,8.19,2016,140.7,1541.0,19.6,150722,Petrol,Manual,SUV,3,Dealer,3.0,4119.07
+Ford,Mustang,7.03,2011,377.6,4057.0,14.0,173912,Petrol,CVT,Coupe,2,Dealer,3.0,3601.93
+Toyota,Fortuner,8.71,2023,206.1,2494.0,22.9,53573,Diesel,DCT,SUV,2,Individual,4.0,29512.46
+Audi,Q5,9.14,2014,241.8,2195.0,,102572,Diesel,DCT,SUV,2,Dealer,4.0,10172.7
+Hyundai,Verna,7.9,2020,156.7,1702.0,19.3,81008,Petrol,Manual,Sedan,2,Dealer,3.0,10034.24
+Tata,Nexon,6.56,2021,116.7,1511.0,22.3,92387,Petrol,Automatic,SUV,1,Dealer,4.0,7124.82
+Honda,City,8.04,2022,146.5,1463.0,28.1,58132,Hybrid,Manual,Sedan,1,Dealer,3.0,15606.5
+Porsche,Cayenne,9.19,2013,385.8,2592.0,12.8,139469,Diesel,Automatic,SUV,1,Dealer,4.0,15227.45
+Hyundai,Tucson,7.41,2017,108.3,1391.0,20.0,126925,Petrol,CVT,SUV,1,Dealer,4.0,3979.91
+Lexus,RX 350,9.2,2020,256.1,2453.0,19.6,88263,Petrol,Automatic,SUV,3,Certified Pre-Owned,4.0,26018.01
+Mercedes-Benz,C-Class,9.2,2012,302.9,2421.0,15.2,231459,Petrol,DCT,Luxury Sedan,1,Individual,4.0,6041.1
+Mahindra,XUV700,7.2,2020,155.9,1852.0,19.7,58585,Diesel,Automatic,SUV,1,Dealer,4.0,10088.72
+Toyota,Corolla,9.12,2020,204.3,2450.0,20.0,84171,Petrol,Manual,Sedan,1,Dealer,4.0,18973.88
+Maruti Suzuki,Dzire,6.31,2025,83.7,1210.0,28.8,12898,CNG,Automatic,Sedan,1,Certified Pre-Owned,2.0,9180.9
+Skoda,Slavia,7.27,2013,144.6,1255.0,23.5,168289,Hybrid,Automatic,Sedan,2,Dealer,,3146.85
+Tata,Altroz,6.72,2018,128.4,1495.0,26.0,100537,CNG,Automatic,Hatchback,2,Individual,4.0,4416.67
+Mahindra,XUV700,6.86,2021,139.4,1832.0,18.1,51405,Petrol,DCT,SUV,2,Dealer,4.0,9614.76
+Honda,Accord,7.26,2025,162.9,1662.0,26.4,9296,Hybrid,CVT,Sedan,1,Dealer,3.0,29775.28
+Maruti Suzuki,Dzire,6.82,2011,87.4,1257.0,25.2,135946,Petrol,Manual,Sedan,2,Dealer,4.0,2200.0
+Skoda,Kushaq,7.53,2024,148.7,1441.0,21.2,16567,Diesel,Manual,SUV,1,Dealer,3.0,21998.63
+Kia,Seltos,7.35,2022,204.9,1591.0,25.7,68549,Diesel,Manual,SUV,1,Dealer,3.0,16332.75
+Kia,Sonet,7.27,2019,278.9,1921.0,20.4,122659,Diesel,Automatic,SUV,1,Certified Pre-Owned,4.0,14464.77
+Ford,Focus,7.43,2018,204.6,2082.0,18.9,130911,Diesel,CVT,Hatchback,3,Dealer,3.0,6013.94
+Kia,Sportage,7.77,2019,182.6,1523.0,23.1,133293,Diesel,DCT,SUV,2,Individual,4.0,7272.81
+BMW,3 Series,9.4,2024,295.0,0.0,29.2,14624,Electric,Automatic,Luxury Sedan,1,Dealer,3.0,58605.44
+Audi,Q7,8.98,2016,292.6,2695.0,16.3,142778,Diesel,DCT,SUV,2,Dealer,4.0,13232.87
+Honda,Civic,8.4,2021,157.6,1734.0,24.6,55639,Hybrid,Manual,Sedan,1,Dealer,3.0,13374.78
+BMW,5 Series,9.03,2012,340.7,0.0,23.7,237890,Electric,Automatic,Luxury Sedan,4,Certified Pre-Owned,4.0,6805.78
+Kia,Sonet,7.45,2012,240.4,1611.0,25.7,204588,Hybrid,Automatic,SUV,2,Dealer,3.0,3486.9
+Honda,Civic,7.95,2018,190.2,2034.0,18.3,60040,Petrol,DCT,Sedan,2,Individual,2.0,10208.9
+Tata,Punch,6.86,2020,125.6,1672.0,24.7,60899,Diesel,Automatic,SUV,1,Individual,3.0,6992.07
+Audi,Q7,9.13,2023,213.0,2201.0,14.6,21853,Petrol,Automatic,SUV,1,Dealer,3.0,32837.39
+Audi,Q5,,2024,290.1,2540.0,,32468,Diesel,Automatic,SUV,1,Dealer,4.0,56733.8
+Maruti Suzuki,Swift,5.9,2024,100.4,1341.0,29.1,34289,CNG,Manual,Hatchback,1,Dealer,3.0,9011.86
+BMW,5 Series,9.18,2022,367.4,2888.0,14.9,66487,Hybrid,DCT,Luxury Sedan,2,Certified Pre-Owned,3.0,49194.88
+Lexus,NX 350h,8.37,2024,247.3,2444.0,23.5,15201,Diesel,DCT,SUV,1,Dealer,4.0,52462.46
+Kia,Sonet,6.63,2016,257.9,1789.0,16.4,157967,Petrol,Manual,SUV,1,Dealer,3.0,6062.72
+Honda,Civic,7.52,2023,172.2,1602.0,22.2,42264,Diesel,Manual,Sedan,3,Dealer,3.0,18385.68
+Porsche,Cayenne,9.29,2023,442.4,2854.0,12.8,27101,Diesel,Automatic,SUV,1,Dealer,4.0,93025.58
+Toyota,Fortuner,9.01,2023,177.8,2107.0,26.6,44790,Hybrid,Automatic,SUV,2,Individual,3.0,27270.28
+Kia,Sonet,7.34,2015,182.9,1412.0,19.7,145217,Petrol,Automatic,SUV,3,Dealer,3.0,3550.82
+Lexus,ES 300h,8.98,2022,232.1,2350.0,20.4,50913,Petrol,Automatic,Luxury Sedan,1,Individual,4.0,29166.7
+Honda,Civic,7.65,2014,151.9,1617.0,22.6,196276,Petrol,CVT,Sedan,2,Individual,2.0,2925.08
+Volkswagen,Polo,7.84,2018,173.7,1634.0,21.7,75454,Petrol,Manual,Hatchback,2,Dealer,3.0,8310.76
+Skoda,Kushaq,7.73,2025,146.0,1213.0,,9470,Diesel,CVT,SUV,1,Individual,3.0,26743.73
+Hyundai,Verna,7.33,2022,165.2,1949.0,19.1,53751,Petrol,Automatic,Sedan,2,Individual,3.0,15485.03
+Ford,Focus,7.14,2011,354.0,3853.0,12.9,161893,Petrol,Manual,Hatchback,1,Certified Pre-Owned,3.0,3396.04
+Audi,Q7,9.01,2022,290.6,2607.0,16.5,40207,Diesel,Automatic,SUV,2,Certified Pre-Owned,4.0,41897.81
+Hyundai,i20,7.25,2012,147.2,1709.0,17.3,237199,Petrol,CVT,Hatchback,2,Individual,3.0,2200.0
+Mercedes-Benz,E-Class,9.74,2014,347.8,2781.0,10.5,158949,Petrol,Automatic,Luxury Sedan,2,Individual,3.0,10809.9
+Toyota,RAV4,8.7,2018,171.0,2111.0,22.0,142326,Petrol,CVT,SUV,4,Dealer,4.0,7916.86
+Mahindra,Scorpio-N,7.15,2021,171.7,2054.0,15.4,36297,Petrol,Manual,SUV,1,Dealer,4.0,12613.66
+Toyota,Corolla,8.81,2013,215.9,2529.0,22.7,241801,Hybrid,DCT,Sedan,2,Individual,4.0,5284.8
+Honda,City,7.63,2017,149.6,1717.0,25.1,126579,Hybrid,DCT,Sedan,3,Dealer,3.0,5663.41
+Tata,Harrier,6.79,2025,94.9,1365.0,25.4,9208,Diesel,Manual,SUV,1,Dealer,3.0,11085.36
+Kia,Seltos,7.33,2021,202.2,1742.0,22.1,70381,Diesel,Automatic,SUV,1,Dealer,3.0,15050.72
+BMW,3 Series,8.72,2015,310.3,2375.0,17.6,163030,Hybrid,Automatic,Luxury Sedan,2,Certified Pre-Owned,4.0,12706.45
+Mercedes-Benz,E-Class,,2020,266.7,2156.0,16.4,92818,Petrol,DCT,Luxury Sedan,2,Dealer,3.0,21629.78
+Mercedes-Benz,C-Class,9.25,2023,342.9,2606.0,17.0,25665,Hybrid,DCT,Luxury Sedan,1,Individual,4.0,63275.13
+Honda,Civic,8.62,2011,163.1,1766.0,25.5,214884,Hybrid,Automatic,Sedan,2,Dealer,4.0,2650.73
+Kia,EV6,7.81,2024,242.4,0.0,25.8,26744,Electric,Automatic,SUV,1,Dealer,4.0,30557.49
+Maruti Suzuki,Dzire,6.28,2011,88.8,1169.0,23.9,177963,Petrol,Manual,Sedan,1,Individual,3.0,2200.0
+Ford,Bronco,7.21,2011,254.4,2639.0,15.5,119171,Petrol,CVT,SUV,1,Individual,2.0,2850.44
+Kia,EV6,7.64,2023,340.3,0.0,28.9,34141,Electric,Automatic,SUV,2,Dealer,3.0,40006.85
+BMW,X5,8.88,2019,291.1,2293.0,17.6,60587,Diesel,Automatic,SUV,3,Certified Pre-Owned,4.0,23665.33
+Honda,CR-V,8.3,2023,151.8,1631.0,23.0,54193,Diesel,Manual,SUV,2,Individual,4.0,16370.64
+Maruti Suzuki,Dzire,6.29,2011,104.1,1320.0,21.1,239051,Petrol,Automatic,Sedan,3,Certified Pre-Owned,2.0,2200.0
+Hyundai,i20,6.98,2013,147.5,1791.0,22.4,155903,CNG,CVT,Hatchback,2,Individual,3.0,2430.86
+Hyundai,Verna,7.78,2011,120.1,1400.0,22.2,192917,Diesel,Automatic,Sedan,2,Certified Pre-Owned,4.0,2200.0
+Ford,Mustang,7.11,2015,321.6,3365.0,13.9,99130,Petrol,CVT,Coupe,3,Dealer,2.0,5766.41
+Ford,Bronco,7.06,2011,232.9,2413.0,16.1,128210,Diesel,CVT,SUV,2,Individual,3.0,2412.28
+Maruti Suzuki,Swift,6.91,2019,98.4,1471.0,24.5,64206,Petrol,DCT,Hatchback,3,Dealer,4.0,4323.05
+Hyundai,i20,6.94,2024,146.1,1732.0,24.3,19838,CNG,CVT,Hatchback,1,Individual,3.0,19302.74
+Maruti Suzuki,Dzire,6.1,2018,93.8,1231.0,27.8,75260,Diesel,Manual,Sedan,2,Dealer,4.0,3045.17
+Tata,Nexon,6.29,2021,111.3,1327.0,21.7,46260,Petrol,Automatic,SUV,1,Dealer,4.0,7573.76
+Ford,Escape,7.58,2014,237.9,2519.0,16.0,117218,Diesel,Automatic,SUV,1,Dealer,4.0,5138.52
+Tata,Altroz,6.65,2013,160.3,0.0,22.4,166018,Electric,Automatic,Hatchback,2,Dealer,4.0,2407.17
+Mahindra,XUV300,6.9,2011,157.3,1888.0,16.3,171607,Petrol, MANUAL,SUV,2,Dealer,2.0,2200.0
+Maruti Suzuki,Brezza,6.46,2025,88.9,1189.0,28.8,10942,Diesel,CVT,SUV,1,Dealer,3.0,10962.84
+Kia,Sonet,8.06,2018,,1662.0,,73268,Petrol,CVT,SUV,2,Individual,4.0,11105.26
+Kia,EV6,7.96,2017,190.2,0.0,24.5,105706,Electric,Automatic,SUV,3,Individual,4.0,6385.44
+Skoda,Octavia,8.05,2018,145.5,1384.0,20.1,112052,Petrol,Manual,Sedan,2,Individual,4.0,6207.32
+Mahindra,XUV300,6.97,2015,176.1,2155.0,18.7,81712,Diesel,Automatic,SUV,1,Dealer,3.0,5396.66
+Hyundai,Verna,7.03,2011,120.4,1420.0,21.0,118205,Petrol,Automatic,Sedan,3,Dealer,4.0,2200.0
+Mercedes-Benz,C-Class,9.35,2018,338.0,2803.0,16.9,72999,Diesel,DCT,Luxury Sedan,1,Individual,4.0,27377.68
+Honda,Civic,8.1,2021,163.2,1628.0,23.9,80133,Diesel,Manual,Sedan,2,Dealer,3.0,12821.14
+Mercedes-Benz,C-Class,9.27,2014,300.5,2445.0,16.2,181582,Petrol,Automatic,Luxury Sedan,1,Individual,3.0,8955.13
+Maruti Suzuki,Swift,6.37,2022,87.8,1405.0,24.0,52997,Petrol,DCT,Hatchback,1,Dealer,4.0,5869.79
+Mahindra,Scorpio-N,7.29,2023,186.5,2148.0,16.9,47344,Diesel,Manual,SUV,1,Dealer,2.0,17842.6
+Volkswagen,Virtus,7.69,2014,158.8,1442.0,19.7,181466,Petrol,Manual,Sedan,2,Dealer,,3513.84
+Toyota,Corolla,8.75,2024,167.8,2069.0,20.5,37799,Petrol,Automatic,Sedan,1,Individual,3.0,24892.11
+Porsche,911 Carrera,9.92,2025,355.6,2401.0,13.0,16612,Diesel,Automatic,Coupe,1,Dealer,4.0,93985.52
+Toyota,Camry,8.98,2023,173.2,2162.0,21.2,53190,Petrol,DCT,Sedan,3,Individual,4.0,18764.84
+Audi,Q5,8.98,2025,230.5,2173.0,14.6,12008,Petrol,Automatic,SUV,1,Dealer,4.0,50335.47
+Kia,Sportage,7.38,2015,286.9,1710.0,17.1,192239,Petrol,Automatic,SUV,3,Individual,4.0,5312.87
+BMW,5 Series,8.81,2020,330.5,2592.0,15.6,76454,Petrol,DCT,Luxury Sedan,2,Dealer,3.0,28722.11
+Honda,CR-V,7.57,2013,179.4,1811.0,17.7,164080,Petrol,Automatic,SUV,1,Dealer,4.0,3958.4
+Mahindra,Scorpio-N,6.89,2020,153.4,1851.0,19.7,106520,Diesel,Manual,SUV,1,Individual,4.0,7580.88
+Mercedes-Benz,GLE,9.75,2021,288.1,2276.0,13.8,80346,Petrol,DCT,SUV,1,Dealer,3.0,28671.09
+Ford,Focus,6.9,2025,392.2,4223.0,11.3,6811,Petrol,DCT,Hatchback,1,Certified Pre-Owned,3.0,41079.09
+Toyota,Corolla,9.19,2023,217.1,2558.0,20.9,36876,Diesel,Manual,Sedan,1,Individual,2.0,33075.14
+Toyota,Camry,8.81,2018,199.4,2406.0,22.6,150082,Diesel,Manual,Sedan,2,Dealer,4.0,10680.41
+Porsche,Cayenne,9.39,2017,372.6,2548.0,13.4,81503,Petrol,Automatic,SUV,1,Dealer,2.0,28873.19
+Volkswagen,Golf,7.72,2021,183.5,1478.0,17.4,74754,Petrol,Automatic,Hatchback,1,Dealer,3.0,14795.41
+Maruti Suzuki,Dzire,6.37,2022,101.9,1525.0,23.5,71719,Petrol,Manual,Sedan,2,Dealer,4.0,6061.77
+Hyundai,Verna,7.7,2022,128.9,1706.0,22.4,49239,Petrol,Automatic,Sedan,3,Individual,3.0,11645.88
+Tata,Harrier,6.72,2020,152.1,1918.0,20.8,108697,Petrol,CVT,SUV,1,Dealer,4.0,7513.36
+Honda,CR-V,8.0,2013,177.3,1702.0,17.7,110385,Petrol,Automatic,SUV,3,Individual,3.0,4320.5
+Kia,EV6,7.5,2013,324.0,0.0,28.1,181729,Electric,Automatic,SUV,2,Certified Pre-Owned,3.0,5616.74
+Audi,A4,8.87,2018,308.7,2767.0,17.9,123424,Hybrid,DCT,Luxury Sedan,2,Certified Pre-Owned,3.0,21391.36
+Ford,Mustang,6.85,2024,357.7,3875.0,16.1,22730,Diesel,CVT,Coupe,1,Certified Pre-Owned,3.0,37381.58
+Audi,A4,8.86,2018,301.9,2843.0,13.2,144340,Petrol,Automatic,Luxury Sedan,2,Dealer,4.0,16397.27
+Lexus,ES 300h,8.96,2020,228.6,2266.0,24.7,66551,Hybrid, AUTOMATIC,Luxury Sedan,1,Individual,4.0,24770.37
+Hyundai,Verna,7.4,2018,139.1,1604.0,25.2,141358,CNG,Manual,Sedan,4,Dealer,3.0,4748.4
+Mercedes-Benz,E-Class,9.31,2013,368.0,3032.0,15.6,143352,Diesel,DCT,Luxury Sedan,1,Certified Pre-Owned,3.0,13717.64
+Toyota,Corolla,8.86,2019,196.4,2272.0,,124729,Diesel,Manual,Sedan,1,Individual,3.0,13183.33
+Ford,Focus,7.49,2012,262.3,2762.0,,160298,Hybrid,Automatic,Hatchback,2,Individual,5.0,3586.09
+Maruti Suzuki,Swift,6.42,2017,87.0,1149.0,26.7,71760,Petrol,Automatic,Hatchback,3,Dealer,3.0,2728.91
+Tata,Nexon,7.03,2020,128.0,1750.0,20.9,98194,Petrol,CVT,SUV,1,Individual,3.0,6004.92
+Mahindra,XUV700,6.63,2022,150.7,1926.0,17.6,56955,Petrol,Automatic,SUV,1,Dealer,,12385.3
+Volkswagen,Tiguan,7.89,2017,163.7,1348.0,17.2,161947,Petrol,Automatic,SUV,3,Individual,4.0,5108.09
+Mahindra,Thar,6.63,2020,134.9,1812.0,20.8,80183,Diesel,CVT,SUV,2,Certified Pre-Owned,4.0,8316.29
+BMW,5 Series,9.6,2017,310.3,2570.0,14.9,89583,Petrol,Automatic,Luxury Sedan,3,Individual,3.0,16554.78
+Hyundai,Tucson,7.33,2025,142.5,1573.0,19.2,5422,Petrol,Manual,SUV,1,Dealer,3.0,23506.17
+Hyundai,Creta,7.53,2025,166.7,1888.0,18.5,14822,Petrol,DCT,SUV,1,Individual,3.0,28288.87
+Kia,Sonet,7.11,2021,243.7,1643.0,18.5,72041,Petrol,CVT,SUV,1,Individual,5.0,14268.73
+BMW,X5,8.63,2013,318.8,2547.0,16.3,166773,Hybrid,Automatic,SUV,2,Dealer,,8921.0
+Ford,Mustang,7.9,2017,254.2,2624.0,19.2,119899,Hybrid,CVT,Coupe,4,Individual,3.0,6551.45
+Tata,Punch,6.3,2018,102.2,1307.0,25.8,107124,Diesel,Manual,SUV,1,Dealer,2.0,3435.09
+Audi,A6,9.08,2017,311.0,0.0,25.7,145738,Electric,Automatic,Luxury Sedan,1,Individual,4.0,17420.35
+Maruti Suzuki,Swift,6.48,2011,96.1,1306.0,27.5,197473,Diesel,DCT,Hatchback,2,Certified Pre-Owned,2.0,2200.0
+Ford,Focus,7.16,2020,216.8,2253.0,19.3,82848,Diesel,CVT,Hatchback,2,Dealer,4.0,10019.57
+Skoda,Slavia,7.69,2016,174.8,1653.0,20.6,164960,Diesel,CVT,Sedan,2,Dealer,4.0,6151.38
+Toyota,Corolla,8.91,2025,214.4,2473.0,16.7,11135,Petrol,DCT,Sedan,1,Individual,4.0,43170.83
+Maruti Suzuki,Baleno,6.56,2024,97.6,1413.0,28.3,26832,Diesel,Automatic,Hatchback,1,Dealer,3.0,10775.9
+Volkswagen,Tiguan,7.74,2021,161.4,1247.0,20.7,75064,Diesel,Manual,SUV,2,Individual,3.0,11833.84
+Honda,City,8.08,2012,149.6,1736.0,20.3,213407,Petrol,Automatic,Sedan,3,Dealer,3.0,2319.22
+Honda,City,7.62,2020,128.5,1601.0,22.6,56852,Petrol,Automatic,Sedan,2,Dealer,4.0,8214.3
+Toyota,Fortuner,9.11,2014,159.3,2091.0,21.0,151147,Petrol,DCT,SUV,2,Dealer,3.0,5022.11
+BMW,X5,9.26,2012,305.6,2371.0,20.4,244619,Hybrid,Automatic,SUV,3,Certified Pre-Owned,3.0,6451.38
+Kia,Seltos,7.38,2017,215.1,1555.0,18.5,155475,Petrol,Manual,SUV,3,Individual,4.0,5521.47
+Mercedes-Benz,C-Class,9.17,2017,352.1,2893.0,12.7,83085,Petrol,DCT,Luxury Sedan,1,Dealer,4.0,23919.57
+Toyota,RAV4,8.98,2018,209.5,2325.0,23.1,92745,Hybrid,Automatic,SUV,3,Individual,3.0,16000.99
+Audi,A4,9.25,2014,300.2,2729.0,15.9,110471,Hybrid,DCT,Luxury Sedan,3,Individual,3.0,12128.29
+Lexus,IS 300,8.88,2021,275.6,2459.0,18.0,87245,Petrol,Automatic,Luxury Sedan,1,Dealer,4.0,32282.12
+Skoda,Slavia,7.91,2025,190.3,1672.0,16.1,15444,Petrol,Automatic,Sedan,1,Certified Pre-Owned,3.0,37004.61
+Tata,Harrier,6.92,2020,132.2,1687.0,20.9,97866,Petrol,Automatic,SUV,1,Dealer,4.0,7551.89
+Volkswagen,Virtus,7.38,2024,148.6,1314.0,22.4,20474,Diesel,Automatic,Sedan,1,Individual,4.0,20900.54
+Maruti Suzuki,Swift,6.47,2020,93.4,1309.0,24.9,58476,Petrol,CVT,Hatchback,1,Certified Pre-Owned,4.0,5399.03
+Honda,City,8.04,2023,,1923.0,21.3,33246,Diesel,DCT,Sedan,1,Certified Pre-Owned,2.0,25708.21
+Maruti Suzuki,Dzire,6.25,2015,96.4,1335.0,25.7,95923,Petrol,Automatic,Sedan,1,Dealer,4.0,2412.95
+Kia,Sportage,7.01,2013,207.0,1667.0,24.3,105693,Diesel,Manual,SUV,2,Individual,3.0,3656.03
+Hyundai,Creta,6.74,2015,157.8,1758.0,19.9,105801,Petrol,DCT,SUV,4,Dealer,3.0,4008.56
+BMW,X3,9.22,2012,282.7,2174.0,16.9,130070,Petrol,Automatic,SUV,1,Dealer,4.0,8438.53
+Maruti Suzuki,Dzire,6.32,2023,92.8,1283.0,29.7,40044,CNG,CVT,Sedan,1,Individual,3.0,7282.35
+Honda,CR-V,8.01,2025,,1829.0,26.0,18422,Hybrid,Automatic,SUV,2,Dealer,3.0,27754.93
+Lexus,IS 300,9.23,2011,233.1,2404.0,20.4,199299,Petrol,Automatic,Luxury Sedan,2,Dealer,4.0,5284.47
+Kia,EV6,7.34,2011,355.9,0.0,22.8,253221,Electric,Automatic,SUV,1,Individual,4.0,3817.89
+Lexus,ES 300h,9.09,2015,261.4,2448.0,21.6,105363,Hybrid,Automatic,Luxury Sedan,1,Dealer,3.0,14268.28
+Toyota,Corolla,8.76,2020,188.2,2360.0,19.5,47480,Petrol,Manual,Sedan,1,Certified Pre-Owned,3.0,18891.47
+Audi,A6,9.02,2011,317.8,2972.0,13.2,243423,Petrol,Automatic,Luxury Sedan,1,Individual,3.0,6103.05
+Ford,Escape,7.45,2015,,1693.0,17.8,101774,Petrol,Manual,SUV,2,Individual,2.0,3537.54
+Ford,Escape,6.85,2014,432.0,4751.0,13.5,91953,Diesel,Manual,SUV,3,Individual,4.0,6981.67
+Volkswagen,Polo,7.91,2014,199.5,1798.0,15.6,122959,petrol ,Manual,Hatchback,3,Individual,3.0,4716.64
+Volkswagen,Golf,,2023,135.4,1161.0,22.2,48014,Diesel,CVT,Hatchback,1,Dealer,4.0,16794.35
+Honda,Civic,8.09,2023,159.4,1745.0,24.7,41692,Diesel,Manual,Sedan,3,Individual,2.0,15916.88
+Honda,City,7.92,2013,146.9,1609.0,27.5,227798,Hybrid,CVT,Sedan,2,Dealer,5.0,2757.27
+Hyundai,Creta,7.46,2013,146.4,1696.0,22.4,121942,Diesel,Manual,SUV,2,Individual,2.0,2969.31
+Skoda,Kushaq,7.9,2025,202.3,1840.0,15.8,13332,Petrol,CVT,SUV,1,Certified Pre-Owned,2.0,37156.69
+Honda,Accord,7.97,2013,163.0,1773.0,23.2,142216,Diesel,Manual,Sedan,1,Dealer,3.0,3912.23
+BMW,5 Series,8.77,2021,349.5,2816.0,12.8,84902,Petrol,Automatic,Luxury Sedan,2,Individual,4.0,33589.67
+BMW,5 Series,8.75,2022,332.8,2709.0,13.1,36648,Petrol,Automatic,Luxury Sedan,2,Dealer,4.0,37577.23
+Toyota,RAV4,8.76,2013,158.8,2132.0,27.8,161090,Hybrid,DCT,SUV,3,Individual,3.0,3732.75
+Ford,Bronco,7.31,2013,250.4,2616.0,17.2,212674,Diesel,Manual,SUV,4,Individual,3.0,2479.95
+Lexus,NX 350h,9.41,2020,258.6,2354.0,18.1,109664,Petrol,Automatic,SUV,1,Certified Pre-Owned,4.0,24293.83
+Maruti Suzuki,Brezza,6.03,2016,98.0,1317.0,24.7,161833,Petrol,Manual,SUV,1,Certified Pre-Owned,3.0,2200.0
+Maruti Suzuki,Swift,6.77,2020,104.9,1237.0,26.9,87358,Diesel,CVT,Hatchback,1,Dealer,3.0,5470.18
+Tata,Harrier,6.9,2019,102.3,1452.0,23.3,86493,Petrol,Manual,SUV,2,Individual,2.0,3645.01
+Ford,Escape,7.12,2021,216.0,2263.0,20.7,50876,Hybrid,Manual,SUV,2,Individual,3.0,11994.99
+Honda,Civic,8.06,2019,185.6,1899.0,23.3,92823,Hybrid,Manual,Sedan,1,Individual,4.0,12113.41
+Maruti Suzuki,Dzire,6.13,2020,112.0,1429.0,24.8,91148,Petrol,Manual,Sedan,2,Certified Pre-Owned,3.0,5275.49
+Audi,Q5,9.29,2012,245.0,2187.0,17.6,199534,Petrol,DCT,SUV,2,Certified Pre-Owned,4.0,5695.77
+Hyundai,i20,7.55,2016,161.5,1704.0,19.9,96851,Petrol,CVT,Hatchback,4,Individual,4.0,5165.17
+Honda,Civic,7.85,2012,137.0,1609.0,,189266,Petrol,Manual,Sedan,4,Certified Pre-Owned,3.0,2200.0
+Tata,Nexon,7.16,2012,97.4,1317.0,21.2,222364,Petrol,DCT,SUV,2,Dealer,3.0,2200.0
+Toyota,RAV4,8.67,2020,207.1,2490.0,23.2,48244,Hybrid,Automatic,SUV,1,Dealer,3.0,23469.89
+Ford,Escape,7.05,2015,373.3,4026.0,18.3,146441,Hybrid,Manual,SUV,3,Certified Pre-Owned,4.0,7069.38
+Skoda,Kushaq,7.53,2013,143.4,1246.0,21.7,223666,Diesel,CVT,SUV,2,Dealer,2.0,2471.54
+BMW,X5,9.05,2024,312.2,2511.0,15.8,12492,Diesel,DCT,SUV,1,Dealer,4.0,63764.71
+Audi,A6,9.14,2022,274.9,2616.0,14.4,42467,Petrol,Automatic,Luxury Sedan,1,Dealer,4.0,38254.08
+Honda,City,8.4,2024,128.6,1562.0,28.5,24390,Hybrid,Automatic,Sedan,1,Certified Pre-Owned,3.0,18530.3
+Hyundai,Tucson,6.97,2018,162.9,1800.0,18.5,114113,Petrol,Manual,SUV,1,Individual,4.0,6979.66
+Toyota,RAV4,9.08,2018,168.5,2110.0,24.5,143859,Hybrid,Automatic,SUV,2,Certified Pre-Owned,3.0,10261.66
+Mahindra,Thar,7.09,2011,178.0,2089.0,19.5,213572,Hybrid,Automatic,SUV,3,Certified Pre-Owned,3.0,2227.39
+Honda,City,7.84,2017,162.3,1725.0,24.2,153125,Hybrid,CVT,Sedan,2,Individual,3.0,6221.57
+Toyota,Camry,9.01,2023,173.1,2225.0,25.5,22432,Diesel,DCT,Sedan,2,Individual,3.0,23715.92
+Tata,Punch,6.79,2017,124.4,1602.0,23.2,79983,Petrol,Manual,SUV,2,Dealer,3.0,4118.69
+Kia,Seltos,7.84,2018,249.3,1760.0,18.6,145979,Petrol,Manual,SUV,2,Certified Pre-Owned,3.0,8951.16
+Lexus,ES 300h,9.02,2018,232.2,2480.0,,136698,Hybrid,Automatic,Luxury Sedan,2,Individual,5.0,14106.62
+Ford,Escape,7.73,2018,305.2,3255.0,13.1,63827,Petrol,Automatic,SUV,2,Certified Pre-Owned,4.0,11944.27
+Volkswagen,Polo,7.54,2014,191.7,1624.0,16.5,138362,Petrol,Automatic,Hatchback,2,Dealer,3.0,4615.82
+Mahindra,XUV700,6.93,2011,151.6,1863.0,18.0,155811,Diesel,Automatic,SUV,2,Individual,3.0,2200.0
+Audi,A6,8.66,2012,290.1,2704.0,17.3,206397,Diesel,Automatic,Luxury Sedan,3,Individual,4.0,6016.19
+Mercedes-Benz,E-Class,9.43,2011,306.3,2345.0,18.8,260000,Diesel,Automatic,Luxury Sedan,3,Dealer,4.0,5457.19
+Honda,Civic,7.5,2013,145.6,1645.0,23.3,169720,Diesel,Manual,Sedan,2,Certified Pre-Owned,3.0,2805.91
+Maruti Suzuki,Swift,6.47,2015,97.0,1310.0,21.8,147816,Petrol,DCT,Hatchback,2,Certified Pre-Owned,3.0,2200.0
+Skoda,Octavia,7.33,2011,156.9,1558.0,19.1,260000,Diesel,Automatic,Sedan,2,Dealer,3.0,2200.0
+Audi,A6,8.49,2024,,1831.0,,18158,Petrol,Automatic,Luxury Sedan,1,Dealer,4.0,42161.26
+Tata,Punch,6.68,2017,143.9,1814.0,22.4,85559,Diesel,Automatic,SUV,3,Dealer,4.0,5127.47
+Kia,Seltos,7.52,2023,230.2,1591.0,21.5,53129,Diesel,Manual,SUV,2,Certified Pre-Owned,3.0,21586.84
+Skoda,Kushaq,7.19,2014,141.3,1399.0,18.0,142013,Petrol,Manual,SUV,1,Dealer,4.0,3493.64
+BMW,3 Series,9.06,2020,314.4,2619.0,18.3,76571,Hybrid,Automatic,Luxury Sedan,1,Dealer,3.0,32310.78
+Toyota,RAV4,8.53,2016,159.5,2189.0,22.9,147688,Petrol,Automatic,SUV,1,Individual,3.0,5425.94
+Honda,CR-V,7.91,2016,144.0,1598.0,25.4,81855,Hybrid,DCT,SUV,1,Dealer,3.0,6014.23
+Audi,A4,8.55,2023,328.5,2953.0,15.9,46559,Diesel,Automatic,Luxury Sedan,3,Certified Pre-Owned,3.0,51557.29
+BMW,X5,9.08,2011,354.8,2959.0,,159732,Diesel,DCT,SUV,3,Dealer,3.0,7890.98
+Hyundai,Verna,7.19,2013,153.2,1782.0,21.8,103646,Petrol,Automatic,Sedan,2,Dealer,3.0,3707.36
+Toyota,Corolla,9.0,2022,205.6,2333.0,25.0,52108,Hybrid,CVT,Sedan,1,Dealer,4.0,29981.9
+Skoda,Octavia,7.63,2018,140.2,1287.0,19.7,120710,Petrol,Automatic,Sedan,1,Dealer,4.0,6503.78
+Honda,Accord,7.61,2023,173.3,1804.0,19.4,47438,Petrol,Automatic,Sedan,2,Certified Pre-Owned,4.0,21779.16
+Porsche,911 Carrera,9.53,2024,372.3,2451.0,11.7,12467,Petrol,Automatic,Coupe,1,Certified Pre-Owned,4.0,86069.21
+BMW,5 Series,9.55,2025,340.3,2706.0,12.2,17475,Petrol,Automatic,Luxury Sedan,1,Individual,3.0,66141.64
+Mercedes-Benz,C-Class,9.24,2016,348.9,2939.0,13.8,105299,Diesel,DCT,Luxury Sedan,1,Individual,3.0,18437.19
+Honda,City,7.99,2023,166.4,1704.0,19.5,47274,Petrol,DCT,Sedan,1,Dealer,3.0,20202.56
+BMW,X5,8.95,2021,335.8,2718.0,16.7,42691,Diesel,Automatic,SUV,1,Individual,3.0,34685.48
+Honda,City,8.04,2020,149.6,1710.0,28.2,62643,Hybrid,DCT,Sedan,2,Individual,3.0,10583.09
+Toyota,Fortuner,9.07,2016,174.8,2059.0,27.1,115567,Hybrid,Automatic,SUV,2,Certified Pre-Owned,4.0,10090.36
+Lexus,RX 350,,2014,232.9,2366.0,24.5,127131,Hybrid,Automatic,SUV,1,Certified Pre-Owned,3.0,9987.46
+Kia,Sportage,7.99,2021,191.0,1478.0,21.6,88521,Petrol,Manual,SUV,1,Certified Pre-Owned,5.0,13382.0
+Maruti Suzuki,Swift,5.98,2015,100.0,1366.0,22.9,83405,Petrol,Manual,Hatchback,4,Certified Pre-Owned,3.0,2200.0
+Mahindra,XUV300,7.46,2015,,1743.0,16.4,93133,Petrol,Manual,SUV,3,Individual,5.0,3496.72
+Lexus,RX 350,9.07,2017,237.1,2485.0,19.4,92852,Petrol,Automatic,SUV,2,Individual,3.0,11942.4
+Mahindra,Thar,7.32,2012,,1724.0,19.5,204807,Diesel,Automatic,SUV,1,Dealer,3.0,2200.0
+Maruti Suzuki,Dzire,6.19,2025,92.0,1268.0,23.0,15926,Petrol,Manual,Sedan,1,Dealer,3.0,10128.28
+Tata,Altroz,6.64,2011,118.0,1495.0,20.1,260000,Petrol,DCT,Hatchback,3,Dealer,3.0,2200.0
+Ford,Mustang,,2011,385.8,4363.0,16.5,260000,Diesel,Automatic,Coupe,3,Individual,3.0,2630.2
+Skoda,Slavia,7.69,2021,166.2,1503.0,16.3,83737,Petrol,Automatic,Sedan,2,Dealer,4.0,14834.27
+Hyundai,i20,7.29,2012,158.4,1758.0,23.0,182046,CNG,Manual,Hatchback,2,Individual,2.0,2220.51
+Maruti Suzuki,Swift,6.37,2022,111.1,1519.0,22.5,38516,Petrol,CVT,Hatchback,2,Individual,3.0,7730.85
+Volkswagen,Tiguan,8.31,2017,215.6,1761.0,18.3,122498,Petrol,Manual,SUV,2,Individual,3.0,8645.48
+Hyundai,Tucson,7.36,2025,158.2,1871.0,19.9,2212,Diesel,Automatic,SUV,1,Certified Pre-Owned,3.0,28680.31
+Kia,Sportage,7.34,2021,180.1,1471.0,25.1,76055,Hybrid,Manual,SUV,1,Dealer,3.0,11812.56
+BMW,X3,8.86,2016,312.3,2470.0,12.9,127089,Petrol,Automatic,SUV,3,Dealer,3.0,12731.49
+BMW,3 Series,9.06,2016,286.3,2361.0,16.7,95181,Petrol,DCT,Luxury Sedan,2,Dealer,4.0,13499.73
+Maruti Suzuki,Dzire,6.18,2011,90.1,1377.0,24.6,250683,Petrol,Automatic,Sedan,2,Certified Pre-Owned,3.0,2200.0
+Hyundai,Verna,7.34,2012,120.6,1497.0,23.0,151890,CNG,DCT,Sedan,2,Certified Pre-Owned,4.0,2200.0
+Honda,City,8.46,2023,195.3,1978.0,17.7,64526,Petrol,Automatic,Sedan,1,Individual,4.0,22632.15
+Skoda,Superb,7.45,2022,187.8,1857.0,18.9,68540,Diesel,Manual,Sedan,2,Dealer,3.0,16669.61
+Ford,Focus,7.22,2020,328.8,3459.0,17.7,85341,Diesel,Automatic,Hatchback,1,Certified Pre-Owned,3.0,16216.96
+Lexus,ES 300h,8.87,2025,270.1,2372.0,17.4,14296,Petrol,Automatic,Luxury Sedan,1,Dealer,3.0,65919.98
+Porsche,911 Carrera,9.85,2013,422.5,2813.0,12.9,121831,Hybrid,Automatic,Coupe,2,Dealer,4.0,21426.7
+Audi,A6,9.09,2018,300.8,2817.0,14.0,67294,Petrol,Automatic,Luxury Sedan,1,Dealer,4.0,23386.46
+Hyundai,Tucson,6.84,2023,139.7,1609.0,19.2,36990,Petrol,Automatic,SUV,2,Individual,3.0,15400.07
+Lexus,RX 350,9.18,2024,240.5,2429.0,23.7,31931,Hybrid,Automatic,SUV,1,Dealer,2.0,46140.07
+Mahindra,Scorpio-N,7.37,2011,175.4,2137.0,18.0,242734,Diesel,DCT,SUV,3,Dealer,3.0,2200.0
+BMW,X5,9.09,2022,354.5,2646.0,14.6,45685,Diesel,Automatic,SUV,1,Certified Pre-Owned,3.0,50841.54
+Honda,City,8.65,2023,157.1,1802.0,18.6,42108,Petrol,Manual,Sedan,1,Individual,3.0,17208.69
+Kia,Sonet,7.52,2024,201.1,1641.0,20.3,34757,Petrol,DCT,SUV,1,Individual,3.0,21292.0
+Hyundai,Creta,7.58,2024,167.5,1842.0,22.2,36516,CNG,Manual,SUV,1,Individual,3.0,20345.35
+Porsche,Macan,9.75,2013,420.1,0.0,31.7,194043,Electric,Automatic,SUV,2,Dealer,5.0,16955.14
+Kia,Seltos,7.22,2022,142.2,1341.0,23.6,46805,Diesel, DCT,SUV,1,Dealer,4.0,10924.06
+Mercedes-Benz,GLE,9.33,2016,283.9,2300.0,14.7,82903,Petrol,DCT,SUV,2,Certified Pre-Owned,4.0,16188.73
+Volkswagen,Virtus,7.55,2011,132.6,1048.0,23.1,165731,Diesel,Automatic,Sedan,2,Dealer,3.0,2200.0
+Honda,City,8.26,2020,126.4,1551.0,27.0,69347,Hybrid,CVT,Sedan,1,Dealer,,8987.17
+Volkswagen,Tiguan,7.95,2020,209.9,1752.0,16.1,51478,Petrol,Manual,SUV,1,Individual,3.0,14437.01
+Porsche,Cayenne,9.62,2018,346.0,2491.0,10.3,89439,Petrol,Automatic,SUV,2,Individual,4.0,25642.52
+Volkswagen,Tiguan,7.77,2025,189.7,1723.0,20.4,19915,Diesel,Manual,SUV,1,Certified Pre-Owned,3.0,30300.27
+Toyota,Corolla,8.86,2013,214.8,2497.0,18.6,193499,Hybrid,Automatic,Sedan,2,Individual,4.0,6118.92
+Volkswagen,Virtus,7.53,2015,200.2,1736.0,17.1,143421,Petrol,Manual,Sedan,1,Certified Pre-Owned,4.0,5900.91
+Toyota,Camry,8.82,2020,201.1,2466.0,16.9,82447,Petrol,Automatic,Sedan,1,Individual,4.0,19017.81
+Honda,Accord,7.98,2024,148.3,1636.0,27.0,32695,Hybrid,Automatic,Sedan,1,Individual,3.0,21880.8
+Honda,CR-V,7.86,2022,135.3,1459.0,26.1,55800,Hybrid,Manual,SUV,1,Certified Pre-Owned,4.0,13253.86
+Toyota,Camry,8.65,2015,192.7,2322.0,22.8,163808,Diesel,DCT,Sedan,2,Dealer,4.0,6639.48
+Kia,Sonet,6.94,2016,261.4,1918.0,22.7,175744,Hybrid,Manual,SUV,1,Individual,3.0,6091.53
+BMW,5 Series,8.73,2017,257.2,2249.0,21.7,162332,Hybrid,Automatic,Luxury Sedan,2,Individual,4.0,10923.43
+Mercedes-Benz,GLC,9.53,2016,278.6,2163.0,15.3,150887,Petrol,DCT,SUV,2,Individual,3.0,11656.2
+Porsche,Cayenne,9.97,2018,313.1,2207.0,12.5,100784,Petrol,Automatic,SUV,2,Individual,4.0,25798.72
+Mercedes-Benz,GLC,9.3,2025,322.7,2698.0,16.1,8448,Hybrid,Automatic,SUV,2,Individual,3.0,66802.07
+BMW,3 Series,9.15,2024,282.0,2330.0,15.2,24067,Petrol,DCT,Luxury Sedan,1,Individual,3.0,43895.68
+Mahindra,Scorpio-N,7.08,2025,164.6,1817.0,17.5,12576,Petrol,Automatic,SUV,1,Individual,3.0,24416.18
+Toyota,Camry,8.74,2013,196.9,2375.0,24.1,108868,Hybrid,Manual,Sedan,2,Individual,2.0,6411.45
+Audi,Q7,8.93,2022,275.5,2510.0,16.2,39616,Diesel,Automatic,SUV,1,Certified Pre-Owned,4.0,42314.93
+BMW,X5,8.86,2023,335.8,2669.0,13.4,22994,Petrol,DCT,SUV,1,Dealer,4.0,53300.12
+Volkswagen,Tiguan,7.45,2011,184.8,1794.0,21.5,128722,Diesel,Manual,SUV,1,Individual,3.0,3147.82
+Hyundai,Creta,7.24,2013,90.8,1131.0,,102148,Petrol,Manual,SUV,4,Dealer,4.0,2200.0
+Volkswagen,Virtus,7.61,2022,121.0,1064.0,19.4,32207,Petrol,DCT,Sedan,2,Dealer,3.0,12080.57
+Kia,Sonet,7.2,2019,152.9,1334.0,22.4,88132,Petrol,Manual,SUV,1,Dealer,4.0,6059.39
+BMW,X3,8.64,2016,324.9,2591.0,14.8,84317,Petrol,Automatic,SUV,3,Dealer,4.0,14669.11
+Mahindra,Thar,,2022,137.4,1625.0,16.3,65529,Petrol,CVT,SUV,1,Dealer,3.0,9588.69
+Mahindra,Thar,7.27,2019,161.1,1835.0,17.6,75170,Diesel,Automatic,SUV,2,Certified Pre-Owned,3.0,8609.55
+Mercedes-Benz,E-Class,9.33,2019,313.9,2490.0,14.3,102164,Petrol, AUTOMATIC,Luxury Sedan,2,Dealer,3.0,23877.37
+Maruti Suzuki,Swift,6.46,2017,97.3,1231.0,23.8,123637,Petrol,Manual,Hatchback,2,Individual,3.0,2379.26
+Mahindra,XUV700,7.18,2011,138.7,1804.0,16.4,241388,Petrol,Automatic,SUV,2,Dealer,4.0,2200.0
+Skoda,Superb,7.99,2016,188.8,1744.0,17.8,150876,Petrol,CVT,Sedan,1,Individual,4.0,6713.22
+Kia,Seltos,7.12,2013,205.8,1477.0,18.0,137228,Petrol,DCT,SUV,1,Individual,3.0,3277.62
+BMW,X3,9.02,2014,275.7,2300.0,15.4,216626,Petrol,Automatic,SUV,2,Individual,4.0,6565.51
+Maruti Suzuki,Dzire,6.34,2021,89.8,1318.0,27.0,47026,Diesel,Manual,Sedan,1,Individual,2.0,5159.28
+Ford,Mustang,7.07,2019,231.6,2491.0,16.7,114205,Petrol,CVT,Coupe,2,Certified Pre-Owned,3.0,8385.23
+Toyota,Camry,8.95,2023,195.5,2254.0,23.8,52149,Hybrid,Manual,Sedan,2,Individual,4.0,26337.52
+Toyota,Corolla,8.82,2017,172.7,2109.0,26.3,117693,Hybrid,Manual,Sedan,4,Certified Pre-Owned,3.0,8070.36
+Hyundai,Verna,7.25,2011,137.2,1644.0,19.3,208163,Petrol,Manual,Sedan,4,Dealer,3.0,2200.0
+Ford,Bronco,7.3,2018,378.3,4045.0,12.3,73605,Petrol,CVT,SUV,2,Individual,3.0,11186.09
+Lexus,ES 300h,9.41,2012,285.8,2505.0,22.0,189863,Hybrid,DCT,Luxury Sedan,4,Individual,2.0,7052.33
+Ford,Escape,7.1,2012,288.9,3053.0,16.4,142455,Petrol,Manual,SUV,1,Dealer,3.0,3628.88
+Skoda,Slavia,7.81,2019,180.0,1777.0,,77044,Petrol,Manual,Sedan,2,Dealer,3.0,10695.87
+Honda,City,8.05,2014,164.2,1633.0,26.0,105979,Hybrid,Manual,Sedan,4,Dealer,4.0,4630.47
+Skoda,Octavia,7.53,2011,164.1,1437.0,18.4,202959,Petrol,CVT,Sedan,2,Certified Pre-Owned,4.0,2523.29
+Honda,City,7.87,2012,152.2,1656.0,21.5,151429,Petrol,CVT,Sedan,1,Individual,2.0,2596.06
+Audi,A4,8.94,2019,,2408.0,13.5,118294,Petrol,DCT,Luxury Sedan,2,Individual,4.0,18448.12
+Mahindra,Thar,7.1,2016,167.2,1899.0,18.4,118783,Diesel,CVT,SUV,2,Certified Pre-Owned,3.0,5159.02
+Honda,City,8.02,2016,155.0,1798.0,20.5,175878,Petrol,Manual,Sedan,2,Individual,3.0,4031.65
+Ford,Mustang,7.6,2021,305.9,3283.0,13.0,52450,Petrol,Automatic,Coupe,1,Dealer,5.0,17243.2
+Maruti Suzuki,Dzire,6.01,2024,,1307.0,25.8,24979,Petrol,Manual,Sedan,1,Individual,4.0,8398.95
+Maruti Suzuki,Brezza,6.38,2025,109.2,1319.0,24.9,12313,Diesel,Automatic,SUV,2,Dealer,2.0,14224.47
+Volkswagen,Polo,7.71,2021,201.0,1925.0,19.7,75393,Diesel,Manual,Hatchback,2,Individual,3.0,14104.7
+Toyota,Corolla,8.73,2011,200.9,2459.0,19.2,180847,Petrol,Manual,Sedan,2,Individual,4.0,3645.29
+Mercedes-Benz,C-Class,9.25,2011,305.8,2327.0,15.9,126028,Petrol,Automatic,Luxury Sedan,1,Individual,,8030.8
+Toyota,RAV4,8.78,2015,190.1,2371.0,19.7,131537,Petrol,Automatic,SUV,2,Certified Pre-Owned,3.0,7116.08
+Tata,Punch,6.93,2014,110.5,1497.0,20.8,207467,Petrol,Automatic,SUV,2,Dealer,4.0,2200.0
+Audi,A6,8.59,2022,288.4,2496.0,14.5,38607,Petrol,DCT,Luxury Sedan,1,Certified Pre-Owned,4.0,41361.51
+Kia,EV6,7.54,2025,238.2,0.0,30.0,14802,Electric,Automatic,SUV,1,Individual,3.0,32867.22
+Ford,Bronco,7.4,2020,332.4,3607.0,,96711,Diesel,CVT,SUV,2,Individual,4.0,13752.02
+Tata,Harrier,7.07,2014,121.1,1701.0,26.6,196067,CNG,DCT,SUV,1,Individual,2.0,2200.0
+Ford,Mustang,6.75,2011,276.8,2915.0,15.5,208626,Petrol,Manual,Coupe,2,Individual,2.0,2200.0
+Porsche,911 Carrera,9.47,2016,389.8,2653.0,9.8,137694,Petrol,Automatic,Coupe,2,Dealer,3.0,21636.44
+Kia,Sonet,7.54,2020,172.0,1509.0,19.3,96576,Petrol,Manual,SUV,1,Certified Pre-Owned,4.0,8838.47
+Kia,EV6,7.54,2017,213.5,0.0,30.7,132988,Electric,Automatic,SUV,1,Dealer,3.0,7674.1
+BMW,3 Series,9.23,2019,269.1,2250.0,18.6,109997,Hybrid,Automatic,Luxury Sedan,1,Certified Pre-Owned,4.0,21591.86
+Hyundai,Creta,7.24,2012,136.1,1710.0,23.4,152314,CNG,Manual,SUV,2,Dealer,4.0,2242.27
+Lexus,RX 350,9.26,2020,236.8,2396.0,22.1,66707,Diesel,Automatic,SUV,2,Individual,4.0,21306.65
+Tata,Nexon,6.55,2016,108.0,1393.0,21.9,128549,Petrol,CVT,SUV,1,Certified Pre-Owned,5.0,2793.79
+Toyota,Corolla,8.65,2012,174.5,2099.0,26.3,153374,Hybrid,Manual,Sedan,1,Dealer,5.0,4654.38
+Toyota,Corolla,9.19,2013,172.9,2204.0,27.9,174780,Hybrid,Manual,Sedan,2,Dealer,4.0,4635.91
+Hyundai,Verna,7.31,2024,117.5,1272.0,21.1,26634,Petrol,Automatic,Sedan,1,Individual,4.0,15812.09
+Hyundai,Creta,7.34,2017,137.3,1543.0,22.8,78991,CNG,Manual,SUV,4,Dealer,4.0,5100.87
+Ford,Bronco,7.27,2014,402.9,4419.0,13.7,222866,Petrol,Manual,SUV,1,Certified Pre-Owned,3.0,5059.13
+Honda,City,8.08,2019,151.0,1685.0,26.9,77633,Hybrid,Automatic,Sedan,2,Individual,4.0,9569.26
+Mercedes-Benz,GLE,9.01,2013,342.3,2786.0,15.5,146046,Diesel,DCT,SUV,2,Certified Pre-Owned,4.0,11485.1
+Lexus,RX 350,9.02,2018,251.1,2325.0,18.8,139645,Petrol,DCT,SUV,2,Individual,3.0,14673.22
+Skoda,Octavia,7.93,2012,149.3,1366.0,19.0,254276,Petrol,Manual,Sedan,1,Certified Pre-Owned,4.0,2200.0
+Volkswagen,Polo,7.87,2015,209.3,1770.0,21.7,186258,Diesel,CVT,Hatchback,2,Certified Pre-Owned,4.0,5873.64
+Honda,CR-V,8.09,2016,160.4,1786.0,22.1,156989,Petrol,CVT,SUV,1,Certified Pre-Owned,4.0,5736.76
+Mahindra,XUV300,6.85,2012,158.2,1879.0,16.8,198569,Petrol,DCT,SUV,2,Individual,,2200.0
+Mercedes-Benz,C-Class,9.03,2018,313.1,2515.0,17.8,67405,Hybrid,DCT,Luxury Sedan,3,Dealer,3.0,23819.32
+Toyota,Fortuner,8.56,2015,204.2,2411.0,21.1,176151,Diesel,CVT,SUV,2,Dealer,3.0,7700.42
+Skoda,Kushaq,7.58,2015,182.1,1758.0,21.0,118850,Diesel,Automatic,SUV,4,Dealer,3.0,5409.92
+Tata,Harrier,6.9,2017,161.5,1788.0,18.1,161646,Petrol,Automatic,SUV,2,Individual,4.0,4557.64
+Mahindra,Thar,7.14,2021,,1632.0,16.3,74692,Petrol,Manual,SUV,2,Individual,4.0,7241.49
+Audi,Q7,8.71,2022,264.1,2315.0,13.9,69608,Petrol,DCT,SUV,3,Individual,3.0,29224.45
+Maruti Suzuki,Brezza,6.44,2016,99.7,1324.0,26.0,103694,diesel ,Automatic,SUV,1,Individual,3.0,2577.22
+Kia,Sportage,7.09,2020,162.7,1383.0,19.3,78838,Petrol,CVT,SUV,1,Individual,3.0,8085.19
+Hyundai,Verna,7.53,2011,158.0,1765.0,18.2,244911,Petrol,Automatic,Sedan,4,Individual,3.0,2200.0
+Mahindra,XUV300,7.54,2020,127.5,1577.0,17.0,62606,Petrol,DCT,SUV,2,Individual,3.0,6328.55
+Toyota,Camry,8.94,2022,199.4,2325.0,19.9,59758,Petrol,Manual,Sedan,3,Individual,3.0,21193.0
+Kia,Sonet,7.51,2021,206.1,1524.0,19.6,75322,Petrol,DCT,SUV,1,Dealer,3.0,13741.99
+Skoda,Superb,7.94,2023,200.8,2013.0,18.5,31754,Diesel,Manual,Sedan,1,Certified Pre-Owned,3.0,31803.32
+Volkswagen,Tiguan,7.51,2020,181.9,1561.0,19.1,94771,Petrol,Automatic,SUV,1,Dealer,,12464.78
+Mahindra,Thar,7.23,2023,123.3,1769.0,24.5,36169,Hybrid,Manual,SUV,2,Individual,4.0,10810.58
+Toyota,Corolla,8.57,2021,200.3,2377.0,19.5,69150,Petrol,Manual,Sedan,1,Dealer,4.0,22194.05
+Honda,Civic,8.11,2025,155.7,1676.0,18.8,16379,Petrol,CVT,Sedan,1,Dealer,4.0,26762.59
+Skoda,Kushaq,7.62,2011,193.6,1912.0,16.3,199436,Petrol,Manual,SUV,2,Dealer,3.0,2949.99
+Toyota,Fortuner,9.24,2016,160.3,1925.0,27.4,173255,Hybrid,Manual,SUV,2,Certified Pre-Owned,4.0,6268.83
+Hyundai,Creta,7.65,2014,136.9,1554.0,22.9,145917,Diesel,Automatic,SUV,2,Certified Pre-Owned,5.0,3760.03
+Tata,Harrier,6.8,2016,97.9,1205.0,26.2,165956,Diesel,Manual,SUV,1,Certified Pre-Owned,3.0,2317.49
+Hyundai,Creta,7.22,2020,106.4,1361.0,21.0,54048,Petrol,Automatic,SUV,1,Individual,3.0,6899.61
+Audi,A6,8.89,2014,290.9,0.0,29.0,202286,Electric,Automatic,Luxury Sedan,1,Dealer,5.0,9974.21
+Hyundai,Tucson,7.33,2018,160.2,1835.0,19.8,146348,Petrol,Manual,SUV,2,Certified Pre-Owned,,6337.02
+Toyota,Camry,8.74,2019,189.6,2322.0,20.0,58561,Petrol,CVT,Sedan,3,Individual,3.0,13837.7
+Toyota,RAV4,8.75,2014,199.2,2496.0,19.2,172591,Petrol,Automatic,SUV,1,Dealer,4.0,6531.91
+Skoda,Slavia,7.41,2022,190.3,1847.0,,65418,Petrol,CVT,Sedan,1,Certified Pre-Owned,4.0,20470.24
+Volkswagen,Virtus,7.84,2012,158.5,1353.0,17.7,188976,Petrol,Automatic,Sedan,2,Dealer,3.0,2519.11
+Audi,A6,8.55,2012,231.4,2148.0,17.3,196320,Hybrid,DCT,Luxury Sedan,3,Dealer,4.0,5460.38
+Toyota,Camry,8.61,2016,209.4,2548.0,22.9,161349,Hybrid,CVT,Sedan,3,Individual,3.0,8722.23
+Toyota,Corolla,8.68,2011,170.9,2199.0,22.4,260000,Petrol,CVT,Sedan,2,Individual,3.0,2288.41
+Maruti Suzuki,Swift,6.35,2015,103.9,1338.0,23.8,199255,Diesel,Manual,Hatchback,1,Individual,2.0,2200.0
+Hyundai,Tucson,7.29,2015,122.4,1507.0,19.4,126755,Petrol,Manual,SUV,2,Dealer,4.0,3008.53
+Ford,Bronco,6.89,2022,287.7,3029.0,14.3,63062,Petrol,Automatic,SUV,2,Dealer,4.0,17213.55
+Honda,City,8.1,2022,186.1,1856.0,18.9,52824,Petrol,Automatic,Sedan,1,Dealer,4.0,19634.17
+Mahindra,XUV300,6.9,2011,157.3,1888.0,16.3,171607,Petrol, MANUAL,SUV,2,Dealer,2.0,2200.0
+Kia,Seltos,7.54,2013,272.5,1843.0,,143651,Diesel,CVT,SUV,2,Certified Pre-Owned,3.0,5409.87
+BMW,X5,8.64,2025,356.3,2825.0,16.0,11155,Diesel,Automatic,SUV,1,Dealer,4.0,82783.2
+Audi,Q7,8.46,2023,286.1,2639.0,15.6,50471,Diesel,Automatic,SUV,1,Individual,3.0,41691.37
+Ford,Focus,7.82,2025,320.4,3414.0,15.3,20182,Petrol,CVT,Hatchback,1,Dealer,4.0,35935.7
+Kia,Seltos,7.62,2012,221.7,1602.0,18.9,123682,Petrol,Manual,SUV,3,Dealer,4.0,3331.12
+Honda,City,8.14,2018,154.1,1791.0,19.7,101575,Petrol,Manual,Sedan,1,Dealer,5.0,7597.29
+Tata,Nexon,,2021,148.5,1722.0,22.4,90627,CNG,CVT,SUV,2,Dealer,4.0,9117.18
+Skoda,Superb,7.47,2019,124.3,938.0,23.3,69320,Diesel,DCT,Sedan,2,Individual,3.0,6794.12
+Maruti Suzuki,Brezza,6.6,2017,107.7,1435.0,27.2,105060,CNG,Manual,SUV,3,Individual,4.0,2723.7
+Maruti Suzuki,Dzire,6.57,2016,97.1,1451.0,23.6,167573,Petrol,CVT,Sedan,4,Dealer,4.0,2200.0
+Toyota,RAV4,8.7,2011,195.9,2383.0,22.1,176866,Diesel,Automatic,SUV,3,Dealer,5.0,4210.67
+Toyota,Corolla,8.4,2023,198.4,2444.0,18.3,24934,Petrol,Automatic,Sedan,2,Certified Pre-Owned,4.0,31701.93
+Hyundai,Tucson,7.61,2020,155.1,0.0,31.9,93259,Electric,Automatic,SUV,1,Certified Pre-Owned,3.0,11843.44
+Hyundai,Verna,7.47,2021,132.8,1421.0,18.5,53489,Petrol,Manual,Sedan,1,Individual,3.0,10448.49
+Mahindra,Thar,6.74,2018,190.5,1974.0,15.9,131639,Petrol,CVT,SUV,3,Certified Pre-Owned,3.0,7054.58
+Hyundai,Creta,7.14,2021,100.4,1337.0,18.8,73783,Petrol,Manual,SUV,1,Dealer,3.0,6314.14
+Audi,A6,8.53,2021,343.5,0.0,24.5,42340,Electric, AUTOMATIC,Luxury Sedan,1,Individual,4.0,38071.13
+Toyota,RAV4,8.58,2011,212.8,2440.0,21.8,251918,Hybrid,Automatic,SUV,2,Dealer,5.0,4124.24
+Mahindra,Thar,7.02,2016,178.0,2198.0,15.4,103533,Petrol,Automatic,SUV,2,Certified Pre-Owned,3.0,5617.18
+Audi,A6,9.43,2022,240.0,2109.0,15.9,59950,Petrol,Automatic,Luxury Sedan,1,Individual,3.0,29502.75
+BMW,3 Series,8.99,2021,281.8,2138.0,17.7,63856,Hybrid,Automatic,Luxury Sedan,1,Individual,4.0,29944.31
+Toyota,RAV4,,2015,216.1,2702.0,24.4,113715,Hybrid,Manual,SUV,2,Dealer,4.0,10692.14
+Hyundai,Verna,7.24,2019,148.5,1693.0,18.5,69134,Petrol,Manual,Sedan,1,Individual,4.0,8125.22
+Maruti Suzuki,Dzire,6.03,2018,105.6,1468.0,26.2,78365,Diesel,Manual,Sedan,1,Dealer,2.0,4096.21
+Ford,Focus,,2022,243.5,2593.0,16.0,69869,Petrol,Automatic,Hatchback,1,Dealer,4.0,17526.08
+Maruti Suzuki,Baleno,6.07,2022,101.4,1432.0,23.9,50895,Petrol,DCT,Hatchback,1,Individual,3.0,6684.66
+Skoda,Kushaq,7.82,2025,175.7,1567.0,16.7,9093,Petrol,Automatic,SUV,1,Individual,4.0,31033.3
+Mercedes-Benz,C-Class,9.39,2024,389.3,0.0,30.1,26407,Electric,Automatic,Luxury Sedan,1,Individual,4.0,80403.8
+Audi,A4,8.56,2015,325.8,2827.0,13.0,123685,Petrol,DCT,Luxury Sedan,2,Dealer,4.0,13869.47
+Ford,Escape,7.23,2017,285.8,3056.0,17.4,84717,Diesel,CVT,SUV,2,Individual,4.0,8179.75
+Ford,Bronco,7.16,2011,364.1,4021.0,14.2,260000,Petrol,Automatic,SUV,3,Dealer,4.0,2272.04
+Skoda,Slavia,7.73,2011,133.5,1131.0,22.6,118485,Diesel,Automatic,Sedan,2,Individual,3.0,2471.21
+Hyundai,Tucson,7.7,2016,154.9,1834.0,18.2,145927,Petrol,Manual,SUV,2,Dealer,2.0,4507.1
+Toyota,Camry,8.77,2024,195.9,2399.0,26.0,39986,Hybrid,CVT,Sedan,1,Individual,3.0,38047.01
+Volkswagen,Virtus,7.79,2011,155.2,1420.0,22.2,258984,Diesel,Manual,Sedan,3,Dealer,,2200.0
+Toyota,Corolla,9.03,2024,195.1,2367.0,26.6,23325,Hybrid,Manual,Sedan,1,Dealer,4.0,37788.19
+Toyota,RAV4,8.13,2020,208.4,2649.0,18.9,62849,Petrol,CVT,SUV,3,Individual,2.0,15628.32
+Tata,Nexon,6.7,2012,,1715.0,22.3,154420,Diesel,Manual,SUV,1,Certified Pre-Owned,2.0,2200.0
+Volkswagen,Golf,8.01,2013,183.5,1612.0,18.5,231615,Petrol,CVT,Hatchback,4,Individual,4.0,2905.73
+Hyundai,Creta,7.37,2017,177.8,1993.0,17.5,125338,Petrol,DCT,SUV,2,Dealer,4.0,6897.27
+Tata,Punch,7.1,2023,112.0,1461.0,22.2,38733,Petrol,Automatic,SUV,1,Dealer,4.0,10368.11
+Volkswagen,Tiguan,8.02,2016,165.7,1433.0,17.0,75770,Petrol,Manual,SUV,2,Dealer,4.0,7241.82
+Maruti Suzuki,Swift,6.31,2024,98.6,1239.0,27.5,31158,Diesel,Manual,Hatchback,1,Certified Pre-Owned,3.0,10597.73
+BMW,X3,9.19,2017,284.6,2218.0,18.7,159513,Diesel,Automatic,SUV,3,Individual,3.0,12163.53
+Mahindra,XUV300,7.02,2017,152.0,1819.0,15.2,131090,Petrol,CVT,SUV,1,Dealer,3.0,4994.15
+Mercedes-Benz,GLC,8.8,2016,346.9,2676.0,12.4,86147,Petrol,Automatic,SUV,2,Dealer,3.0,19055.52
+Honda,Civic,7.48,2012,178.4,1901.0,22.8,228463,Hybrid,Automatic,Sedan,3,Certified Pre-Owned,3.0,2973.02
+BMW,5 Series,8.81,2013,290.1,2261.0,18.6,191460,Diesel,DCT,Luxury Sedan,3,Dealer,4.0,7339.38
+Toyota,RAV4,8.75,2019,192.9,2338.0,23.5,76772,Diesel,DCT,SUV,2,Individual,3.0,15298.31
+Tata,Harrier,7.17,2012,131.0,1673.0,24.2,111095,CNG,DCT,SUV,1,Certified Pre-Owned,4.0,2345.46
+Toyota,RAV4,8.07,2013,150.4,1858.0,30.4,220079,Hybrid,CVT,SUV,3,Certified Pre-Owned,4.0,3050.47
+Skoda,Slavia,,2018,178.5,1712.0,15.8,95173,Petrol,CVT,Sedan,4,Certified Pre-Owned,3.0,8990.61
+Honda,Accord,7.99,2025,168.1,1699.0,25.3,9370,Hybrid,CVT,Sedan,1,Dealer,3.0,32255.12
+Tata,Altroz,6.83,2014,106.0,1464.0,22.6,132947,Petrol,Manual,Hatchback,1,Dealer,3.0,2200.0
+Maruti Suzuki,Baleno,6.76,2022,88.4,1271.0,22.8,44486,Petrol,CVT,Hatchback,1,Dealer,3.0,6378.06
+BMW,3 Series,9.0,2025,322.7,2620.0,14.1,7674,Petrol,DCT,Luxury Sedan,1,Certified Pre-Owned,3.0,71710.03
+Mercedes-Benz,GLE,8.87,2016,319.8,2666.0,14.3,121664,Petrol,Automatic,SUV,2,Dealer,4.0,15154.46
+Honda,City,8.2,2022,176.8,1812.0,18.8,52316,Petrol,DCT,Sedan,1,Dealer,4.0,19528.05
+Hyundai,Verna,7.71,2012,126.0,1401.0,20.3,256947,Petrol,Manual,Sedan,1,Dealer,3.0,2200.0
+Hyundai,Tucson,7.75,2019,165.3,1715.0,19.4,113715,Petrol,Automatic,SUV,2,Certified Pre-Owned,3.0,9007.16
+Tata,Nexon,6.71,2014,108.4,1352.0,21.8,179585,Petrol,Automatic,SUV,3,Dealer,4.0,2200.0
+Toyota,Corolla,8.99,2021,184.0,2262.0,19.8,43706,Petrol,Manual,Sedan,2,Certified Pre-Owned,4.0,20280.29
+Honda,Civic,7.47,2016,155.6,1551.0,23.8,156087,Hybrid,Manual,Sedan,2,Individual,,4292.55
+Kia,EV6,7.07,2019,176.3,0.0,24.7,70559,Electric,Automatic,SUV,3,Certified Pre-Owned,4.0,8754.79
+Volkswagen,Polo,7.49,2021,180.9,1585.0,21.9,68725,Diesel,Manual,Hatchback,2,Dealer,3.0,14715.91
+Ford,Mustang,6.98,2011,255.5,2586.0,21.6,260000,Hybrid,Automatic,Coupe,1,Dealer,,2200.0
+BMW,5 Series,8.87,2021,294.6,2309.0,16.7,68301,Diesel,DCT,Luxury Sedan,1,Dealer,5.0,31760.4
+Tata,Punch,6.75,2014,118.4,1457.0,24.6,212518,Diesel,Manual,SUV,1,Dealer,3.0,2200.0
+Volkswagen,Tiguan,8.0,2019,206.3,1787.0,16.8,97539,Petrol,DCT,SUV,2,Dealer,4.0,12710.22
+BMW,5 Series,9.34,2011,370.5,0.0,27.5,209789,Electric,Automatic,Luxury Sedan,1,Individual,4.0,8575.17
+Hyundai,i20,7.35,2023,144.6,0.0,30.8,44891,Electric,Automatic,Hatchback,1,Dealer,3.0,17718.6
+Kia,Seltos,7.51,2023,222.3,1646.0,19.8,44674,Petrol,Manual,SUV,1,Dealer,5.0,21658.65
+Ford,Mustang,7.0,2016,253.8,2656.0,16.3,79722,Petrol,CVT,Coupe,3,Certified Pre-Owned,4.0,6938.24
+Mercedes-Benz,C-Class,8.54,2024,309.1,2550.0,17.8,16259,Hybrid,Automatic,Luxury Sedan,1,Dealer,3.0,58550.55
+Lexus,IS 300,8.96,2018,,2575.0,23.1,64956,Diesel,Automatic,Luxury Sedan,2,Dealer,,18125.91
+Ford,Mustang,7.42,2017,,3215.0,,123832,Diesel,Manual,Coupe,3,Certified Pre-Owned,4.0,7558.43
+Toyota,Corolla,8.68,2011,179.3,2336.0,25.2,260000,Hybrid,Automatic,Sedan,2,Individual,4.0,2985.88
+Ford,Bronco,7.51,2011,270.0,2859.0,16.5,205752,Petrol,CVT,SUV,2,Individual,3.0,2200.0
+Mercedes-Benz,C-Class,9.22,2014,327.1,2555.0,13.1,138919,Petrol,DCT,Luxury Sedan,2,Dealer,4.0,12592.96
+Lexus,IS 300,8.32,2014,231.2,2495.0,,160999,Hybrid,DCT,Luxury Sedan,2,Individual,4.0,7539.78
+Maruti Suzuki,Swift,6.88,2017,90.7,1229.0,23.2,131233,Petrol,DCT,Hatchback,1,Individual,4.0,2413.04
+Ford,Focus,7.12,2016,365.6,4175.0,15.4,100891,Petrol,Automatic,Hatchback,1,Dealer,3.0,8974.93
+Audi,Q7,8.8,2020,251.0,2326.0,16.3,92217,Petrol,DCT,SUV,1,Dealer,4.0,21848.03
+Lexus,NX 350h,8.89,2023,271.3,2525.0,18.3,31609,Petrol,DCT,SUV,1,Certified Pre-Owned,4.0,49547.56
+Ford,Escape,7.29,2018,320.4,3444.0,16.2,119842,Diesel,Manual,SUV,1,Individual,3.0,9089.27
+Maruti Suzuki,Swift,6.53,2015,106.8,0.0,28.1,183097,Electric,Automatic,Hatchback,2,Individual,3.0,2200.0
+Maruti Suzuki,Swift,6.14,2024,83.5,1274.0,25.5,33429,Petrol,Manual,Hatchback,2,Certified Pre-Owned,3.0,7420.47
+Hyundai,Tucson,7.02,2019,176.8,1868.0,17.8,105214,Petrol,Manual,SUV,3,Individual,3.0,7997.35
+Tata,Harrier,6.94,2013,125.5,1464.0,24.2,213262,Diesel,Manual,SUV,1,Individual,3.0,2200.0
+Maruti Suzuki,Swift,6.28,2025,108.6,1345.0,25.7,9577,Diesel,Automatic,Hatchback,1,Certified Pre-Owned,2.0,16159.12
+Honda,CR-V,,2016,145.4,1559.0,26.6,146949,Hybrid,CVT,SUV,3,Individual,5.0,4851.83
+Ford,Focus,7.3,2020,398.6,4433.0,12.1,91169,Petrol,CVT,Hatchback,1,Individual,3.0,16342.29
+Maruti Suzuki,Dzire,6.47,2025,112.0,1363.0,21.4,18285,Petrol, AUTOMATIC,Sedan,1,Individual,3.0,12936.88
+Volkswagen,Tiguan,7.29,2011,183.6,1724.0,19.1,109230,Petrol,Manual,SUV,1,Individual,2.0,3054.11
+Porsche,Cayenne,9.35,2014,346.7,2379.0,12.6,100530,Petrol,Automatic,SUV,2,Individual,3.0,15704.67
+Toyota,Corolla,8.64,2015,211.8,2685.0,16.3,79447,Petrol,Manual,Sedan,1,Dealer,3.0,9637.94
+Mercedes-Benz,GLC,9.29,2011,326.0,0.0,23.2,215664,Electric,Automatic,SUV,2,Individual,3.0,6070.87
+Hyundai,Tucson,7.5,2019,160.9,1872.0,18.8,117779,Petrol,Automatic,SUV,3,Individual,3.0,6816.88
+Ford,Bronco,7.24,2022,286.2,3020.0,17.1,40266,Diesel,Automatic,SUV,1,Certified Pre-Owned,3.0,22467.38
+Kia,Seltos,7.25,2015,240.2,1785.0,23.9,168565,Hybrid,Manual,SUV,3,Dealer,3.0,5134.87
+Mercedes-Benz,E-Class,9.27,2016,282.6,2244.0,14.4,170937,Petrol,Automatic,Luxury Sedan,2,Individual,3.0,10488.57
+Honda,Civic,7.49,2015,186.3,1908.0,19.1,99169,Petrol,Automatic,Sedan,3,Certified Pre-Owned,4.0,6650.84
+Toyota,RAV4,8.94,2022,188.9,2318.0,25.0,46795,Hybrid,Automatic,SUV,3,Dealer,4.0,23860.11
+Tata,Nexon,6.63,2018,121.3,1557.0,25.4,94307,Diesel,Manual,SUV,3,Individual,2.0,3970.96
+Tata,Punch,6.35,2012,127.9,1644.0,22.9,169709,Diesel,Manual,SUV,4,Individual,4.0,2200.0
+Honda,Accord,8.46,2015,125.4,1483.0,21.5,119691,Petrol,Automatic,Sedan,4,Dealer,5.0,3706.07
+Hyundai,i20,7.63,2021,142.6,1689.0,20.1,39820,Petrol,Manual,Hatchback,2,Dealer,4.0,11928.73
+Skoda,Slavia,7.51,2025,176.4,1704.0,18.7,12397,Petrol,DCT,Sedan,1,Individual,3.0,31086.25
+Hyundai,Creta,7.4,2015,112.0,0.0,23.3,136333,Electric,Automatic,SUV,1,Individual,3.0,2898.13
+Ford,Bronco,7.72,2023,336.6,3533.0,12.1,30170,Petrol,Manual,SUV,1,Individual,4.0,24400.92
+Hyundai,Tucson,7.04,2013,151.2,1746.0,23.1,148734,CNG,CVT,SUV,2,Dealer,3.0,3009.6
+Toyota,Camry,8.78,2017,202.6,2454.0,23.7,161566,Hybrid,Manual,Sedan,1,Dealer,4.0,10750.81
+Mahindra,XUV300,7.09,2022,132.2,1625.0,15.6,41989,Petrol,Automatic,SUV,1,Certified Pre-Owned,4.0,11316.98
+Volkswagen,Virtus,7.83,2018,127.6,1160.0,19.2,103827,Petrol,Manual,Sedan,2,Certified Pre-Owned,3.0,5592.39
+Toyota,Corolla,8.8,2012,169.3,2046.0,23.7,111213,Diesel,CVT,Sedan,1,Certified Pre-Owned,4.0,5272.99
+Ford,Focus,6.9,2022,285.0,2985.0,14.9,37064,Petrol,CVT,Hatchback,1,Dealer,4.0,19815.92
+Tata,Punch,6.86,2019,121.2,1491.0,21.2,92000,Petrol,Manual,SUV,3,Individual,3.0,4164.15
+Maruti Suzuki,Baleno,6.24,2025,95.1,1250.0,24.6,20443,Petrol,Automatic,Hatchback,1,Certified Pre-Owned,3.0,11389.18
+BMW,5 Series,9.12,2014,354.2,2852.0,15.3,184609,Diesel,Automatic,Luxury Sedan,4,Dealer,5.0,11255.69
+Skoda,Octavia,7.35,2025,177.5,1657.0,16.0,10352,Petrol,CVT,Sedan,1,Individual,4.0,30988.19
+BMW,X3,9.16,2017,348.3,0.0,23.9,129148,Electric,Automatic,SUV,2,Certified Pre-Owned,4.0,19706.78
+Toyota,Camry,8.6,2020,179.3,2255.0,25.2,51936,Hybrid,DCT,Sedan,1,Individual,4.0,17930.46
+Audi,Q7,8.91,2018,217.5,2071.0,20.8,149080,Hybrid,DCT,SUV,2,Certified Pre-Owned,4.0,15406.78
+Kia,Sportage,7.32,2019,158.5,1423.0,,73970,Petrol,DCT,SUV,1,Individual,2.0,6930.26
+Lexus,IS 300,8.76,2024,241.5,2553.0,19.4,25238,Petrol,Automatic,Luxury Sedan,1,Individual,3.0,41379.01
+Hyundai,Verna,7.05,2025,141.2,1609.0,19.9,17669,Petrol,DCT,Sedan,1,Certified Pre-Owned,2.0,24562.98
+Ford,Escape,7.27,2019,362.6,3904.0,16.2,66450,Diesel,Manual,SUV,1,Individual,3.0,13340.24
+Mahindra,XUV300,7.06,2021,152.5,1694.0,18.3,87016,Diesel,CVT,SUV,1,Certified Pre-Owned,4.0,10772.91
+Hyundai,Tucson,7.47,2022,112.2,1414.0,22.8,60375,Petrol,Manual,SUV,1,Individual,3.0,8462.47
+Toyota,Fortuner,8.8,2015,159.5,2041.0,26.4,140409,Hybrid,Automatic,SUV,1,Individual,3.0,5853.67
+Ford,Bronco,6.84,2023,291.3,3050.0,18.9,30849,Hybrid,DCT,SUV,1,Individual,4.0,24071.82
+Honda,City,8.02,2025,140.6,1768.0,23.7,11600,Petrol,DCT,Sedan,1,Certified Pre-Owned,4.0,24195.03
+Tata,Altroz,6.93,2024,136.8,1639.0,20.2,8164,Petrol,Manual,Hatchback,1,Dealer,2.0,15279.4
+Tata,Altroz,6.78,2011,138.5,1518.0,25.9,174475,CNG,Manual,Hatchback,3,Individual,2.0,2200.0
+Toyota,Corolla,8.72,2018,216.1,2723.0,,144901,Petrol,Manual,Sedan,4,Dealer,4.0,11491.26
+Toyota,Camry,9.15,2023,188.1,2440.0,17.7,27560,Petrol,CVT,Sedan,2,Dealer,4.0,27137.04
+Maruti Suzuki,Brezza,6.41,2014,95.9,1186.0,22.6,213918,Petrol,Automatic,SUV,4,Dealer,5.0,2200.0
+BMW,X3,9.1,2024,274.8,2190.0,16.0,22376,Petrol,Automatic,SUV,1,Dealer,4.0,46550.26
+Mahindra,Scorpio-N,6.73,2012,138.0,1849.0,20.3,257446,Diesel,Automatic,SUV,3,Certified Pre-Owned,3.0,2200.0
+Maruti Suzuki,Baleno,6.27,2020,92.4,1197.0,27.7,94732,Diesel,Automatic,Hatchback,2,Individual,4.0,4115.64
+Maruti Suzuki,Baleno,6.52,2012,106.4,1424.0,20.9,126776,Petrol,Manual,Hatchback,2,Certified Pre-Owned,2.0,2200.0
+Volkswagen,Tiguan,7.7,2016,147.8,1325.0,18.5,146214,Petrol,Manual,SUV,4,Individual,3.0,3571.87
+Toyota,Fortuner,8.52,2020,214.2,2444.0,17.1,93885,Petrol,Automatic,SUV,1,Dealer,4.0,19944.16
+Porsche,Cayenne,10.0,2015,401.8,2598.0,11.7,144985,Petrol,Automatic,SUV,2,Certified Pre-Owned,4.0,23792.76
+Mahindra,Scorpio-N,6.94,2021,,2164.0,15.2,62269,Petrol,Automatic,SUV,1,Individual,3.0,14331.31
+Mercedes-Benz,C-Class,9.18,2012,,2415.0,18.5,238456,Hybrid,Automatic,Luxury Sedan,2,Dealer,3.0,6712.1
+Hyundai,Tucson,7.26,2017,144.5,1616.0,,120663,Diesel,Manual,SUV,3,Certified Pre-Owned,4.0,5714.47
+Kia,Sportage,7.03,2020,229.5,1713.0,18.6,104726,Petrol,Manual,SUV,1,Dealer,2.0,11014.52
+Honda,Accord,8.24,2015,176.0,1827.0,24.2,106590,Diesel,Automatic,Sedan,2,Dealer,3.0,6524.27
+Ford,Escape,7.3,2014,280.3,2958.0,17.3,176710,Diesel,CVT,SUV,1,Dealer,3.0,4361.62
+Ford,Focus,6.62,2014,283.3,3014.0,13.5,143441,Petrol,Manual,Hatchback,1,Individual,2.0,4098.27
+Tata,Altroz,6.61,2013,140.3,1779.0,20.4,184541,Petrol,DCT,Hatchback,1,Individual,3.0,2200.0
+Skoda,Kushaq,7.62,2016,147.4,1324.0,20.3,125869,Diesel,Manual,SUV,3,Individual,3.0,4633.81
+Volkswagen,Tiguan,7.51,2025,,1903.0,16.8,18240,Petrol,Manual,SUV,1,Dealer,4.0,33107.18
+Maruti Suzuki,Baleno,6.61,2016,101.6,1448.0,27.0,121982,Diesel,Automatic,Hatchback,2,Dealer,3.0,2893.93
+Tata,Altroz,6.82,2017,139.2,1753.0,24.2,112085,Diesel,DCT,Hatchback,2,Certified Pre-Owned,3.0,4791.71
+Honda,CR-V,8.29,2025,165.7,1751.0,24.4,11817,Hybrid,DCT,SUV,2,Individual,4.0,30318.31
+Honda,Accord,7.74,2011,135.3,1657.0,27.3,227389,Hybrid,Automatic,Sedan,3,Individual,,2200.0
+Mercedes-Benz,GLE,8.94,2014,300.4,2410.0,15.2,181125,Petrol,Automatic,SUV,2,Dealer,4.0,9388.67
+Honda,CR-V,8.11,2017,189.1,1873.0,18.2,89556,Petrol,CVT,SUV,3,Individual,3.0,7805.73
+Honda,CR-V,8.13,2015,125.0,1556.0,22.9,187640,Petrol,Manual,SUV,2,Certified Pre-Owned,3.0,2825.41
+Tata,Harrier,6.54,2025,135.0,1544.0,26.0,5292,CNG,Manual,SUV,2,Individual,3.0,15723.0
+Volkswagen,Golf,7.78,2016,196.7,1768.0,16.5,188284,Petrol,Manual,Hatchback,2,Certified Pre-Owned,5.0,5467.25
+Honda,Civic,8.13,2025,144.1,1680.0,24.5,3898,Hybrid,Manual,Sedan,1,Individual,4.0,23362.85
+Maruti Suzuki,Brezza,6.31,2017,92.5,1439.0,25.7,112471,Petrol,Automatic,SUV,2,Individual,4.0,2476.94
+Tata,Altroz,6.92,2011,107.4,1233.0,22.3,126902,Petrol,DCT,Hatchback,2,Individual,3.0,2200.0
+Kia,Sonet,7.86,2020,254.6,1707.0,18.5,93242,Petrol,Manual,SUV,1,Dealer,3.0,13164.48
+Mercedes-Benz,GLE,9.48,2023,361.1,2929.0,14.8,36201,Diesel,DCT,SUV,1,Dealer,3.0,60819.25
+Audi,Q5,9.0,2013,327.5,2950.0,13.5,124835,Petrol,Automatic,SUV,4,Dealer,3.0,9549.24
+BMW,3 Series,8.92,2018,296.3,2335.0,15.1,118122,Petrol,Automatic,Luxury Sedan,1,Individual,4.0,15701.06
+Skoda,Superb,7.41,2020,175.8,1690.0,17.4,69637,Petrol,Automatic,Sedan,2,Dealer,,13693.97
+BMW,5 Series,8.91,2013,272.0,2297.0,15.6,188275,Petrol,DCT,Luxury Sedan,2,Certified Pre-Owned,4.0,6932.81
+Audi,Q5,8.76,2023,294.0,2579.0,13.7,44793,Petrol,Automatic,SUV,2,Dealer,3.0,40956.38
+Maruti Suzuki,Brezza,6.12,2016,88.6,1261.0,23.8,171495,Petrol,Manual,SUV,1,Certified Pre-Owned,4.0,2200.0
+Volkswagen,Polo,8.06,2011,190.5,1647.0,16.5,260000,petrol ,CVT,Hatchback,1,Dealer,4.0,2438.6
+Volkswagen,Golf,7.54,2020,206.5,1984.0,20.9,55167,Hybrid,Automatic,Hatchback,2,Dealer,3.0,16841.29
+Kia,Sonet,7.1,2018,201.6,1469.0,20.5,78475,Petrol,Manual,SUV,3,Individual,4.0,6753.46
+Ford,Mustang,7.33,2024,260.8,2633.0,15.6,22541,Diesel,DCT,Coupe,1,Dealer,3.0,25879.22
+Mercedes-Benz,GLE,8.9,2015,283.5,2216.0,18.3,111842,Diesel,Automatic,SUV,3,Dealer,4.0,10920.45
+Porsche,Macan,9.4,2024,447.7,2956.0,9.5,25173,Diesel,Automatic,SUV,1,Certified Pre-Owned,3.0,114153.14
+Lexus,NX 350h,8.99,2013,250.7,2338.0,21.3,172831,Diesel,Automatic,SUV,2,Individual,4.0,7158.49
+Hyundai,Tucson,7.61,2013,170.2,1900.0,20.8,199889,Diesel,Manual,SUV,2,Dealer,4.0,3263.68
+Mercedes-Benz,E-Class,8.95,2021,349.9,2673.0,14.7,62663,Petrol,Automatic,Luxury Sedan,2,Dealer,4.0,38693.44
+BMW,5 Series,9.31,2017,342.9,0.0,29.3,140283,Electric,Automatic,Luxury Sedan,2,Individual,4.0,18404.25
+Kia,Sonet,7.17,2013,217.9,1611.0,20.4,172349,Petrol,Manual,SUV,2,Dealer,4.0,3413.88
+Toyota,Fortuner,8.84,2013,180.3,2249.0,,209329,Petrol,Manual,SUV,3,Dealer,4.0,3853.43
+Ford,Mustang,7.51,2011,298.2,3206.0,16.8,260000,Diesel,Manual,Coupe,1,Dealer,3.0,2391.03
+Kia,EV6,7.07,2025,167.7,0.0,,10178,Electric,Automatic,SUV,1,Certified Pre-Owned,3.0,26160.68
+Audi,Q7,8.72,2014,236.8,2383.0,17.4,123944,Petrol,DCT,SUV,1,Certified Pre-Owned,3.0,10083.89
+Lexus,IS 300,9.14,2013,237.4,2356.0,24.6,230789,Hybrid,DCT,Luxury Sedan,3,Dealer,4.0,5992.33
+Mahindra,Thar,6.79,2018,164.3,1806.0,18.9,76165,Diesel,CVT,SUV,3,Dealer,2.0,6159.7
+Kia,Seltos,7.06,2025,168.2,1517.0,,14473,Petrol,CVT,SUV,1,Dealer,3.0,22296.83
+BMW,X5,8.84,2013,298.7,2372.0,15.2,236163,Petrol,Automatic,SUV,3,Dealer,3.0,5618.3
+Volkswagen,Polo,7.84,2019,123.9,1243.0,24.3,74746,Diesel,Manual,Hatchback,3,Dealer,4.0,7189.8
+Hyundai,Creta,6.91,2014,112.5,1326.0,21.1,193816,Petrol,DCT,SUV,2,Certified Pre-Owned,4.0,2378.49
+Kia,EV6,7.69,2018,251.2,0.0,26.4,78771,Electric,Automatic,SUV,2,Certified Pre-Owned,4.0,12331.11
+Lexus,NX 350h,9.26,2015,236.3,2278.0,24.6,198843,Hybrid,DCT,SUV,2,Individual,3.0,8161.51
+Audi,A6,8.69,2019,329.3,0.0,30.0,53082,Electric,Automatic,Luxury Sedan,2,Dealer,3.0,30656.07
+Hyundai,Tucson,7.67,2023,148.5,1731.0,20.1,40388,Petrol,DCT,SUV,1,Certified Pre-Owned,3.0,18872.35
+Skoda,Slavia,7.52,2018,155.5,1614.0,17.9,70920,Petrol,Manual,Sedan,2,Individual,3.0,7746.14
+Skoda,Superb,7.63,2022,151.3,1338.0,19.1,39448,Petrol,DCT,Sedan,2,Individual,,14607.49
+Kia,Sonet,7.11,2023,136.9,1272.0,19.6,26254,Petrol,Automatic,SUV,1,Dealer,3.0,11011.9
+Audi,Q7,8.62,2018,297.2,2728.0,13.6,82706,Petrol,Automatic,SUV,2,Certified Pre-Owned,4.0,23775.88
+Hyundai,Tucson,7.39,2022,146.7,1917.0,18.6,40705,Petrol,Manual,SUV,1,Dealer,3.0,14834.06
+Volkswagen,Virtus,7.63,2012,186.1,1637.0,22.6,199620,Hybrid,DCT,Sedan,2,Dealer,3.0,3503.98
+Tata,Punch,6.92,2023,125.6,1525.0,19.6,50577,Petrol,CVT,SUV,1,Individual,3.0,11063.01
+Ford,Focus,7.9,2020,332.7,3533.0,14.9,56545,Petrol,Manual,Hatchback,1,Dealer,3.0,15603.86
+Honda,Civic,8.05,2012,172.4,1862.0,24.7,200442,Hybrid,Manual,Sedan,2,Certified Pre-Owned,2.0,3249.29
+Audi,Q5,9.2,2011,258.7,2436.0,17.1,146550,Hybrid,Automatic,SUV,4,Individual,4.0,6453.31
+Hyundai,Creta,7.19,2023,171.7,2021.0,17.6,52160,Petrol,Automatic,SUV,1,Dealer,3.0,21415.68
+Skoda,Slavia,7.87,2018,200.7,1946.0,17.8,64074,Diesel,Automatic,Sedan,3,Dealer,4.0,13227.49
+Tata,Punch,7.23,2021,155.3,1753.0,23.1,57175,CNG,Automatic,SUV,1,Dealer,4.0,11343.09
+Mahindra,XUV300,6.74,2019,195.6,2208.0,18.4,121278,Diesel,Manual,SUV,1,Individual,4.0,8390.44
+Honda,Civic,7.99,2025,146.9,1616.0,21.6,10778,Petrol,CVT,Sedan,1,Certified Pre-Owned,3.0,22360.88
+Lexus,RX 350,9.07,2017,233.0,2521.0,26.0,163884,Hybrid,Automatic,SUV,3,Individual,2.0,11682.09
+Tata,Nexon,7.11,2016,122.9,1521.0,21.0,169961,Petrol,Manual,SUV,1,Dealer,3.0,2639.34
+Kia,Sonet,7.37,2015,293.7,2012.0,17.6,197619,Diesel,Manual,SUV,4,Certified Pre-Owned,5.0,5728.71
+BMW,5 Series,9.16,2021,351.7,2906.0,14.0,54254,Petrol,Automatic,Luxury Sedan,1,Individual,4.0,37677.18
+Hyundai,i20,6.91,2022,140.2,1611.0,22.7,25551,CNG,Manual,Hatchback,1,Individual,,12718.96
+Mahindra,XUV700,6.7,2016,126.1,1694.0,17.0,139032,Petrol,Automatic,SUV,2,Certified Pre-Owned,4.0,3267.22
+Lexus,RX 350,9.52,2014,,2526.0,24.9,186691,Hybrid,DCT,SUV,2,Dealer,4.0,8625.82
+Toyota,Fortuner,9.23,2017,175.8,2201.0,26.3,137172,Diesel,Manual,SUV,1,Dealer,4.0,9111.83
+Tata,Punch,7.08,2012,145.5,1637.0,21.6,191780,Petrol,Manual,SUV,3,Certified Pre-Owned,4.0,2200.0
+Toyota,Corolla,8.79,2023,166.2,2102.0,21.7,52832,Petrol,Manual,Sedan,2,Dealer,4.0,19971.47
+BMW,X3,8.58,2024,311.7,0.0,25.1,19175,Electric,Automatic,SUV,1,Individual,4.0,51918.62
+Volkswagen,Virtus,7.99,2013,179.6,1505.0,19.9,236074,Diesel,Manual,Sedan,2,Individual,3.0,2821.02
+Honda,Accord,7.85,2020,180.9,1856.0,18.5,52138,Petrol,Manual,Sedan,2,Dealer,4.0,13413.8
+Volkswagen,Golf,7.91,2022,148.4,1177.0,19.5,42244,Diesel,Automatic,Hatchback,2,Dealer,3.0,15312.34
+Toyota,RAV4,9.02,2013,205.2,2380.0,,129256,Petrol,DCT,SUV,1,Certified Pre-Owned,4.0,7059.12
+Mahindra,XUV300,6.79,2016,,1748.0,20.0,169386,Diesel,CVT,SUV,2,Individual,4.0,2986.45
+Porsche,Panamera,9.86,2013,308.2,2134.0,12.3,135154,Diesel,DCT,Luxury Sedan,2,Dealer,4.0,12886.28
+Lexus,IS 300,9.15,2019,252.8,2452.0,21.7,89351,Diesel,Automatic,Luxury Sedan,2,Dealer,4.0,20716.86
+Toyota,Camry,,2011,183.8,2330.0,26.1,260000,Hybrid,Manual,Sedan,2,Individual,3.0,2949.18
+Hyundai,Tucson,7.22,2022,160.3,1774.0,21.8,63714,Diesel,Automatic,SUV,2,Dealer,3.0,14062.3
+Audi,Q5,8.96,2011,280.0,0.0,25.4,260000,Electric,Automatic,SUV,1,Individual,4.0,950000.0
+Ford,Escape,6.97,2020,237.1,2370.0,15.1,95027,Petrol,Manual,SUV,1,Certified Pre-Owned,4.0,11053.43
+Skoda,Slavia,7.91,2013,171.3,1572.0,16.1,184232,Petrol,Automatic,Sedan,2,Individual,5.0,3665.85
+Toyota,RAV4,8.78,2021,190.3,2369.0,19.9,70601,Petrol,Manual,SUV,2,Individual,4.0,17360.58
+Hyundai,i20,7.21,2025,116.2,1437.0,25.6,10824,Diesel,Manual,Hatchback,2,Individual,3.0,16039.81
+Tata,Harrier,6.93,2024,138.0,1757.0,20.2,16906,Petrol,DCT,SUV,1,Individual,3.0,15476.85
+Tata,Punch,6.9,2021,161.7,1925.0,23.1,70201,CNG,Automatic,SUV,2,Dealer,3.0,10851.43
+Toyota,Corolla,8.55,2014,150.1,1892.0,27.5,147123,Hybrid,CVT,Sedan,3,Certified Pre-Owned,4.0,4451.13
+Hyundai,Creta,7.72,2021,117.5,1503.0,22.9,59297,Diesel,Automatic,SUV,1,Individual,3.0,9548.37
+Kia,Sonet,7.73,2014,273.5,1840.0,17.5,128854,Petrol,Manual,SUV,2,Dealer,4.0,6066.77
+Volkswagen,Virtus,7.61,2025,172.2,1465.0,16.0,13347,Petrol,Manual,Sedan,1,Individual,3.0,25785.73
+Audi,A6,8.27,2023,231.9,2255.0,15.3,31338,Petrol,Automatic,Luxury Sedan,1,Dealer,4.0,35104.33
+Skoda,Slavia,7.58,2024,187.7,1703.0,19.3,16419,Hybrid,Manual,Sedan,1,Dealer,4.0,33766.3
+Tata,Harrier,6.61,2012,147.4,1703.0,20.0,238412,Petrol,Manual,SUV,4,Individual,3.0,2200.0
+Ford,Escape,7.38,2025,275.7,2914.0,15.5,13520,Petrol,Manual,SUV,2,Dealer,3.0,28207.59
+Kia,EV6,,2012,209.8,0.0,29.1,221672,Electric,Automatic,SUV,3,Individual,3.0,2452.81
+Mercedes-Benz,C-Class,9.53,2020,329.5,2506.0,,67914,Petrol,Automatic,Luxury Sedan,1,Certified Pre-Owned,4.0,34326.7
+Kia,EV6,7.38,2022,239.8,0.0,27.5,30837,Electric,Automatic,SUV,3,Dealer,3.0,21604.72
+Hyundai,Tucson,7.42,2013,165.0,1818.0,17.9,141204,Petrol,Manual,SUV,1,Individual,3.0,3241.84
+Maruti Suzuki,Dzire,6.48,2012,83.7,1204.0,26.0,250227,Petrol,Manual,Sedan,2,Individual,3.0,2200.0
+Mahindra,Scorpio-N,6.61,2017,128.4,1622.0,17.5,156710,Petrol,Automatic,SUV,2,Individual,3.0,3066.94
+Honda,Civic,7.88,2020,140.3,1686.0,25.9,105031,Hybrid,Automatic,Sedan,2,Individual,4.0,8748.51
+Skoda,Slavia,7.9,2019,165.4,1444.0,19.6,78235,Diesel,CVT,Sedan,2,Individual,,10635.7
+Volkswagen,Virtus,7.45,2025,180.8,1485.0,21.5,18766,Diesel,DCT,Sedan,1,Dealer,3.0,30371.49
+Kia,Sportage,7.29,2016,180.7,1477.0,23.0,89274,Diesel,Automatic,SUV,1,Individual,4.0,5471.79
+BMW,X5,9.14,2023,300.3,2384.0,14.7,47453,Petrol,DCT,SUV,1,Dealer,3.0,43314.24
+Hyundai,Verna,7.49,2017,106.3,1507.0,22.9,99919,petrol ,Manual,Sedan,2,Dealer,3.0,3726.8
+Tata,Punch,6.62,2012,138.4,1567.0,20.6,147736,Petrol,Manual,SUV,3,Certified Pre-Owned,,2200.0
+Tata,Punch,6.63,2011,145.4,1676.0,24.6,210141,CNG,Manual,SUV,2,Dealer,3.0,2200.0
+Kia,Sportage,7.76,2023,206.7,1535.0,19.1,38050,Petrol,Manual,SUV,1,Certified Pre-Owned,3.0,19076.23
+Kia,Sportage,7.62,2024,215.2,1348.0,20.6,9416,Petrol,DCT,SUV,1,Dealer,3.0,25559.15
+Toyota,Fortuner,9.24,2016,2800.0,1925.0,27.4,173255,Hybrid,Manual,SUV,2,Certified Pre-Owned,4.0,6268.83
+Hyundai,Creta,6.98,2017,133.2,1586.0,20.6,109559,Petrol,Manual,SUV,1,Dealer,3.0,4752.62
+Toyota,Corolla,9.05,2019,191.8,2478.0,24.4,115796,Hybrid,Manual,Sedan,1,Dealer,4.0,14835.72
+Lexus,IS 300,8.8,2016,279.4,2518.0,23.1,175801,Hybrid,Automatic,Luxury Sedan,2,Dealer,4.0,13077.2
+Tata,Nexon,6.99,2015,109.0,1521.0,23.0,144317,Petrol,CVT,SUV,3,Dealer,4.0,2200.0
+Maruti Suzuki,Baleno,6.08,2012,107.0,1465.0,26.5,201444,CNG,CVT,Hatchback,3,Dealer,3.0,2200.0
+Hyundai,i20,7.48,2022,137.9,1717.0,21.8,52073,Petrol,Automatic,Hatchback,1,Individual,3.0,13470.83
+Porsche,911 Carrera,9.56,2022,356.8,2428.0,12.4,48331,Petrol,DCT,Coupe,2,Certified Pre-Owned,3.0,52380.04
+Volkswagen,Virtus,8.39,2012,129.6,1033.0,21.7,199896,Diesel,Manual,Sedan,3,Dealer,3.0,2217.01
+Kia,Sonet,7.05,2012,216.9,1702.0,19.7,195320,Petrol,Automatic,SUV,1,Individual,3.0,2529.56
+Maruti Suzuki,Dzire,6.14,2011,109.5,1461.0,22.3,168460,Petrol,CVT,Sedan,1,Certified Pre-Owned,4.0,2200.0
+Honda,Civic,8.13,2023,147.4,1642.0,26.5,30572,Hybrid,DCT,Sedan,1,Certified Pre-Owned,3.0,21603.39
+Audi,A6,8.56,2017,224.8,2082.0,14.9,119240,Petrol,Automatic,Luxury Sedan,1,Dealer,3.0,13058.36
+BMW,X5,9.04,2020,304.0,2435.0,16.9,74692,Diesel,Automatic,SUV,1,Certified Pre-Owned,4.0,29792.81
+Audi,A6,8.73,2025,235.5,2270.0,18.4,16017,Hybrid,DCT,Luxury Sedan,1,Certified Pre-Owned,4.0,56295.05
+Volkswagen,Tiguan,7.66,2025,,1526.0,22.9,16803,Diesel,Manual,SUV,1,Dealer,4.0,28338.46
+Toyota,Fortuner,8.81,2017,176.2,2198.0,20.0,72250,Petrol,Automatic,SUV,2,Dealer,3.0,10168.35
+Tata,Altroz,6.98,2012,127.6,1537.0,22.7,170269,Diesel,Automatic,Hatchback,3,Dealer,3.0,2200.0
+Mahindra,Scorpio-N,7.4,2018,180.1,1972.0,17.5,85336,Diesel,CVT,SUV,1,Certified Pre-Owned,3.0,9765.77
+Audi,Q5,8.96,2011,280.0,0.0,25.4,260000,Electric,Automatic,SUV,1,Individual,4.0,5116.27
+Mercedes-Benz,E-Class,9.08,2020,337.3,2581.0,13.5,98100,Petrol,Automatic,Luxury Sedan,2,Individual,4.0,27784.23
+Mercedes-Benz,E-Class,9.33,2020,370.2,0.0,29.2,93078,Electric,Automatic,Luxury Sedan,2,Individual,4.0,36712.87
+Toyota,Camry,8.58,2012,196.2,2483.0,24.2,120091,Hybrid,Manual,Sedan,1,Dealer,3.0,6061.64
+Tata,Harrier,6.8,2017,151.0,0.0,31.8,116123,Electric,Automatic,SUV,1,Certified Pre-Owned,2.0,5462.34
+Toyota,Corolla,9.07,2017,210.7,2495.0,22.7,98124,Hybrid,Manual,Sedan,2,Certified Pre-Owned,3.0,14039.25
+Tata,Nexon,6.31,2012,118.9,1496.0,19.1,128181,Petrol,Automatic,SUV,3,Dealer,,2200.0
+Lexus,NX 350h,,2025,240.7,2543.0,26.5,11647,Hybrid,Automatic,SUV,1,Dealer,3.0,55579.67
+BMW,X5,8.89,2025,288.4,2259.0,14.1,8408,Petrol,Automatic,SUV,1,Individual,4.0,49714.77
+Audi,Q7,8.77,2024,226.7,2323.0,15.8,39215,Petrol,DCT,SUV,1,Dealer,3.0,40278.5
+Volkswagen,Polo,7.73,2023,172.7,1528.0,22.2,32920,Diesel,Manual,Hatchback,1,Certified Pre-Owned,3.0,20910.7
+Maruti Suzuki,Dzire,6.75,2011,88.9,1122.0,26.9,237774,Diesel,Automatic,Sedan,3,Individual,3.0,2200.0
+Lexus,RX 350,8.83,2022,233.8,2317.0,20.2,55678,Petrol,DCT,SUV,1,Individual,3.0,28990.29
+Mahindra,Thar,7.09,2020,187.6,2057.0,16.2,98652,Petrol,DCT,SUV,2,Dealer,3.0,10864.35
+Ford,Escape,7.47,2023,289.4,3249.0,15.1,41287,Petrol,Manual,SUV,1,Individual,3.0,19900.61
+Lexus,RX 350,9.34,2016,258.6,2388.0,18.5,92065,Petrol,Automatic,SUV,1,Individual,3.0,12889.26
+Ford,Bronco,7.21,2011,314.4,3578.0,16.0,181766,Petrol,Manual,SUV,3,Individual,3.0,2318.73
+Mahindra,Scorpio-N,7.13,2018,164.0,1918.0,16.9,74516,Petrol,Manual,SUV,3,Dealer,4.0,6425.56
+Maruti Suzuki,Dzire,6.7,2022,127.3,0.0,25.3,58759,Electric,Automatic,Sedan,2,Certified Pre-Owned,3.0,10130.78
+Ford,Escape,6.8,2014,343.2,3641.0,12.9,162389,Petrol,Manual,SUV,3,Certified Pre-Owned,2.0,4319.43
+Maruti Suzuki,Swift,6.3,2011,84.1,1369.0,27.7,241720,Diesel,Manual,Hatchback,3,Individual,4.0,2200.0
+Volkswagen,Polo,8.08,2016,139.8,1276.0,20.2,80590,Petrol,Automatic,Hatchback,1,Dealer,3.0,6189.98
+Kia,Sportage,7.07,2014,241.3,1596.0,24.0,187526,Diesel,Manual,SUV,3,Dealer,3.0,3951.95
+Honda,Accord,8.25,2016,135.7,1571.0,27.9,119399,Hybrid,Automatic,Sedan,2,Certified Pre-Owned,3.0,5382.36
+Honda,Civic,8.14,2017,174.6,1826.0,19.8,127726,Petrol,Automatic,Sedan,4,Certified Pre-Owned,3.0,6503.25
+Skoda,Superb,7.68,2022,158.7,1386.0,23.3,51339,Diesel,Manual,Sedan,2,Individual,4.0,15614.73
+Hyundai,Creta,7.23,2024,118.1,1483.0,20.6,24979,Petrol,Manual,SUV,2,Individual,3.0,14303.01
+Skoda,Superb,7.4,2024,142.1,1214.0,23.5,20903,Hybrid,DCT,Sedan,1,Certified Pre-Owned,3.0,22137.75
+Porsche,911 Carrera,9.46,2025,409.7,2832.0,12.3,18137,Diesel,DCT,Coupe,1,Individual,4.0,101783.27
+Kia,EV6,7.53,2017,222.2,0.0,30.6,74503,Electric,Automatic,SUV,2,Individual,4.0,7970.12
+Volkswagen,Golf,8.05,2021,140.0,1465.0,18.9,77987,Petrol,CVT,Hatchback,1,Individual,3.0,9288.48
+Hyundai,Tucson,7.35,2012,109.2,1404.0,25.5,146088,Diesel,Manual,SUV,3,Dealer,4.0,2200.0
+Maruti Suzuki,Baleno,5.96,2024,88.5,1238.0,29.3,27403,CNG,DCT,Hatchback,1,Individual,3.0,7952.72
+Mercedes-Benz,GLE,9.78,2014,291.5,2329.0,19.9,123446,Hybrid,DCT,SUV,1,Individual,3.0,11793.99
+Volkswagen,Polo,7.75,2025,200.6,1603.0,18.0,11996,Petrol,Manual,Hatchback,1,Dealer,4.0,32624.19
+Kia,Sonet,7.66,2023,174.7,1424.0,22.2,43696,Diesel,DCT,SUV,2,Dealer,4.0,15416.92
+Hyundai,Creta,7.47,2020,170.2,1907.0,,78052,Petrol,Automatic,SUV,1,Individual,3.0,11896.04
+Kia,EV6,7.18,2016,200.9,0.0,23.2,112925,Electric,Automatic,SUV,2,Dealer,4.0,5496.19
+Toyota,Corolla,8.46,2011,207.1,2505.0,22.2,139863,Hybrid,Manual,Sedan,2,Individual,4.0,4686.22
+BMW,5 Series,8.83,2022,335.4,2808.0,16.9,65872,Diesel,Automatic,Luxury Sedan,1,Dealer,3.0,41363.24
+Kia,EV6,7.13,2011,217.7,0.0,23.3,151131,Electric,Automatic,SUV,2,Dealer,4.0,2712.28
+Ford,Bronco,7.1,2013,355.1,3951.0,18.3,235566,Hybrid,Automatic,SUV,3,Dealer,4.0,3519.46
+Tata,Nexon,6.72,2025,155.6,1886.0,20.2,5607,Diesel,DCT,SUV,1,Individual,4.0,23619.88
+Audi,Q5,8.67,2023,241.0,2268.0,15.4,22991,Petrol,Automatic,SUV,1,Dealer,3.0,41419.59
+Kia,EV6,7.24,2014,229.5,0.0,22.8,141569,Electric,Automatic,SUV,4,Dealer,3.0,4329.11
+Tata,Punch,6.89,2017,157.0,1840.0,23.3,72731,Diesel,Manual,SUV,1,Dealer,3.0,6259.46
+Kia,Sonet,7.4,2018,268.5,1836.0,20.1,94294,Hybrid,Manual,SUV,2,Dealer,2.0,11688.26
+Tata,Altroz,6.82,2023,127.5,1582.0,24.6,55700,Diesel,CVT,Hatchback,1,Dealer,5.0,11623.48
+Kia,Sonet,7.26,2025,226.9,1634.0,25.1,12737,Hybrid,Manual,SUV,1,Individual,3.0,31809.42
+Hyundai,Tucson,7.12,2014,165.5,1853.0,20.6,213230,Diesel,CVT,SUV,1,Individual,4.0,3470.78
+Honda,Civic,8.15,2020,164.4,1822.0,25.1,97153,Hybrid,Manual,Sedan,2,Dealer,2.0,11177.98
+Mahindra,XUV700,6.99,2012,137.6,1766.0,16.2,156706,Petrol,DCT,SUV,1,Individual,3.0,2200.0
+Hyundai,i20,,2016,141.5,1567.0,22.9,117820,Diesel,Automatic,Hatchback,3,Individual,3.0,4758.22
+Mahindra,XUV700,7.39,2024,174.6,1954.0,18.7,19655,Diesel,Manual,SUV,1,Individual,3.0,22584.92
+BMW,3 Series,8.76,2025,301.4,2490.0,14.8,15681,Petrol,Automatic,Luxury Sedan,1,Dealer,4.0,56507.4
+Kia,EV6,7.4,2018,215.0,0.0,27.7,93578,Electric,Automatic,SUV,2,Individual,3.0,8933.88
+Kia,Seltos,7.13,2020,251.1,1752.0,19.7,70640,Petrol,DCT,SUV,1,Individual,3.0,13454.35
+Volkswagen,Golf,7.92,2023,175.3,1633.0,22.1,34908,Diesel,DCT,Hatchback,1,Individual,3.0,22678.65
+Mercedes-Benz,GLE,9.09,2015,313.4,0.0,23.6,159704,Electric,Automatic,SUV,3,Individual,4.0,10188.73
+Lexus,ES 300h,8.8,2012,257.7,2427.0,19.0,138589,Petrol,Automatic,Luxury Sedan,3,Dealer,4.0,7356.62
+Hyundai,Tucson,7.16,2020,149.2,1691.0,22.0,77517,Petrol,Manual,SUV,2,Individual,3.0,9765.64
+BMW,X5,8.91,2023,363.4,2822.0,13.5,19248,Petrol,DCT,SUV,2,Dealer,3.0,56867.55
+Kia,Sonet,7.4,2012,202.0,1405.0,20.2,249442,Petrol,CVT,SUV,2,Dealer,3.0,2200.0
+Maruti Suzuki,Baleno,6.41,2023,100.6,1462.0,25.9,39897,Diesel,Manual,Hatchback,2,Certified Pre-Owned,3.0,9264.7
+Lexus,RX 350,9.09,2017,256.3,2502.0,17.4,89550,Petrol,Automatic,SUV,2,Individual,4.0,14177.11
+Mahindra,Thar,7.5,2013,126.9,1590.0,17.5,135056,Petrol,Automatic,SUV,4,Individual,4.0,2200.0
+Lexus,RX 350,9.21,2015,274.2,2609.0,16.4,132560,Petrol,Automatic,SUV,4,Dealer,3.0,11691.24
+Ford,Escape,6.94,2011,214.4,2154.0,15.7,241116,Petrol,DCT,SUV,2,Dealer,4.0,2200.0
+Toyota,RAV4,8.76,2021,187.3,2349.0,19.8,80493,Petrol,Automatic,SUV,1,Certified Pre-Owned,3.0,21324.46
+Maruti Suzuki,Baleno,6.86,2024,106.5,1348.0,24.4,34192,Diesel,Automatic,Hatchback,1,Dealer,3.0,12592.01
+Toyota,Fortuner,8.78,2019,188.6,2377.0,19.3,63827,Petrol,Automatic,SUV,2,Dealer,4.0,13832.18
+Skoda,Kushaq,7.66,2023,150.2,1401.0,18.0,57506,Petrol,Automatic,SUV,1,Certified Pre-Owned,4.0,20253.86
+Tata,Punch,6.79,2015,160.9,0.0,24.2,101968,Electric,Automatic,SUV,2,Certified Pre-Owned,4.0,5032.54
+Audi,Q7,8.5,2024,303.5,0.0,29.6,21360,Electric,Automatic,SUV,1,Certified Pre-Owned,4.0,63605.94
+Volkswagen,Tiguan,7.8,2016,166.8,1374.0,22.9,142948,Hybrid,Automatic,SUV,2,Individual,4.0,5791.36
+Volkswagen,Polo,7.63,2015,205.3,1816.0,18.9,81973,Diesel,DCT,Hatchback,3,Dealer,3.0,7940.41
+Lexus,RX 350,9.32,2013,249.5,2393.0,18.7,115034,Petrol,Automatic,SUV,1,Dealer,4.0,8468.3
+Hyundai,Verna,7.29,2011,118.8,1423.0,20.7,114076,Petrol,Manual,Sedan,2,Individual,4.0,2200.0
+Tata,Punch,7.15,2017,148.8,1879.0,17.5,114492,Petrol,Automatic,SUV,2,Certified Pre-Owned,3.0,4959.07
+Toyota,RAV4,9.05,2025,180.8,2258.0,21.7,11583,Petrol,Automatic,SUV,1,Dealer,3.0,37436.66
+Maruti Suzuki,Dzire,6.26,2017,89.4,1346.0,28.2,144252,CNG,Automatic,Sedan,2,Dealer,4.0,2200.0
+BMW,X3,8.93,2011,272.7,2349.0,16.6,260000,Petrol,Automatic,SUV,2,Individual,3.0,3777.1
+Hyundai,Creta,7.63,2013,135.5,1726.0,23.5,158925,Diesel,DCT,SUV,1,Certified Pre-Owned,4.0,3216.42
+Ford,Focus,6.95,2022,302.2,3315.0,14.8,26815,Petrol,Automatic,Hatchback,2,Dealer,3.0,19501.64
+Honda,Civic,8.05,2024,158.6,1735.0,20.7,34064,Petrol,Manual,Sedan,1,Dealer,5.0,22548.59
+BMW,5 Series,9.29,2011,313.5,0.0,25.9,218069,Electric,Automatic,Luxury Sedan,2,Dealer,3.0,5464.29
+Hyundai,i20,7.55,2022,144.0,1501.0,22.0,33301,CNG,Manual,Hatchback,2,Certified Pre-Owned,4.0,14465.75
+BMW,X3,9.12,2013,259.0,2180.0,15.3,117516,Petrol,Automatic,SUV,2,Individual,4.0,7158.87
+BMW,X5,8.58,2012,338.6,2663.0,13.0,160306,Petrol,Automatic,SUV,3,Dealer,4.0,7681.87
+Tata,Harrier,7.07,2013,93.7,1293.0,24.6,204608,Diesel,Manual,SUV,2,Individual,4.0,2200.0
+Volkswagen,Virtus,8.4,2013,175.4,1614.0,17.9,173532,Petrol,CVT,Sedan,3,Individual,3.0,3267.16
+Audi,Q7,9.36,2016,298.3,2643.0,15.8,96013,Petrol,Automatic,SUV,2,Individual,4.0,15158.04
+Honda,City,7.89,2016,164.3,1795.0,21.6,88942,Petrol,Manual,Sedan,3,Certified Pre-Owned,3.0,6265.17
+Ford,Bronco,7.32,2014,255.8,2548.0,16.7,209597,Petrol,DCT,SUV,3,Certified Pre-Owned,4.0,3716.85
+Kia,Sonet,7.47,2021,222.1,1687.0,20.5,47522,Diesel,Automatic,SUV,1,Dealer,3.0,16583.87
+Mahindra,Thar,,2018,162.9,1863.0,16.6,128596,Petrol,Automatic,SUV,2,Individual,3.0,5576.66
+Audi,Q7,9.09,2021,212.1,2133.0,18.0,81282,Petrol,DCT,SUV,1,Individual,3.0,22685.46
+Tata,Harrier,6.36,2021,157.8,1849.0,17.2,39360,Petrol,Manual,SUV,1,Certified Pre-Owned,4.0,12707.57
+Skoda,Slavia,7.41,2022,190.3,1847.0,,65418,Petrol,CVT,Sedan,1,Certified Pre-Owned,4.0,20470.24
+Porsche,Macan,9.62,2012,373.4,2503.0,12.2,177556,Hybrid,Automatic,SUV,2,Dealer,3.0,13066.16
+Audi,A4,8.8,2018,267.5,2433.0,14.2,142073,Petrol,Automatic,Luxury Sedan,3,Dealer,3.0,15130.67
+Honda,CR-V,7.86,2015,153.4,1727.0,26.6,99923,Hybrid,Automatic,SUV,2,Dealer,3.0,5937.79
+Toyota,Fortuner,9.11,2023,,2590.0,19.9,30801,Petrol,Automatic,SUV,2,Individual,4.0,35302.83
+Kia,Sonet,7.39,2022,216.6,1694.0,23.7,27451,Hybrid,DCT,SUV,2,Individual,3.0,19118.38
+Honda,City,8.06,2017,195.5,1994.0,23.4,106926,Hybrid,Automatic,Sedan,2,Individual,3.0,9326.8
+Volkswagen,Polo,7.97,2015,199.0,1737.0,20.3,115048,Diesel,CVT,Hatchback,1,Individual,4.0,6548.76
+Kia,Sonet,7.6,2017,271.1,1784.0,19.4,84764,Petrol,Manual,SUV,1,Dealer,4.0,10513.63
+Mahindra,XUV700,7.37,2018,167.8,1949.0,17.9,80130,Diesel,Automatic,SUV,3,Certified Pre-Owned,4.0,8153.43
+Kia,Seltos,7.68,2018,220.2,1577.0,19.6,62677,Petrol,Automatic,SUV,1,Certified Pre-Owned,2.0,10843.27
+Lexus,ES 300h,8.86,2011,285.0,2516.0,18.4,132164,Petrol,Automatic,Luxury Sedan,2,Individual,3.0,6902.54
+Honda,Civic,7.9,2016,139.6,1638.0,25.9,132785,Hybrid,CVT,Sedan,2,Individual,3.0,4777.45
+BMW,3 Series,9.5,2012,281.7,2230.0,17.1,112592,Diesel,DCT,Luxury Sedan,3,Dealer,3.0,7475.22
+Skoda,Slavia,7.75,2018,143.8,1342.0,17.3,147964,Petrol,DCT,Sedan,2,Individual,3.0,5426.98
+Ford,Mustang,7.15,2022,347.5,3729.0,14.8,49117,Petrol,Manual,Coupe,2,Dealer,3.0,21578.31
+Mahindra,Scorpio-N,7.26,2011,135.7,1736.0,17.6,141682,Petrol,CVT,SUV,2,Individual,4.0,2200.0
+Mahindra,Scorpio-N,6.96,2019,152.1,1824.0,22.1,108407,Hybrid,Manual,SUV,1,Dealer,3.0,7614.97
+Lexus,IS 300,9.09,2022,249.1,2472.0,20.0,75821,Diesel,DCT,Luxury Sedan,1,Individual,5.0,31208.23
+Honda,City,7.66,2017,176.8,1864.0,19.4,96668,Petrol,Manual,Sedan,2,Certified Pre-Owned,5.0,7657.33
+Mahindra,Thar,7.4,2017,149.5,1803.0,18.1,158073,Diesel,Automatic,SUV,3,Individual,4.0,4074.76
+Mercedes-Benz,GLE,9.25,2023,318.3,2634.0,14.0,15641,Petrol,Automatic,SUV,1,Dealer,4.0,55307.05
+Toyota,RAV4,8.88,2019,193.6,2490.0,22.5,74185,Diesel,Automatic,SUV,2,Certified Pre-Owned,3.0,18898.83
+Mercedes-Benz,GLC,9.0,2018,282.5,2163.0,15.4,94913,Petrol,DCT,SUV,2,Dealer,4.0,18506.5
+Kia,Sportage,7.25,2019,170.9,1459.0,22.3,71035,Diesel,CVT,SUV,3,Certified Pre-Owned,3.0,8400.1
+Maruti Suzuki,Brezza,6.26,2012,95.5,1346.0,29.1,200073,CNG,Manual,SUV,2,Dealer,4.0,2200.0
+Toyota,Corolla,8.86,2023,167.5,2036.0,23.5,52538,Petrol,Automatic,Sedan,2,Individual,4.0,18856.88
+Porsche,Cayenne,9.45,2011,395.1,2606.0,11.5,127891,Hybrid,DCT,SUV,1,Individual,4.0,13642.33
+Honda,City,8.14,2024,187.2,1857.0,18.0,23057,Petrol,CVT,Sedan,1,Dealer,4.0,27581.39
+Tata,Harrier,6.52,2021,100.9,1262.0,22.3,78839,Petrol,DCT,SUV,1,Individual,3.0,5528.68
+Honda,CR-V,8.3,2023,151.8,1631.0,23.0,54193,Diesel,Manual,SUV,2,Individual,4.0,16370.64
+Kia,EV6,7.74,2020,180.3,0.0,23.5,70299,Electric,Automatic,SUV,1,Certified Pre-Owned,3.0,10629.34
+Kia,Sportage,7.45,2022,219.7,1573.0,19.7,61067,Petrol,Automatic,SUV,1,Certified Pre-Owned,3.0,18809.4
+Toyota,Corolla,8.59,2013,182.6,2246.0,26.9,232931,Hybrid, DCT,Sedan,2,Individual,4.0,4219.26
+Ford,Escape,6.89,2019,276.8,2991.0,18.3,77357,Diesel,Manual,SUV,2,Individual,4.0,10203.76
+BMW,3 Series,9.09,2022,325.4,2537.0,16.3,46406,Diesel,DCT,Luxury Sedan,1,Individual,5.0,42992.15
+Porsche,Cayenne,9.53,2014,426.3,2742.0,11.1,219038,Petrol,Automatic,SUV,2,Dealer,4.0,16201.18
+Volkswagen,Tiguan,8.0,2025,188.5,1734.0,16.9,1147,Petrol,Manual,SUV,1,Certified Pre-Owned,3.0,31149.76
+Mahindra,XUV300,7.02,2018,150.5,1732.0,,109932,Petrol,Automatic,SUV,3,Individual,3.0,5204.55
+Volkswagen,Polo,7.78,2015,180.2,1608.0,21.2,115697,Diesel,Manual,Hatchback,3,Dealer,3.0,5127.33
+Audi,Q7,9.02,2011,260.5,0.0,23.6,168996,Electric,Automatic,SUV,2,Individual,4.0,6449.26
+Volkswagen,Polo,7.54,2018,177.2,1577.0,23.7,89917,Hybrid,CVT,Hatchback,2,Dealer,4.0,10408.03
+Hyundai,Verna,7.23,2024,122.9,1450.0,20.9,22767,Petrol,DCT,Sedan,1,Certified Pre-Owned,3.0,17416.05
+Kia,Sonet,7.36,2013,205.7,1571.0,23.1,208047,Diesel,Automatic,SUV,3,Individual,4.0,2681.85
+Maruti Suzuki,Swift,6.02,2012,83.5,1299.0,30.4,130358,CNG,Manual,Hatchback,2,Dealer,3.0,2200.0
+Mahindra,XUV700,7.53,2020,,1995.0,13.2,91674,Petrol,Automatic,SUV,2,Certified Pre-Owned,3.0,9195.55
+Kia,Sportage,6.9,2025,248.2,1627.0,24.4,500,Hybrid,DCT,SUV,1,Dealer,3.0,43318.8
+Ford,Bronco,7.09,2019,233.4,2326.0,18.9,83621,Diesel,Automatic,SUV,3,Dealer,4.0,8665.27
+Volkswagen,Golf,7.9,2013,138.0,1277.0,25.3,195090,Hybrid,Manual,Hatchback,1,Individual,4.0,3021.78
+Ford,Escape,7.14,2011,227.2,2368.0,16.2,136885,Petrol,DCT,SUV,2,Dealer,3.0,2542.38
+Audi,Q5,9.13,2017,264.0,2424.0,14.1,110291,Petrol,DCT,SUV,1,Individual,4.0,15196.63
+Honda,Civic,8.29,2015,130.8,1498.0,22.9,174512,Petrol,CVT,Sedan,3,Individual,3.0,2768.19
+Skoda,Kushaq,7.49,2013,160.8,1399.0,16.9,218402,Petrol,Manual,SUV,2,Dealer,3.0,2582.15
+Honda,Civic,7.76,2015,143.9,1739.0,21.2,105296,Petrol,Manual,Sedan,3,Dealer,3.0,4093.54
+Maruti Suzuki,Swift,6.47,2018,91.2,1251.0,23.2,119929,Petrol,DCT,Hatchback,2,Individual,4.0,2863.4
+Toyota,RAV4,8.72,2011,,2291.0,22.8,169865,Diesel,Automatic,SUV,1,Dealer,3.0,4292.02
+Skoda,Kushaq,7.26,2017,,1676.0,20.8,92573,Diesel,Automatic,SUV,3,Certified Pre-Owned,2.0,8990.98
+Lexus,IS 300,9.26,2013,,2534.0,21.7,235345,Hybrid,Automatic,Luxury Sedan,2,Individual,3.0,7336.73
+Kia,Sportage,7.27,2022,204.1,1592.0,23.2,53276,Diesel,Manual,SUV,2,Certified Pre-Owned,4.0,16992.86
+Toyota,Camry,8.96,2025,172.5,2183.0,26.6,9581,Diesel,Manual,Sedan,1,Individual,3.0,31696.06
+Hyundai,Tucson,7.28,2019,134.7,0.0,23.7,95907,Electric,Automatic,SUV,2,Certified Pre-Owned,4.0,7276.04
+Toyota,Fortuner,8.52,2013,217.4,2590.0,22.7,149461,Hybrid,DCT,SUV,3,Certified Pre-Owned,4.0,6534.72
+Kia,Sportage,7.32,2012,232.7,1748.0,22.8,107120,Hybrid,Automatic,SUV,3,Dealer,4.0,4133.75
+Hyundai,Creta,7.24,2012,134.5,1528.0,,216423,Diesel,Manual,SUV,2,Dealer,4.0,2200.0
+Mercedes-Benz,E-Class,9.19,2018,279.9,2222.0,17.3,71429,Diesel,Automatic,Luxury Sedan,1,Individual,4.0,20534.98
+Kia,EV6,7.51,2021,240.9,0.0,28.7,47730,Electric,Automatic,SUV,2,Individual,3.0,16982.97
+Skoda,Octavia,7.7,2017,120.1,1062.0,23.1,134858,Diesel,Automatic,Sedan,1,Dealer,3.0,4301.95
+Porsche,Cayenne,10.0,2015,364.5,2489.0,10.7,199883,Petrol,Automatic,SUV,3,Certified Pre-Owned,5.0,17170.97
+BMW,X3,9.01,2011,300.9,0.0,25.4,253369,Electric,Automatic,SUV,3,Individual,4.0,4733.51
+Maruti Suzuki,Dzire,6.39,2023,106.4,1439.0,26.2,29314,Diesel,Manual,Sedan,2,Certified Pre-Owned,3.0,9449.97
+Lexus,IS 300,9.28,2018,221.6,2409.0,21.5,112418,Diesel,Automatic,Luxury Sedan,3,Certified Pre-Owned,4.0,15163.58
+Hyundai,Creta,6.83,2014,131.5,1612.0,24.2,100781,Diesel,Manual,SUV,1,Individual,3.0,3340.75
+Hyundai,i20,7.19,2025,106.3,1378.0,22.2,7433,Petrol,Automatic,Hatchback,1,Certified Pre-Owned,4.0,16648.48
+Kia,EV6,7.22,2020,288.4,0.0,26.1,62460,Electric,Automatic,SUV,1,Dealer,3.0,19070.55
+Honda,CR-V,7.87,2019,156.3,1711.0,19.3,112402,Petrol,Automatic,SUV,2,Dealer,3.0,8377.03
+BMW,5 Series,8.88,2024,362.5,2905.0,12.2,32660,Petrol,Automatic,Luxury Sedan,2,Dealer,3.0,59209.33
+Hyundai,i20,6.99,2015,114.3,1316.0,23.8,189096,Diesel,Manual,Hatchback,3,Individual,3.0,2200.0
+Volkswagen,Polo,7.85,2025,155.3,1269.0,18.8,12895,Petrol,Manual,Hatchback,1,Dealer,4.0,26919.43
+Hyundai,Creta,7.66,2023,,2026.0,18.6,43946,Petrol,Manual,SUV,2,Individual,3.0,18747.77
+Kia,EV6,7.24,2017,226.1,0.0,29.2,97269,Electric,Automatic,SUV,1,Dealer,3.0,9203.63
+BMW,5 Series,9.2,2020,332.3,2682.0,14.5,82387,Petrol,Automatic,Luxury Sedan,2,Dealer,4.0,28291.77
+Hyundai,Creta,7.47,2025,161.8,1780.0,22.4,5438,Diesel,Automatic,SUV,1,Individual,4.0,29553.73
+Toyota,Corolla,8.92,2016,201.2,2465.0,19.2,150028,Petrol,Automatic,Sedan,3,Dealer,4.0,9108.99
+Lexus,NX 350h,8.81,2018,234.5,2390.0,24.4,125075,Diesel,Automatic,SUV,3,Dealer,3.0,13798.41
+Honda,Civic,8.18,2021,169.1,1850.0,26.1,91342,Hybrid,Manual,Sedan,2,Dealer,3.0,13454.54
+Mahindra,XUV700,7.15,2017,186.2,1861.0,19.8,73782,Hybrid,Automatic,SUV,1,Dealer,4.0,8074.63
+Audi,A4,8.81,2023,,2671.0,14.1,33440,Diesel,Automatic,Luxury Sedan,1,Certified Pre-Owned,4.0,50356.58
+Hyundai,Tucson,7.05,2023,115.2,1328.0,20.3,27787,Petrol,Manual,SUV,1,Dealer,3.0,11595.92
+BMW,5 Series,9.55,2023,323.4,2528.0,15.5,29743,Petrol,DCT,Luxury Sedan,2,Dealer,3.0,46484.9
+Audi,A6,9.02,2024,213.8,2164.0,18.7,33997,Diesel,Automatic,Luxury Sedan,1,Individual,4.0,38248.82
+Audi,Q5,,2021,254.8,2407.0,18.3,75650,Hybrid,Automatic,SUV,2,Individual,4.0,27919.9
+Ford,Bronco,7.43,2012,339.7,3602.0,13.6,193005,Petrol,CVT,SUV,2,Individual,3.0,3262.6
+Hyundai,Tucson,7.16,2012,151.9,1696.0,22.6,180588,CNG,Manual,SUV,2,Individual,4.0,2200.0
+Ford,Bronco,7.13,2022,365.7,3915.0,14.3,37030,Petrol,Manual,SUV,2,Individual,2.0,19838.55
+Toyota,Corolla,,2014,144.9,1875.0,29.4,215748,Hybrid,CVT,Sedan,3,Dealer,3.0,3432.79
+Volkswagen,Golf,7.57,2018,190.1,1559.0,21.4,137683,Diesel,Manual,Hatchback,1,Certified Pre-Owned,3.0,8453.66
+Ford,Escape,7.06,2019,417.6,4639.0,16.1,121553,Hybrid,Manual,SUV,1,Individual,3.0,13622.89
+Hyundai,i20,7.34,2016,104.9,1288.0,19.9,108080,Petrol,Manual,Hatchback,2,Dealer,3.0,3299.43
+Hyundai,i20,7.31,2019,124.1,1533.0,20.8,68868,Petrol,Automatic,Hatchback,2,Individual,3.0,7017.3
+Volkswagen,Polo,8.34,2012,173.1,1460.0,22.9,131229,Hybrid,Automatic,Hatchback,1,Individual,3.0,4008.22
+BMW,5 Series,8.59,2011,305.6,2382.0,13.5,243925,Petrol,DCT,Luxury Sedan,1,Dealer,5.0,5152.11
+Kia,EV6,,2023,235.4,0.0,25.1,42412,Electric,Automatic,SUV,1,Certified Pre-Owned,4.0,26515.89
+Volkswagen,Tiguan,7.93,2012,,1067.0,24.8,231729,Diesel,Automatic,SUV,2,Individual,3.0,2200.0
+BMW,X3,8.98,2018,285.5,2263.0,14.3,105668,Petrol,Automatic,SUV,3,Individual,4.0,15368.34
+Maruti Suzuki,Swift,6.18,2019,100.2,1409.0,23.6,100891,Petrol,Automatic,Hatchback,1,Dealer,3.0,4283.19
+Audi,Q7,,2013,286.4,2750.0,15.2,102413,Petrol,Automatic,SUV,3,Dealer,4.0,10120.37
+Skoda,Kushaq,7.8,2025,184.4,1851.0,18.6,13927,Diesel,CVT,SUV,1,Individual,4.0,35028.15
+Mercedes-Benz,E-Class,8.96,2013,322.0,2608.0,14.8,185139,Petrol,DCT,Luxury Sedan,3,Dealer,4.0,8601.29
+Volkswagen,Virtus,8.16,2021,143.9,1343.0,24.7,66958,Hybrid,Manual,Sedan,1,Dealer,4.0,13162.41
+Lexus,IS 300,9.3,2023,243.4,2511.0,23.9,34636,Diesel,Automatic,Luxury Sedan,1,Dealer,4.0,41220.38
+BMW,X5,9.01,2014,363.9,2942.0,13.9,171648,Petrol,DCT,SUV,2,Individual,4.0,10701.84
+Volkswagen,Golf,7.19,2021,200.2,1714.0,22.0,79959,Hybrid,DCT,Hatchback,1,Dealer,4.0,17564.45
+Honda,Civic,7.65,2018,162.3,1876.0,22.0,130933,Diesel,Automatic,Sedan,2,Dealer,3.0,8001.0
+Honda,Accord,7.91,2012,167.5,1856.0,22.3,116963,Diesel,DCT,Sedan,2,Certified Pre-Owned,3.0,4303.66
+Kia,Sonet,7.11,2023,,1681.0,21.7,44093,Diesel,DCT,SUV,2,Individual,4.0,23704.71
+Skoda,Octavia,7.38,2014,120.6,1114.0,20.9,108044,Petrol,Automatic,Sedan,2,Certified Pre-Owned,,2792.0
+Tata,Punch,6.84,2014,154.3,1884.0,21.0,113723,Diesel,Manual,SUV,2,Individual,3.0,3068.3
+Honda,City,8.26,2015,195.3,1883.0,17.3,136028,Petrol,CVT,Sedan,3,Individual,3.0,5587.04
+Tata,Harrier,6.89,2015,146.7,1774.0,18.7,121102,Petrol,Manual,SUV,1,Individual,4.0,3330.88
+Lexus,NX 350h,9.29,2016,287.6,2524.0,19.9,155513,Hybrid,Automatic,SUV,3,Individual,4.0,12746.41
+BMW,X3,8.79,2014,303.8,2332.0,13.3,161626,Petrol,Automatic,SUV,1,Certified Pre-Owned,4.0,10290.21
+Skoda,Slavia,7.72,2019,188.9,1666.0,16.2,84005,Petrol,CVT,Sedan,2,Dealer,3.0,12368.45
+Hyundai,Tucson,7.28,2020,147.1,0.0,28.1,89468,Electric,Automatic,SUV,1,Certified Pre-Owned,3.0,10549.4
+Mercedes-Benz,GLE,9.68,2017,303.6,2291.0,15.3,131812,Petrol,Automatic,SUV,1,Individual,4.0,16279.28
+Tata,Altroz,6.6,2018,139.1,1791.0,22.8,65604,Diesel,Manual,Hatchback,2,Individual,5.0,5002.34
+Ford,Focus,6.85,2019,,1547.0,20.5,78248,Diesel,CVT,Hatchback,3,Dealer,3.0,6998.48
+Toyota,RAV4,8.57,2015,216.5,2621.0,18.3,186096,Petrol,Manual,SUV,4,Individual,3.0,5787.56
+Honda,City,8.26,2023,157.4,1807.0,19.9,24797,Petrol,Automatic,Sedan,1,Dealer,3.0,19955.05
+Porsche,Macan,9.67,2021,372.2,2547.0,,46984,Hybrid,DCT,SUV,3,Certified Pre-Owned,,60559.42
+Ford,Escape,7.34,2018,243.2,2644.0,16.7,64365,Petrol,Automatic,SUV,2,Certified Pre-Owned,3.0,9363.79
+Hyundai,Tucson,7.44,2020,134.7,1536.0,23.6,70158,Diesel,Automatic,SUV,1,Dealer,,10742.9
+Mercedes-Benz,GLC,9.13,2013,309.0,2353.0,13.9,104965,Petrol,Automatic,SUV,3,Certified Pre-Owned,4.0,10210.19
+Maruti Suzuki,Dzire,6.35,2020,120.0,0.0,31.7,91949,electric ,Automatic,Sedan,1,Dealer,3.0,6338.63
+Maruti Suzuki,Baleno,6.52,2017,100.0,1290.0,24.4,132973,Diesel,Manual,Hatchback,1,Individual,3.0,2763.87
+Skoda,Slavia,7.0,2023,,1267.0,18.2,32787,Petrol,Manual,Sedan,2,Individual,2.0,14763.62
+Honda,Civic,8.06,2020,150.9,1668.0,25.3,92976,Hybrid,Manual,Sedan,2,Individual,4.0,10478.58
+Toyota,RAV4,8.41,2022,191.7,2304.0,21.2,75739,Petrol,DCT,SUV,1,Individual,3.0,20977.16
+Maruti Suzuki,Brezza,6.38,2012,88.9,1339.0,,159527,Diesel,Automatic,SUV,2,Certified Pre-Owned,3.0,2200.0
+Mahindra,Thar,7.25,2025,132.5,1660.0,17.1,11709,petrol ,Manual,SUV,2,Certified Pre-Owned,3.0,17179.76
+Tata,Altroz,7.17,2017,97.4,1247.0,27.6,88436,CNG,CVT,Hatchback,3,Individual,2.0,2650.84
+BMW,5 Series,8.94,2014,274.8,2069.0,20.6,179978,Hybrid,Automatic,Luxury Sedan,1,Individual,4.0,7869.37
+Tata,Punch,7.03,2023,101.2,1487.0,28.0,38149,CNG,Automatic,SUV,1,Dealer,4.0,8958.92
+Audi,A6,8.7,2023,280.1,2576.0,13.9,27499,diesel ,DCT,Luxury Sedan,1,Dealer,,47839.87
+Maruti Suzuki,Dzire,6.14,2021,85.9,1262.0,29.7,77387,Diesel,Automatic,Sedan,1,Dealer,3.0,4939.66
+Mercedes-Benz,E-Class,9.1,2013,314.2,2511.0,18.8,129214,Hybrid,DCT,Luxury Sedan,2,Dealer,4.0,11323.94
+Kia,EV6,7.27,2024,138.3,0.0,24.4,23492,Electric,Automatic,SUV,1,Dealer,4.0,14840.44
+Kia,Sonet,7.53,2013,312.7,2005.0,17.2,113048,Petrol,Manual,SUV,2,Individual,3.0,5457.09
+Tata,Punch,6.7,2024,116.5,1392.0,21.8,18592,Petrol,DCT,SUV,1,Dealer,3.0,12919.48
+Maruti Suzuki,Baleno,,2025,98.0,1190.0,25.1,15467,Diesel,CVT,Hatchback,1,Individual,3.0,11663.32
+Maruti Suzuki,Swift,6.77,2019,94.6,1156.0,25.9,66469,Diesel,CVT,Hatchback,1,Dealer,3.0,4039.66
+Mahindra,XUV700,7.22,2011,155.8,1726.0,18.9,178258,hybrid ,DCT,SUV,2,Dealer,3.0,2200.0
+Tata,Nexon,7.06,2013,126.9,1552.0,20.7,157588,Petrol,Automatic,SUV,2,Dealer,,2200.0
+Tata,Nexon,6.8,2019,,1614.0,23.7,76183,Diesel,Manual,SUV,1,Dealer,3.0,5998.13
+Maruti Suzuki,Swift,6.77,2024,101.2,1406.0,23.8,29398,Diesel,Manual,Hatchback,1,Individual,4.0,9714.31
+Maruti Suzuki,Baleno,6.48,2019,98.7,1457.0,27.6,66997,CNG,Manual,Hatchback,3,Dealer,4.0,3584.32
+Honda,CR-V,7.79,2023,134.6,1672.0,,34181,Hybrid,Automatic,SUV,1,Individual,3.0,16509.69
+Audi,Q7,8.95,2017,284.4,2701.0,15.7,108279,Petrol,Automatic,SUV,2,Dealer,4.0,16871.62
+Mahindra,XUV300,6.81,2018,128.1,1670.0,18.4,119489,Petrol,Manual,SUV,3,Dealer,3.0,4029.54
+Skoda,Kushaq,7.42,2011,181.6,1873.0,17.7,139647,Petrol,Automatic,SUV,3,Certified Pre-Owned,3.0,3276.83
+Tata,Harrier,6.53,2011,145.3,1609.0,22.8,143180,CNG,CVT,SUV,2,Certified Pre-Owned,4.0,2200.0
+Mercedes-Benz,E-Class,8.66,2022,284.0,2100.0,15.7,35755,Diesel,Automatic,Luxury Sedan,2,Certified Pre-Owned,5.0,36436.42
+Honda,Accord,8.18,2012,128.0,1654.0,24.6,120358,Diesel,Automatic,Sedan,3,Dealer,3.0,2513.59
+Hyundai,Tucson,7.17,2022,130.5,1466.0,22.5,35184,Diesel,DCT,SUV,1,Dealer,4.0,14515.7
+Kia,Sonet,,2017,262.6,1879.0,18.5,163268,Petrol,Automatic,SUV,1,Certified Pre-Owned,3.0,8551.42
+Maruti Suzuki,Dzire,6.2,2025,95.9,1348.0,26.3,13229,Diesel,Automatic,Sedan,1,Dealer,4.0,13027.92
+Maruti Suzuki,Swift,6.27,2011,93.3,1541.0,23.7,157206,Petrol,Manual,Hatchback,2,Certified Pre-Owned,3.0,2200.0
+Toyota,RAV4,9.3,2022,196.6,2479.0,25.5,45690,Hybrid,Automatic,SUV,2,Dealer,3.0,30266.14
+Skoda,Octavia,7.58,2024,137.0,1323.0,23.2,28356,Hybrid,CVT,Sedan,1,Individual,4.0,19857.74
+Lexus,IS 300,8.9,2024,277.0,2407.0,20.2,34282,Diesel,DCT,Luxury Sedan,1,Dealer,4.0,59466.0
+Mahindra,XUV700,7.19,2013,136.3,1658.0,19.8,136734,Diesel,CVT,SUV,2,Individual,4.0,2250.32
+Hyundai,Tucson,7.68,2014,152.5,1633.0,20.3,159438,Petrol,CVT,SUV,3,Dealer,3.0,3372.19
+Skoda,Superb,8.04,2012,164.7,1546.0,20.9,178710,Hybrid,Automatic,Sedan,3,Dealer,2.0,3194.33
+Mahindra,XUV300,6.96,2016,161.7,1939.0,19.8,77261,Diesel,Manual,SUV,1,Individual,5.0,5737.66
+Tata,Altroz,6.67,2013,108.0,1401.0,22.7,143322,Petrol,DCT,Hatchback,2,Certified Pre-Owned,4.0,2200.0
+Maruti Suzuki,Brezza,6.37,2014,93.1,1305.0,25.1,93625,Petrol,Manual,SUV,4,Individual,3.0,2200.0
+Hyundai,i20,7.21,2023,124.6,1542.0,20.8,17979,Petrol,Manual,Hatchback,2,Dealer,4.0,14056.54
+Maruti Suzuki,Dzire,6.48,2012,100.6,1435.0,24.5,202898,Diesel,Manual,Sedan,2,Dealer,4.0,2200.0
+Toyota,Corolla,8.73,2011,175.5,2262.0,23.1,230052,Diesel,CVT,Sedan,2,Individual,3.0,-1500.0
+Hyundai,Verna,7.07,2024,167.6,1777.0,22.4,13573,CNG,DCT,Sedan,1,Certified Pre-Owned,3.0,26645.44
+Tata,Harrier,6.61,2019,142.9,1630.0,20.4,73206,Petrol,Manual,SUV,2,Dealer,3.0,6510.65
+Maruti Suzuki,Baleno,6.22,2021,95.4,1368.0,,69079,Petrol,CVT,Hatchback,2,Certified Pre-Owned,3.0,5602.29
+Volkswagen,Virtus,7.74,2022,169.6,1474.0,20.0,70604,Diesel,Automatic,Sedan,2,Individual,3.0,15270.28
+Toyota,Camry,8.58,2020,194.8,2404.0,16.6,55224,Petrol,Manual,Sedan,2,Dealer,4.0,16209.67
+Toyota,Fortuner,8.73,2023,200.0,2376.0,23.0,48583,Hybrid,Automatic,SUV,1,Individual,4.0,30824.92
+BMW,X3,8.71,2025,255.1,2007.0,14.7,500,Petrol,Automatic,SUV,2,Dealer,5.0,44329.42
+Ford,Mustang,7.25,2022,367.5,4089.0,15.0,68422,Petrol,CVT,Coupe,1,Individual,2.0,20259.03
+Hyundai,Creta,7.26,2025,106.2,1500.0,19.2,20230,Petrol,Manual,SUV,1,Certified Pre-Owned,3.0,15666.77
+Honda,City,7.67,2013,181.2,1871.0,18.6,206620,Petrol,Manual,Sedan,3,Dealer,3.0,3120.53
+Skoda,Octavia,7.33,2023,168.0,1560.0,21.3,37906,Diesel,Automatic,Sedan,1,Individual,2.0,21673.63
+Hyundai,Tucson,7.1,2017,158.7,1834.0,20.2,145445,Petrol,Automatic,SUV,2,Dealer,4.0,5719.52
+BMW,X5,8.95,2019,328.1,2661.0,17.8,55169,Hybrid,Automatic,SUV,3,Dealer,4.0,28816.3
+Lexus,RX 350,8.9,2020,272.0,2487.0,18.0,102810,Petrol,DCT,SUV,1,Certified Pre-Owned,4.0,26648.07
+Hyundai,Creta,7.43,2013,,1336.0,24.7,188304,Diesel,CVT,SUV,3,Dealer,2.0,2200.0
+Toyota,Fortuner,8.73,2022,192.9,2326.0,24.4,49159,Hybrid,Manual,SUV,1,Individual,4.0,27067.51
+Mahindra,Scorpio-N,7.06,2013,159.1,1808.0,20.7,243242,Hybrid,Automatic,SUV,2,Individual,4.0,2200.0
+Kia,Sonet,7.11,2019,265.3,1801.0,17.9,66719,Petrol,DCT,SUV,2,Individual,3.0,12572.58
+Maruti Suzuki,Baleno,6.31,2013,112.6,1451.0,25.4,235432,Diesel,Manual,Hatchback,1,Dealer,4.0,2200.0
+Kia,Seltos,7.7,2023,231.9,1801.0,,50326,Petrol,Automatic,SUV,3,Certified Pre-Owned,4.0,19563.36
+Maruti Suzuki,Brezza,6.16,2024,91.8,1306.0,23.9,28624,petrol ,Manual,SUV,1,Certified Pre-Owned,2.0,8921.0
+Maruti Suzuki,Brezza,6.0,2019,92.2,1305.0,23.9,61820,Petrol,CVT,SUV,1,Individual,3.0,3639.62
+Ford,Mustang,7.15,2024,435.5,4828.0,15.0,22488,Diesel,Automatic,Coupe,1,Dealer,4.0,38785.08
+Honda,City,8.17,2024,140.1,1479.0,19.6,16098,Petrol,Automatic,Sedan,1,Certified Pre-Owned,3.0,20270.29
+Audi,A4,8.88,2021,253.6,2301.0,18.0,81983,Hybrid,Automatic,Luxury Sedan,3,Dealer,4.0,28310.27
+Ford,Mustang,7.61,2011,389.8,4244.0,12.0,136537,Petrol,Manual,Coupe,1,Individual,3.0,4107.54
+Audi,A4,9.24,2013,291.9,2574.0,14.2,164922,Petrol,Automatic,Luxury Sedan,1,Individual,4.0,8241.04
+Volkswagen,Tiguan,7.88,2020,170.0,1483.0,22.6,86027,Hybrid,DCT,SUV,1,Individual,3.0,13047.75
+Honda,City,7.96,2018,168.9,1819.0,20.7,104065,Petrol,Automatic,Sedan,1,Certified Pre-Owned,4.0,9034.35
+Lexus,RX 350,8.93,2015,256.2,2643.0,20.8,194246,Petrol,Automatic,SUV,2,Certified Pre-Owned,4.0,9900.3
+Maruti Suzuki,Brezza,5.94,2021,106.0,1314.0,23.4,53738,Petrol,Manual,SUV,1,Dealer,4.0,6890.08
+Volkswagen,Golf,7.93,2022,163.9,1370.0,21.4,38408,Diesel,DCT,Hatchback,1,Dealer,2.0,17243.46
+BMW,X3,8.78,2014,,2405.0,18.9,176126,Diesel,Automatic,SUV,2,Dealer,3.0,8825.14
+Honda,City,7.76,2023,159.0,1786.0,25.3,24976,Diesel,Manual,Sedan,2,Dealer,3.0,17593.26
+Hyundai,Creta,7.57,2019,148.7,1808.0,19.2,122779,Petrol,CVT,SUV,2,Individual,3.0,7215.96
+Maruti Suzuki,Baleno,6.23,2020,103.8,1357.0,21.9,60952,Petrol,Manual,Hatchback,1,Dealer,3.0,5224.44
+BMW,5 Series,9.16,2019,328.8,2582.0,18.8,87411,Hybrid,DCT,Luxury Sedan,2,Individual,4.0,27756.92
+Volkswagen,Virtus,8.06,2013,182.4,1569.0,15.1,192438,Petrol,DCT,Sedan,3,Dealer,,3286.42
+Audi,Q7,9.27,2022,314.7,2952.0,13.9,60790,Petrol,Automatic,SUV,1,Individual,4.0,38431.63
+Hyundai,Creta,7.13,2013,125.3,0.0,22.7,219699,Electric,Automatic,SUV,2,Individual,3.0,2200.0
+Honda,Civic,7.91,2018,176.3,1877.0,20.1,92956,Petrol,Manual,Sedan,3,Certified Pre-Owned,4.0,9436.1
+Tata,Punch,7.3,2023,121.6,1492.0,20.0,33413,Petrol,Automatic,SUV,3,Dealer,4.0,11059.78
+Audi,A6,8.76,2022,301.3,0.0,28.8,66467,Electric,Automatic,Luxury Sedan,2,Individual,3.0,39153.75
+Mahindra,Scorpio-N,,2015,169.2,2040.0,15.9,90301,Petrol,Automatic,SUV,2,Individual,4.0,4592.73
+Toyota,Fortuner,9.15,2025,170.3,2087.0,21.9,7345,Petrol,Manual,SUV,1,Dealer,4.0,32759.88
+Toyota,RAV4,8.57,2024,195.5,2239.0,20.6,23468,Petrol,Automatic,SUV,1,Certified Pre-Owned,3.0,35259.32
+Mahindra,XUV300,6.84,2017,183.9,2094.0,17.3,81200,Petrol,Automatic,SUV,2,Individual,4.0,7042.01
+Toyota,Corolla,9.21,2014,207.7,2550.0,18.3,118073,Petrol,Manual,Sedan,2,Dealer,4.0,7570.15
+Toyota,RAV4,8.61,2021,183.7,2233.0,26.7,66114,Hybrid,CVT,SUV,1,Individual,3.0,19312.9
+Kia,Seltos,7.56,2021,139.8,1414.0,20.0,76439,Petrol,Manual,SUV,2,Dealer,3.0,7751.4
+Hyundai,i20,7.49,2017,105.3,1466.0,19.5,125183,Petrol,CVT,Hatchback,1,Certified Pre-Owned,,3908.56
+Tata,Punch,6.35,2017,126.9,1556.0,19.5,144967,Petrol,Manual,SUV,1,Individual,3.0,3391.84
+Ford,Mustang,7.08,2024,280.7,2887.0,15.1,29890,Petrol,Manual,Coupe,1,Dealer,4.0,23242.5
+Mercedes-Benz,C-Class,9.49,2024,308.4,0.0,22.2,15233,Electric,Automatic,Luxury Sedan,1,Dealer,3.0,55711.9
+Ford,Focus,7.35,2024,351.0,3897.0,,32857,Petrol,Manual,Hatchback,1,Dealer,3.0,30371.65
+BMW,5 Series,8.95,2020,317.4,2519.0,15.1,77368,Petrol,Automatic,Luxury Sedan,1,Dealer,3.0,29342.95
+BMW,3 Series,8.8,2025,270.8,2129.0,17.1,17881,Petrol,Automatic,Luxury Sedan,1,Certified Pre-Owned,2.0,51416.96
+Audi,A6,8.97,2025,286.7,0.0,27.9,14299,Electric,Automatic,Luxury Sedan,2,Dealer,3.0,65905.82
+Volkswagen,Polo,7.79,2011,207.1,1754.0,18.3,208065,Diesel,Manual,Hatchback,1,Dealer,4.0,2883.53
+Toyota,Fortuner,9.24,2024,161.8,2032.0,22.6,24640,Petrol,DCT,SUV,1,Certified Pre-Owned,4.0,28043.26
+Mahindra,XUV300,7.32,2024,163.0,1869.0,16.3,37311,Petrol,Manual,SUV,1,Dealer,3.0,17895.33
+Hyundai,Verna,7.34,2012,112.3,1380.0,25.5,143974,Diesel,Manual,Sedan,3,Dealer,3.0,2200.0
+Tata,Harrier,6.98,2020,122.8,1516.0,25.7,81596,CNG,Manual,SUV,2,Dealer,3.0,5847.94
+Tata,Altroz,,2019,108.0,1441.0,25.8,84862,Diesel,Manual,Hatchback,3,Dealer,3.0,4383.42
+Kia,Seltos,7.62,2014,175.7,1524.0,26.5,168638,Hybrid,Automatic,SUV,3,Dealer,4.0,2881.85
+Hyundai,Tucson,7.01,2025,111.4,0.0,23.8,4627,Electric,Automatic,SUV,1,Dealer,3.0,17882.73
+Tata,Nexon,,2011,106.1,1524.0,21.5,248741,Petrol,CVT,SUV,2,Individual,4.0,2200.0
+Mahindra,Thar,6.63,2020,163.4,1957.0,21.1,45005,Hybrid,CVT,SUV,1,Dealer,2.0,11261.4
+Honda,City,8.02,2020,169.2,1646.0,19.3,75019,Petrol,Manual,Sedan,1,Individual,3.0,11611.54
+Hyundai,i20,7.39,2019,,1395.0,19.8,104402,Petrol,Manual,Hatchback,1,Certified Pre-Owned,3.0,5906.78
+Volkswagen,Polo,7.38,2016,138.6,1221.0,23.6,140134,Diesel,Manual,Hatchback,1,Individual,3.0,4555.67
+Mercedes-Benz,GLC,9.1,2020,322.5,2639.0,13.0,71319,Petrol,Automatic,SUV,2,Individual,3.0,25887.58
+Toyota,Corolla,9.07,2014,229.1,2595.0,,195596,Diesel,Manual,Sedan,3,Dealer,5.0,6851.43
+BMW,3 Series,,2012,324.3,2595.0,14.4,201585,Petrol,Automatic,Luxury Sedan,2,Certified Pre-Owned,4.0,6584.4
+Tata,Harrier,6.98,2025,111.0,1524.0,20.4,3454,Petrol,Automatic,SUV,1,Dealer,2.0,14842.71
+Hyundai,Verna,6.98,2025,162.0,1847.0,21.8,16561,CNG,Manual,Sedan,1,Individual,4.0,23941.27
+Mercedes-Benz,GLE,9.08,2016,350.1,0.0,24.0,153790,Electric,Automatic,SUV,3,Dealer,4.0,16148.6
+BMW,X5,9.02,2011,295.0,2232.0,18.0,181509,Diesel,DCT,SUV,2,Individual,2.0,6070.41
+Mercedes-Benz,E-Class,9.39,2018,304.5,2395.0,15.3,107211,Petrol,Automatic,Luxury Sedan,1,Dealer,3.0,20797.88
+Ford,Mustang,7.17,2025,383.6,4234.0,15.2,18650,Diesel,Automatic,Coupe,1,Dealer,3.0,42511.21
+Lexus,ES 300h,8.72,2019,290.5,2428.0,17.3,69424,Petrol,DCT,Luxury Sedan,1,Dealer,4.0,28664.14
+Hyundai,i20,7.83,2021,133.8,1790.0,17.9,40511,Petrol,CVT,Hatchback,2,Dealer,2.0,11025.91
+Maruti Suzuki,Dzire,6.22,2016,94.9,1353.0,23.7,88511,Petrol,Automatic,Sedan,3,Individual,4.0,2234.99
+Mercedes-Benz,GLE,9.67,2024,309.5,2518.0,13.6,31121,Petrol,Automatic,SUV,1,Individual,,55392.0
